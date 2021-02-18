@@ -108,7 +108,7 @@ You can look the MUTATOR functions in:
 <br />
 <br />
 
-# WEAPON functions
+# Weapon functions
 
 ## A bit of introduction
 
@@ -125,7 +125,7 @@ You can look the example of this weapon code:
 
 <br />
 
-## List of WEAPON functions
+## List of weapon functions
 
 This is a created list of functions to modify/create weapons. There may be incomplete explanations for each function.
 
