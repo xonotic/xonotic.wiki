@@ -37,6 +37,8 @@ Example: `cl_chatsound` is clearly a client cvar (**cl_*** cvars are client cvar
 
 ### How to use MUTATOR functions:
 
+You can look the following link if you're trying/testing your own mutator: [Writing your first mutator](writing-your-first-mutator)
+
 **Attention:** to use a hook, first register your mutator using `REGISTER_MUTATOR`, then create your function using `MUTATOR_HOOKFUNCTION`.
 
 
