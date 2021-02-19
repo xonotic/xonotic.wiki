@@ -1,12 +1,12 @@
 # Trouble in Terrorist Town (TTT)
 
-## WARNING! This gamemode has been lost. There is no way to recover this only if the responsible author does. Possibly the author didn't share and it's hard to find him to recover this. The community would be glad to retrieve these gamemode resources.
+## WARNING! This gamemode has been lost. There is no way to recover this. Possibly it's hard to find him to recover this. It would nice to retrieve these gamemode resources.
 
-## This gamemode appeared once in a server called "FSMP Teamplay", the server was shutdown in late 2019.
+### This gamemode appeared once in a server called "FSMP Teamplay", the server was shutdown in late 2019.
 
 <img src="uploads/6cdb741c94684e2633821c7540269186/iconTTTgamemode.png" alt="logoTTTxonotic"/>
 
-A group of space terrorists have traitors among them. Traitors must kill terrorists, while the terrorists have to try to find and kill the traitors.
+## A group of space terrorists have traitors among them. Traitors must kill terrorists, while the terrorists have to try to find and kill the traitors.
 
 # Objective of the Game
 
