@@ -89,7 +89,7 @@ Demo without players, only bots:
 
 After adding these resources, type in the game console: 
 
-I recommended you watch the **best recorded demo**:
+It's recommended watching the **best recorded demo**:
 
 `playdemo "2019-10-02_21-54_minectf.dem"`
 
@@ -97,6 +97,8 @@ Other demo:
 
 `playdemo "2019.07.11-9_08(minectf)(ttt)(show result).dem"`
 
+There is a youtube video about the **best recorded demo**: 
+https://youtu.be/WQASMsHeiWk
 
 # Rules
 
