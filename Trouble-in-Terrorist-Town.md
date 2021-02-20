@@ -4,6 +4,8 @@
 
 ### This gamemode appeared once in a server called "FSMP Teamplay", the server was shutdown in late 2019.
 
+### (20-02-2021) LegendGuard tries to retrieve the gamemode in another way: [LegendGuard's TTT repository](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/LegendaryGuard/ttt)
+
 <img src="uploads/6cdb741c94684e2633821c7540269186/iconTTTgamemode.png" alt="logoTTTxonotic"/>
 
 ## A group of space terrorists have traitors among them. Traitors must kill terrorists, while the terrorists have to try to find and kill the traitors.
