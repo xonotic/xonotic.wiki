@@ -17,6 +17,7 @@ The submodule in the repository is used when need to update the code from '_xono
 `git submodule update --remote --merge`
 
 It'll update the content where is in the official gamelogic development repository in your modpack repository.
+
 *(Additionally, after done this, if you do the commit:*
 
 *`git status`*
