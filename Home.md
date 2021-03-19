@@ -105,6 +105,7 @@ Other mutators:
 ### [Special Servers](Special-Servers)
 
 ### [Mods](Mods)
+- [SMB modpack (contains git dev guide about how is built)](SMB-modpack)
 
 ### Misc
 -   [Autobuilds](Autobuilds)
