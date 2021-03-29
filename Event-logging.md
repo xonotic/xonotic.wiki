@@ -133,5 +133,3 @@ Weapon death flags are:
 * 1024 = bounced projectile
 * 2048 = head shot (Vaporizer only)
 * 4096 = unused flag
-
-There will be a log analyzer parsing this file format soon.
