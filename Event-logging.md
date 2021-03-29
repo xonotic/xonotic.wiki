@@ -133,3 +133,8 @@ Weapon death flags are:
 * 1024 = bounced projectile
 * 2048 = head shot (Vaporizer only)
 * 4096 = unused flag
+
+#### Example programs making use of event logs:
+
+* [incognico/erebus.pl](https://gitlab.com/incognico/erebus/-/blob/master/erebus.pl) - Links Discord<->Xonotic
+* [rcon2irc.pl](https://gitlab.com/xonotic/xonotic/-/blob/master/server/rcon2irc/rcon2irc.pl) Links IRC<->Xonotic (a bit outdated)
