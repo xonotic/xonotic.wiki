@@ -1,7 +1,8 @@
 > ## Table of Contents
 > 1. [Notes for developers](#notes-for-developers)
-> 2. [Chat sounds](#chat-sounds)
-> 3. [References](#references)
+> 2. [HUD configuration](#hud-configuration)
+> 3. [Chat sounds](#chat-sounds)
+> 4. [References](#references)
 
 
 [**Mod**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/z411/bai-server) developed by [**z411**](https://gitlab.com/z411) for the BaI Xonotic server. Most of these are features ported from Quake 3/Quake Live and some might be undesirable for some Xonotic players, here is the content in case Xonotic players want any of them in the main game.
@@ -28,7 +29,7 @@ The resources should be saved in `PATH/data`.
 
 - Icons of country flags, medals and scoreboard logo:
 
-[zzz-bai-gfx-v7.pk3](uploads/68fc3a8a5ecad8d4a6bfa6e62b8f4a83/zzz-bai-gfx-v7.pk3)
+[zzz-bai-gfx-v8.pk3](uploads/c9dd058351dd79b05014293df321836d/zzz-bai-gfx-v8.pk3)
 
 - Soundtrack of when a match is over and the players are in pause voting to select gamemodes/maps:
 
@@ -53,6 +54,26 @@ The code is in z411's branch: https://gitlab.com/xonotic/xonotic-data.pk3dir/-/t
 LegendGuard has forked the mod and added some stuff in this branch: https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/LegendaryGuard/bai_mod
 
 Remember look the [**repository guide**](https://gitlab.com/xonotic/xonotic/-/wikis/Repository_Access) to use this code.
+
+# HUD configuration
+
+Cvars: 
+
+`hud_spectatorteamdisplay 1 //sets team spectator display HUD`
+
+`hud_spectatorplayernamedisplay 1 //sets player name spectator display HUD`
+
+<img src="uploads/2dc395d83ac793aa20f502a1bfd5bb12/SpectatorHUD.jpg" alt="SpectatorHUD" width="500"/>
+
+
+`cl_attackertext 1 //sets attacker text to know who is attacking`
+
+<img src="uploads/19d0104a69a9bf92aa0b65c111ab0488/attackername.jpg" alt="attackername" width="200"/>
+
+
+`hud_itempickupdisplay 1 //sets item pickup display HUD`
+
+<img src="uploads/3d3d116722312d471408c7d178595e6d/items.jpg" alt="items" width="200"/>
 
 # Chat sounds
 
