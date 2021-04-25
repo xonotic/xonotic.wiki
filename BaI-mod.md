@@ -30,7 +30,7 @@ The resources should be saved in `PATH/data`.
 
 - Icons of country flags, medals and scoreboard logo:
 
-[zzz-bai-gfx-v10.pk3](uploads/5b6fb4928acca2a57cba1988b716fed0/zzz-bai-gfx-v10.pk3)
+[zzz-bai-gfx-v8.pk3](uploads/c9dd058351dd79b05014293df321836d/zzz-bai-gfx-v8.pk3)
 
 - Soundtrack of when a match is over and the players are in pause voting to select gamemodes/maps:
 
