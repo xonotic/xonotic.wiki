@@ -6,7 +6,7 @@
 
 ### (20-02-2021) LegendGuard tries to retrieve the gamemode in another way: [LegendGuard's TTT repository](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/LegendaryGuard/ttt)
 
-<img src="uploads/6cdb741c94684e2633821c7540269186/iconTTTgamemode.png" alt="logoTTTxonotic"/>
+<img src="uploads/440eb38e781b4bb26f3679102b69b185/iconTTTgamemode.png" alt="logoTTTxonotic"/>
 
 ## A group of space terrorists have traitors among them. Traitors must kill terrorists, while the terrorists have to try to find and kill the traitors.
 
@@ -249,4 +249,4 @@ Optionally, you can write this too:
 
 
 Moreover, you can enable this gamemode in the console using this command: 
-`sv_cmd gametype ttt`
+`sv_cmd gametype ttt`![iconTTTgamemode]
