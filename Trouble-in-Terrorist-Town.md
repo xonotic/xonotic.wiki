@@ -249,4 +249,4 @@ Optionally, you can write this too:
 
 
 Moreover, you can enable this gamemode in the console using this command: 
-`sv_cmd gametype ttt`![iconTTTgamemode]
+`sv_cmd gametype ttt`
