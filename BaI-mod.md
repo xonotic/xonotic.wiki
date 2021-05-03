@@ -38,7 +38,7 @@ The resources should be saved in `PATH/data`.
 
 - Chat sounds:
 
-[zzz-bai-jokes-v18.pk3](uploads/f16e2c669c122f62d8ae663f4df18823/zzz-bai-jokes-v18.pk3)
+[zzz-bai-jokes-v19.pk3](uploads/0f9c790bf32b98628b7eaf439cd72bc7/zzz-bai-jokes-v19.pk3)
 
 - Quickmenu:
 
