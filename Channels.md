@@ -94,7 +94,19 @@ Discord
 
 [invite link](https://discordapp.com/invite/0uxcsw1XMkaOB936)
 
-Some channels are bridged to IRC.
+Some channels are bridged to QuakeNet IRC:
+
+| Discord | QuakeNet IRC |
+| ------ | ------ |
+| #general | #xonotic |
+| #mapping | #xonotic.editing |
+| #tournaments | #xonotic.cup |
+| #xonotic_pickup | #xonotic.pickup |
+| #stream_announcements | #xonotic.streams |
+| #french | #xonotic.fr |
+| #german | #xonotic.de |
+| #russian | #xonotic.ru |
+| #spanish | #xonotic.sp |
 
 General IRC info and rules
 --------------------------
@@ -146,4 +158,3 @@ This goes mostly for help channels, but repeating a question multiple times with
 This is also considered rude and more likely will get you ignored.
 People who have been away tend to read their chat history or backlog and will get back to you on their own.
 But on a very busy channel, your text might get overlooked and you can repeat it after waiting an appropriate time.
-
