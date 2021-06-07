@@ -1,4 +1,4 @@
-**[SMB modpack](https://github.com/MarioSMB/modpack)** project is developed by **[Mario](https://github.com/MarioSMB)**.
+**[SMB modpack](https://github.com/MarioSMB/modpack)** project developed by **[Mario](https://github.com/MarioSMB)**.
 
 The modpack build works using a submodule from '_xonotic-dat.pk3dir_' from the official gamelogic development repository.
 
