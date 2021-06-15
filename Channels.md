@@ -1,14 +1,16 @@
 Internet Relay Chat and Instant Messaging channels
 ==================================================
 
+Matrix
+---
+
+General chat and help is in [#main:xonotic.org](https://matrix.to/#/#main:xonotic.org)  
+Developer chat is in [#dev:xonotic.org](https://matrix.to/#/#dev:xonotic.org)
+
 IRC
 ---
 
 For a short introduction to IRC, [skip to the bottom of this page](Channels#general-irc-info-and-rules).
-
-### FreeNode (chat.freenode.net:6667) - https://webchat.freenode.net/
-
-    #xonotic - Game developer channel. Non-development subjects should be directed to the main Xonotic channel on QuakeNet
 
 ### QuakeNet (irc.quakenet.org:6667) - https://webchat.quakenet.org/
 
