@@ -8,7 +8,7 @@ Build Requirements
 
 Make sure you have at least 2GB memory to compile.  This is enough to run a git dedicated server, but 6GB is required to play using a git client (it uses more memory than regular release and auto builds).  
 
-The client will perform poorly (compared to regular release or auto builds) on integrated GPUs, and other GPUs with limited VRAM.
+The git client will perform poorly (compared to regular release or auto builds) on GPUs with limited VRAM, such as integrated GPUs.
 
 [About 12GB of disk space is required for the git repositories.](Git)
 
