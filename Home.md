@@ -142,7 +142,8 @@ Other mutators:
 
 ## Development
 
--   [Repository Access](Repository_Access) (how to compile from git) (see also [Git repo structure](Git))
+-   [Repository Access: Compiling and Requesting Push Access](Repository_Access)
+-   [Git: HowTo and Repository Structure](Git)
 -   [Licensing / Legal](Legal)
 
 ### Programming
