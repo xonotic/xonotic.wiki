@@ -54,4 +54,4 @@ To run '_build.sh_' script, execute:
 
 `./build.sh`
 
-*Note:* you can run via absolute path.
+*Note:* you can execute via absolute path.
