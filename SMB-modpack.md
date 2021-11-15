@@ -26,11 +26,9 @@ Inside '_update.sh_', there is a line:
 
 Means that when you use '_update.sh_' with this line, the submodule content will be downloaded in your local computer where you've cloned the modpack repository.
 
-To run '_update.sh_' script, execute:
+To run '_update.sh_' script, you should go to the current directory where is this script and execute:
 
 `./update.sh`
-
-*Note:* you can execute via absolute path.
 
 ### Commit with submodule
 
@@ -50,8 +48,6 @@ Additionally, after done `git submodule update --remote --merge`, if you want to
 
 What this does is relate the directory path to the submodule '_xonotic_' directory inside the '_qcsrc_' folder. Thanks to this, makes possible to look at the '_mod_' folder having to relate the submodule directory '_xonotic/qcsrc_'.
 
-To run '_build.sh_' script, execute:
+To run '_build.sh_' script, you should go to the current directory where is this script and execute:
 
 `./build.sh`
-
-*Note:* you can execute via absolute path.
