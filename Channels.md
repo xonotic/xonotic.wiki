@@ -16,7 +16,7 @@ For a short introduction to IRC, [skip to the bottom of this page](Channels#gene
 
     #xonotic           - General purpose channel, bridged  to discord: https://discordapp.com/invite/0uxcsw1XMkaOB936
     #xonotic.cup       - Cup channel
-    #xonotic.duel      - Duel servers (PsyX, PAC)
+    #xonotic.duel      - Former channel for duel servers (PsyX, PAC)
     #xonotic.editing   - Channel for mapmakers, modelers, texturers, etc.
     #xonotic.maps      - Channel for xonotic.co
     #xonotic.pickup    - Pickup channel
@@ -66,7 +66,8 @@ Server channels:
     #pac.xon           - WTWRP, FPS, pacman non-Duel servers
     #Prophets.DM       - Prophets DM server
     #Prophets.Duel     - Prophets Insta 1v1 server
-    #Prophets.XDF      - Propehts DeFrag server
+    #Prophets.XDF      - Prophets DeFrag server
+    #psyx.servers      - PsyX servers
     #regulars.servers  - More The Regulars servers
     #smb.1v1           - HUB Duel servers
     #theregulars       - The Regulars InstaGib server
