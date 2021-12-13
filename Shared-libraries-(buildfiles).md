@@ -52,20 +52,6 @@ cp out/bin/libjpeg-62.dll ~/Games/xonotic/misc/buildfiles/win64/libjpeg.dll
 ### macOS
 Darkplaces loads `libjpeg.62.dylib`
 
-# libpng
-libpng is needed to display png images/textures
-
-### Windows
-Darkplaces loads `libpng16.dll` or `libpng16-16.dll` or `libpng15-15.dll` or `libpng15.dll` or `libpng14-14.dll` or `libpng14.dll` or `libpng12.dll`
-
-Obtainment instructions:
-* be sure to use a 1.16.X release
-* download MSYS2 Package [1] in x86 and x64 versions: https://packages.msys2.org/base/mingw-w64-libpng
-* use dll from `bin` folder
-
-### macOS
-Darkplaces loads `libpng16.16.dylib` or `libpng15.15.dylib` or `libpng14.14.dylib` or `libpng12.0.dylib`
-
 # zlib
 zlib is required to read *.pk3 files. Also it is a dependency of libpng and probably some other libraries.
 
@@ -98,6 +84,20 @@ cp out/bin/libzlib1.dll ~/Games/xonotic/misc/buildfiles/win64/zlib1.dll
 
 ### macOS
 Darkplaces loads `libz.dylib`
+
+# libpng
+libpng is needed to display png images/textures
+
+### Windows
+Darkplaces loads `libpng16.dll` or `libpng16-16.dll` or `libpng15-15.dll` or `libpng15.dll` or `libpng14-14.dll` or `libpng14.dll` or `libpng12.dll`
+
+Obtainment instructions:
+* be sure to use a 1.16.X release
+* download MSYS2 Package [1] in x86 and x64 versions: https://packages.msys2.org/base/mingw-w64-libpng
+* use dll from `bin` folder
+
+### macOS
+Darkplaces loads `libpng16.16.dylib` or `libpng15.15.dylib` or `libpng14.14.dylib` or `libpng12.0.dylib`
 
 # libfreetype
 Required for the Xolonium font
