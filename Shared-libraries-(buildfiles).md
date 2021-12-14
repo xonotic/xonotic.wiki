@@ -62,7 +62,7 @@ Obtainment instructions:
 * download as MSYS2 Package [1] in x86 and x64 versions: https://packages.msys2.org/base/mingw-w64-zlib
 * use dll from `bin` folder
 
-Cross-compiling: ** TODO : Remove the "lib" prefix so libpng can load it properly later! **
+Cross-compiling:
 
 ```
 ZLIBVER="1.2.11"
@@ -97,7 +97,7 @@ Obtainment instructions:
 * download MSYS2 Package [1] in x86 and x64 versions: https://packages.msys2.org/base/mingw-w64-libpng
 * use dll from `bin` folder
 
-Cross-compiling: (WARNING: RESULTING LIBRARY DOESN'T LOAD - THIS MUST BE ADJUSTED!)
+Cross-compiling:
 
 ```
 d0=$(pwd)
