@@ -171,7 +171,7 @@ cmake -DCMAKE_TOOLCHAIN_FILE="$d0/x86_64-w64-mingw32.cmake" -DBUILD_SHARED_LIBS=
 make
 make install
 cd "$d0"
-cp out/bin/libogg.dll ~/Games/xonotic/misc/buildfiles/win64/libogg.dll
+cp out/bin/libogg.dll ~/Games/xonotic/misc/buildfiles/win64/ogg.dll
 ```
 
 ### macOS
