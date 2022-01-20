@@ -1,6 +1,6 @@
 Matrix
 ---
-Chat rooms can be organised into groups called Spaces.  
+Matrix rooms can be organised into groups called Spaces.  
 The rooms hosted and moderated by the [Team](https://xonotic.org/team) are members of [#official:xonotic.org](https://matrix.to/#/#official:xonotic.org)  
 
 General chat and help in [#main:xonotic.org](https://matrix.to/#/#main:xonotic.org)  
