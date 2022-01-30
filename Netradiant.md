@@ -3,7 +3,7 @@ NetRadiant - A Stabilized Q3 Map Editor
 
 ![](assets/images/netradiant.png)
 
--   [Download NetRadiant](Download NetRadiant) (missing)
+[Website with download links](https://netradiant.gitlab.io)
 -   [Additional map editor features](Additional map editor features) (missing)
 -   [Additional map compiler features](Additional map compiler features) (missing)
 -   [Complete list of entity keys](Complete-list-of-entity-keys)
