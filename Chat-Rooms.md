@@ -38,6 +38,7 @@ Clan channels:
     #clanexe             - .exe
     #dietunichtguten     - Die Tunichtguten
     #evil.ant.colony     - Evil Ant Colony
+    #hater.xonotic       - The Haters
     #Lover               - Lovers
     #kwestion            - Kwestion
     #mon.xonotic         - Monks of Nexuiz
