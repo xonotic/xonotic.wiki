@@ -1,9 +1,9 @@
 Matrix
 ---
-Matrix rooms are organised into groups called Spaces to make it easier to find all the rooms for a community.  
+[Matrix](https://matrix.org/docs/guides/introduction) rooms are organised into groups called Spaces to make it easier to find all the rooms for a community.  
 The [Xonotic Team](https://xonotic.org/team) maintains the [#official:xonotic.org](https://matrix.to/#/#official:xonotic.org) Space.  
 
-If your client doesn't support Spaces you can access individual rooms directly.  
+You can also join individual rooms directly.  
 | | |
 | ------ | ------ |
 | [#main:xonotic.org](https://matrix.to/#/#main:xonotic.org) | General chat and help |
