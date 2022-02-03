@@ -1,10 +1,14 @@
 Matrix
 ---
-Matrix rooms can be organised into groups called Spaces.  
-The rooms hosted and moderated by the [Team](https://xonotic.org/team) are members of [#official:xonotic.org](https://matrix.to/#/#official:xonotic.org)  
+Matrix rooms are organised into groups called Spaces to make it easier to find all the rooms for a community.  
+The [Xonotic Team](https://xonotic.org/team) maintains the [#official:xonotic.org](https://matrix.to/#/#official:xonotic.org) Space.  
 
-General chat and help in [#main:xonotic.org](https://matrix.to/#/#main:xonotic.org)  
-Developer chat in [#dev:xonotic.org](https://matrix.to/#/#dev:xonotic.org)
+If your client doesn't support Spaces you can access individual rooms directly.  
+| | |
+| ------ | ------ |
+| [#main:xonotic.org](https://matrix.to/#/#main:xonotic.org) | General chat and help |
+| [#mapping:xonotic.org](https://matrix.to/#/#mapping:xonotic.org) | Mapping, modelling, texturing & shaders |
+| [#dev:xonotic.org](https://matrix.to/#/#dev:xonotic.org) | Development |
 
 IRC
 ---
