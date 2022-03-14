@@ -223,7 +223,7 @@ More info inside the code where you can draw/print HUD and menu:
 Important changes about menus we could learn of:
 - [**Terms of Service in window display and in multiplayer dialog**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/commit/19bd3a4f)
 
-(Still WIP)
+(WIP)
 - [**Merge request about welcome dialog**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/merge_requests/985)
 - [**Merge request about buttons in campaign, quit and multiplayer and the game menu**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/merge_requests/900)
 <br />
