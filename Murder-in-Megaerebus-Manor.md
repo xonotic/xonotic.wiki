@@ -47,9 +47,19 @@ If the Karma is lower, the player can be banned temporarily to avoid teamkills o
 
 <img src="uploads/a1525b91e1519d2786431a2e5b43e69b/MenuMMM.jpg" alt="MenuMMM" width="400"/>
 
+<br/>
+<br/>
+<br/>
+<br/>
+
 - Gameplay:
 
 <img src="uploads/24d3a6caec031b68d70856f62982d96c/gameplayCivilian.jpg" alt="gameplayMMM" width="400"/>
+
+<br/>
+<br/>
+<br/>
+<br/>
 
 - Detective role, when you use Shockwave weapon shooting dead players to see who killed them:
 
@@ -57,9 +67,18 @@ If the Karma is lower, the player can be banned temporarily to avoid teamkills o
 
 <img src="uploads/46162b4daff7255e5eab7637665426a4/detectiveUsingShockwaveSlime.jpg" alt="detectiveUsingShockwaveSlime" width="400"/>
 
+<br/>
+<br/>
+<br/>
+<br/>
+
 - Karma score, plus end of the round, everyone show their role, Murderers are revealed when round is over:
 
 <img src="uploads/b9dd72b8571010e06ba5ee3d0be68845/karmaSystem.jpg" alt="karmaScore" width="400"/>
+
+<br/>
+<br/>
+<br/>
 
 
 # Rules
@@ -213,7 +232,9 @@ Moreover, you can enable this gamemode in the console using this command:
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
 
-~~Before, there was someone else who used to work on that project, but it was separate and not entirely open. Data is from 2019.~~
+~~Previously and similarly, there was someone else who used to work on that kind of project, but it was separate and not entirely open. Data is from 2019.~~
 
-~~[Obsolete reference](https://gitlab.com/xonotic/xonotic/-/wikis/Trouble-in-Terrorist-Town)~~
+~~[obsolete reference](https://gitlab.com/xonotic/xonotic/-/wikis/Trouble-in-Terrorist-Town)~~
