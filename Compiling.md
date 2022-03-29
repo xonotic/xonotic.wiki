@@ -11,7 +11,8 @@ The builds will be dynamically linked except for d0_blind_id which is statically
 
 **Most people reading this will want `make update-beta && make client`.**  
 
-## Build Dependencies
+## System package dependencies
 ### Debian
-`build-essential automake libgmp-dev libjpeg-dev libpng-dev libcurl-dev libsdl2-dev`  
-*Note: Debian's `libjpeg-dev` metapackage pulls in `libjpeg62-turbo-dev`*
+Build: `build-essential automake libgmp-dev libjpeg-dev libpng-dev libsdl2-dev`  
+Runtime: `libfreetype6 curl rsync`  
+*Note: Debian's `libjpeg-dev` metapackage pulls in `libjpeg62-turbo-dev`*  
