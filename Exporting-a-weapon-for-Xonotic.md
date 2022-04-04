@@ -2,7 +2,9 @@
 
 Blender version recommended: 2.79b or later *(if you want to contribute, it's strongly important use 2.79b for compatibility cases, they need to open from this version).*
 
-Requires [iqm plugin](https://gitlab.com/xonotic/iqm) as addon for Blender. 
+Requires these following tools (addons) for Blender:
+- [IQM exporter](https://gitlab.com/xonotic/iqm) to export IQM files.
+- [MD3 importer/exporter](https://github.com/neumond/blender-md3) to import/export MD3 files.
 
 # Introduction to export a weapon
 **Keep in mind about weapon systems:**
