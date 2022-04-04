@@ -35,4 +35,11 @@ otherwise resulting data block will be filled with zeroes.
 <img src="uploads/c48fb7565453eab24faca2d6ffec4347/Md3_textures.png" alt="Md3_textures" width="360" />
 <br />
 <br />
+If you didn't this, the model will be invisible and it won't be able to interact shaders.
+<br />
+<br />
 [Blender reference about UV in MD3](https://archive.blender.org/wiki/index.php/Extensions:2.6/Py/Scripts/Import-Export/MD3/)
+
+# Starting to export
+
+Before to export, you need to select all objects in the scene.
