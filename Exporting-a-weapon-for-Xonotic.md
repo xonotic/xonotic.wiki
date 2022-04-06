@@ -1,10 +1,15 @@
-## WARNING: This tutorial is under construction!
+## :rotating_light: :warning: WARNING: This tutorial is under construction! :warning: :rotating_light: 
 
-Blender version recommended: 2.79b or later *(if you want to contribute, it's strongly important use 2.79b for compatibility cases, they need to open from this version).*
+# Modeling requirements
+### To follow this, you need knowledge about modeling using Blender
+
+Blender version recommended: 2.79b or later
 
 Requires these following tools (addons) for Blender:
 - [IQM exporter](https://gitlab.com/xonotic/iqm) to export IQM files.
 - [MD3 importer/exporter](https://github.com/neumond/blender-md3) to import/export MD3 files.
+
+***IMPORTANT NOTE**: if you want to contribute, it's strongly important use 2.79b version for compatibility cases, they need to open from this version. Share the .blend file saved from 2.79b, make sure to work properly for this version!*
 
 # Introduction to export a weapon
 **Keep in mind about weapon systems:**
