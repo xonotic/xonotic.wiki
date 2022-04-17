@@ -1,4 +1,4 @@
-# This article looks complete, [old methodology](#old-methodology) isn't a very complete section due to  the obsolescence
+_This article looks complete, [old methodology](#old-methodology) isn't a very complete section due to  the obsolescence_
 
 # Modeling requirements
 ### To follow this, you need knowledge about modeling using Blender
@@ -70,7 +70,7 @@ Moreover, watch out about position and rotation. `h_*.iqm` alterates the positio
 
 `g_*` and `v_*` MUST contain one bone. The animations can't be included. It isn't like `h_*`.
 
-The animations are `fire`, `fire2`, `idle` and `reload`.
+The required animations are `fire`, `fire2`, `idle` and `reload`.
 
 # New methodology
 
