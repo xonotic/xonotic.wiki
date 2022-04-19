@@ -1,4 +1,4 @@
-_This article looks complete, [old methodology](#old-methodology) isn't a very complete section due to  the obsolescence_
+_This article looks complete, [old methodology](#old-methodology) isn't a very complete section due to  the obsolescence._
 
 # Modeling requirements
 ### To follow this, you need knowledge about modeling using Blender
@@ -177,9 +177,9 @@ Before to export, you need to select all objects and bones in the scene. (Pressi
 
 <br/>
 <br/>
-There's a post from InsideQC Forums explaining about IQM:
+For `h_*.iqm`, you will need to make a simple plane with a scale reduced to 0.01 and the following bones attached: `tag_weapon`, `tag_shell` and `tag_shot`.
 
-For `h_*.iqm`, you will need to do this:
+There's a post from InsideQC Forums explaining about IQM:
 
 There is a simple way:
 
