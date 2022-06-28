@@ -1,7 +1,7 @@
 Mapping - Introduction
 ======================
 
-Welcome to the wonderful world of mapping, this tutorial will lead you through the fundamentals of mapping for xonotic.
+Welcome to the wonderful world of mapping, this tutorial will lead you through the fundamentals of mapping for Xonotic.
 Many of these tutorials may also useful for other games that use the quake3map2 map format.
 
 REQUIREMENTS
