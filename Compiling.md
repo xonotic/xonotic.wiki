@@ -13,5 +13,5 @@ Invoking `make` or `make help` in the Xonotic directory will print the supported
 
 ## System package dependencies
 ### Debian
-Build: `build-essential automake libgmp-dev libjpeg-dev libpng-dev libsdl2-dev`  
-Runtime: `libfreetype6 curl rsync`  
+Build: `build-essential automake libgmp-dev libjpeg-dev libsdl2-dev`  
+Runtime: `libfreetype6 libpng libcurl rsync`  
