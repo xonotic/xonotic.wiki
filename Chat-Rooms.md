@@ -6,7 +6,8 @@ The [Xonotic Team](https://xonotic.org/team) maintains [![#space:xonotic.org](ht
 You can also join individual rooms directly.  
 | | |
 | ------ | ------ |
-| [![#main:xonotic.org](https://xonotic.org/badgen/matrix/members/main/xonotic.org?color=blue)](https://matrix.to/#/#main:xonotic.org) | General chat and help |
+| [![#main:xonotic.org](https://xonotic.org/badgen/matrix/members/main/xonotic.org?color=blue)](https://matrix.to/#/#main:xonotic.org) | Main chat and help |
+| [![#offtopic:xonotic.org](https://xonotic.org/badgen/matrix/members/offtopic/xonotic.org?color=blue)](https://matrix.to/#/#offtopic:xonotic.org) |  |
 | [![#mapping:xonotic.org](https://xonotic.org/badgen/matrix/members/mapping/xonotic.org?color=blue)](https://matrix.to/#/#mapping:xonotic.org) | Mapping, modelling, texturing & shaders |
 | [![#dev:xonotic.org](https://xonotic.org/badgen/matrix/members/dev/xonotic.org?color=blue)](https://matrix.to/#/#dev:xonotic.org) | Development |
 
