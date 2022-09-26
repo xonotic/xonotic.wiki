@@ -1,4 +1,4 @@
-This mod is in use on the XONOTIC.RU and Archlinux Club servers and contains the following modifications:
+This mod is in use on the XONOTIC.RU and Archlinux Club servers, maintained by h0tc0d3, and contains the following modifications:
 
 - Bot aim improvements
   - https://gitlab.com/xonotic/xonotic-data.pk3dir/-/merge_requests/1063
