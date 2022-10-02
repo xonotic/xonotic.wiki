@@ -33,7 +33,7 @@ This mod is in use on the Archlinux Club servers, maintained by h0tc0d3, and con
   - [https://gitlab.com/xonotic/xonotic-data.pk3dir/-/merge_requests/1044](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/merge_requests/1044)
   - [https://gitlab.com/xonotic/xonotic-data.pk3dir/-/merge_requests/1070](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/merge_requests/1070)
 
-Complete source code (except possibly for server-only changes that do not affect csprogs.dat or other code sent to clients) to be found on [https://gitlab.com/h0tc0d3/xonotic-data.pk3dir/-/commits/master](https://gitlab.com/h0tc0d3/xonotic-data.pk3dir/-/commits/master)
+Complete source code (except possibly for server-only changes that do not affect csprogs.dat or other code sent to clients) to be found on [https://gitlab.com/h0tc0d3/xonotic-data.pk3dir/-/commits/archlinuxclub/](https://gitlab.com/h0tc0d3/xonotic-data.pk3dir/-/commits/archlinuxclub/)
 
 Build command:
 
