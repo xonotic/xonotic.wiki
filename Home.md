@@ -109,7 +109,7 @@ Other mutators:
 ### [Mods](Mods)
 - [SMB modpack (contains git dev guide about how is built)](SMB-modpack)
 - [BaI mod](BaI-mod)
-- [Archlinux Club mod](Archlinux-Club-mod)
+- [Fresh Meat Mod](Freesh-Meat-Mod)
 
 ### Misc
 -   [Autobuilds](Autobuilds)
