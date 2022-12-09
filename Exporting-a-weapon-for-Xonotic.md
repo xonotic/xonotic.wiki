@@ -30,8 +30,8 @@ Requires these following tools (addons) for Blender:
 Optional:
 - [MD3 importer/exporter](https://github.com/neumond/blender-md3) to import/export MD3 files.
 
-***IMPORTANT NOTE**: if you want to contribute, it's strongly important use 2.79b version for compatibility cases, they need to open from this version. Share the .blend file using 2.79b or earlier , make sure to work properly from this version!*<br/>
-*If the version of a file is later than 2.79b, we may to make some tweaks and become tedious.*
+***IMPORTANT NOTE**: if you want to contribute, it's strongly recommended using 2.79b version for compatibility cases, they need to open from this version. Share the .blend file using 2.79b or earlier , make sure to work properly from this version!*<br/>
+*If the version of a file is later than 2.79b, maybe some tweaks would need to take and would become tedious.*
 
 # Introduction to export a weapon
 **Keep in mind about weapon systems:**
