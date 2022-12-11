@@ -49,3 +49,8 @@ Standalone Mods / Free Games
 -   [GPL Nexuiz](http://www.alientrap.org/nexuiz/)
 -   [Blood Omnicide](http://www.legacy-of-kain.ru/bo1/omnicide_eng.shtml)
 -   [Strap-on-bomb Car](http://www.kot-in-action.com/)
+
+Misc
+====
+
+- [`modeldecompile` tool](modeldecompile-tool)
