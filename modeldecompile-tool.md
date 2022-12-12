@@ -1,4 +1,4 @@
-`modeldecompile` is a powerful command, decompiles any model format (DPM, IQM, MD3, ...).
+`modeldecompile` is a powerful command, decompiles any model format (DPM, IQM, MD3, BSP, ...).
 
 [**LegendGuard**](https://gitlab.com/LegendaryGuard) discovered something magical, if you put the .dpm file and .dpm.framegroups file (also, .iqm, .iqm.framegroups, md3...) in 
 <br/> (`darkplaces_game` can be `xonotic`, `quake`, `wrath` or any DarkPlaces game)
