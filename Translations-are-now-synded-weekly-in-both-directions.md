@@ -2,7 +2,7 @@ Translations are managed via [Transifex](https://www.transifex.com/team-xonotic/
 
 Create an account on Transifex and send a request to join a language team. Once your request has been approved, you can submit suggestions or translations directly through the Transifex interface, or by editing the PO file with an external editor, such as [Poedit](https://poedit.net/) (Transifex allows you to download and upload PO files).
 
-Translations are automatically synced every day from Transifex to the [xonotic-data.pk3dir](https://gitlab.com/xonotic/xonotic-data.pk3dir) git repository and once a week in the opposite direction (may add new translatable strings or change the existing ones).
+Translations are synced once a week from Transifex to the [xonotic-data.pk3dir](https://gitlab.com/xonotic/xonotic-data.pk3dir) git repository as well as in the opposite direction (may add new translatable strings or change the existing ones).
 
 Translation guidelines and good practices
 =========================================
