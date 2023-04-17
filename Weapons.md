@@ -242,25 +242,29 @@ The Ball Stealer currently looks identical to the Port-O-Launch.
 
 Overkill Weapons
 =======
-Overkill is a rule set that introduces a few new weapons. NOTE: This section is incomplete.
+Overkill is a rule set that introduces a few new weapons.
 
 Heavy Machine Gun (HMG)
 --------------
 ![]() ![](http://pics.nexuizninjaz.com/images/52z87krpcqf0hp5r7we8.jpg)
 
-- Primary fire: ???
-- Secondary fire: ???
-- Ammo: ???
-- Impulse: ???
+The heavy machine gun rapidly fires bullets at an alarming rate. It is faster and way more powerful than the regular machine gun. It has a limited magazine size and needs to be reloaded when the magazine is empty. You can reload manually with the reload key (default: R).
+
+-   Primary fire: Rapidly fire bullets.
+-   Secondary fire: Fire a free blaster shot that deals no damage but has strong knockback. Useful to push yourselves and others.
+-   Ammo: Bullets (magazine size: 60)
+-   Impulse: ???
 
 Rocket Propelled Chainsaw (RPC)
 --------------
 ![]() ![](http://pics.nexuizninjaz.com/images/32pv09r0pddyvzioog3g.jpg)
 
-- Primary fire: ???
-- Secondary fire: ???
-- Ammo: ???
-- Impulse: ???
+This is basically a rocket launcher. It fires slow rockets which deal a lot of damage with a large radius. If you're not careful with this, you can explode yourselves.
+
+-   Primary fire: Fire a rocket.
+-   Secondary fire: Fire a free blaster shot that deals no damage but has strong knockback. Useful to push yourselves and others.
+-   Ammo: Rockets
+-   Impulse: ???
 
 Silly and experimental weapons
 ==============================
