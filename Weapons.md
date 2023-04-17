@@ -246,7 +246,7 @@ Overkill is a rule set that introduces a few new weapons.
 
 Heavy Machine Gun (HMG)
 --------------
-![]() ![](http://pics.nexuizninjaz.com/images/52z87krpcqf0hp5r7we8.jpg)
+![](http://pics.nexuizninjaz.com/images/52z87krpcqf0hp5r7we8.jpg)
 
 The heavy machine gun rapidly fires bullets. It is way more powerful than the regular machine gun. It has a limited magazine size and needs to be reloaded when the magazine is empty. You can reload manually with the reload key (default: R).
 
@@ -257,7 +257,7 @@ The heavy machine gun rapidly fires bullets. It is way more powerful than the re
 
 Rocket Propelled Chainsaw (RPC)
 --------------
-![]() ![](http://pics.nexuizninjaz.com/images/32pv09r0pddyvzioog3g.jpg)
+![](http://pics.nexuizninjaz.com/images/32pv09r0pddyvzioog3g.jpg)
 
 This is basically a rocket launcher. It fires slow rockets which deal a lot of damage with a large radius. If you're not careful with this, you can explode yourselves.
 
