@@ -248,7 +248,7 @@ Heavy Machine Gun (HMG)
 --------------
 ![]() ![](http://pics.nexuizninjaz.com/images/52z87krpcqf0hp5r7we8.jpg)
 
-The heavy machine gun rapidly fires bullets at an alarming rate. It is faster and way more powerful than the regular machine gun. It has a limited magazine size and needs to be reloaded when the magazine is empty. You can reload manually with the reload key (default: R).
+The heavy machine gun rapidly fires bullets. It is way more powerful than the regular machine gun. It has a limited magazine size and needs to be reloaded when the magazine is empty. You can reload manually with the reload key (default: R).
 
 -   Primary fire: Rapidly fire bullets.
 -   Secondary fire: Fire a free blaster shot that deals no damage but has strong knockback. Useful to push yourselves and others.
