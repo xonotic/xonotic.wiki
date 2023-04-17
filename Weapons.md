@@ -43,8 +43,8 @@ Arc
 ![](http://pics.nexuizninjaz.com/images/wnzvov3b9ifmkj3v3p5v.jpg) ![](http://pics.nexuizninjaz.com/images/lkyzjkd5f6gx6wx33ahr.jpg)
 
 -   Primary fire: Hold pressed to fire a straight beam of energy that damages enemies and heals team mates.
+-   Secondary fire (in version 0.8.5): Rapidly fire energy beams.
 -   Secondary fire (in version 0.8.2): Fire a more powerful beam of energy. Needs a cooldown after this attack.
--   Secondary fire (in developer version): Rapidly fire green energy balls.
 -   Ammo: Cells
 -   Impulse: 3/249
 
