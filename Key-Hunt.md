@@ -29,7 +29,7 @@ Finally, you can drop a key by pressing the “Drop flag/key” control. It's [F
 Scoring
 -------
 
-In Key Hunt, the score depends on the number of teams in the game. As of 0.8.2, the scoring (by default) is as follows:
+In Key Hunt, the score depends on the number of teams in the game. As of 0.8.5, the scoring (by default) is as follows:
 
 | Action                                | 4 teams       | 3 teams | 2 teams | Notes                                              |
 |:-------------------------------------:|:-------------:|:-------:|:-------:|:--------------------------------------------------:|
