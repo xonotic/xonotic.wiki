@@ -1,15 +1,8 @@
-`modeldecompile` is a powerful command, decompiles any model format (DPM, MDL, IQM, MD3, BSP, ...).
+`modeldecompile` is a powerful command that decompiles any model format (DPM, MDL, IQM, MD3, BSP, etc...) to OBJ. It's available in any Darkplaces game including Xonotic and can decompile any model (weapon, player or any object/entity) present in the game filesystem (in the game installation directory and in the `data` directory inside [your user directory](http://www.xonotic.org/faq/#config).
 
-[**LegendGuard**](https://gitlab.com/LegendaryGuard) discovered something magical, if you put the .dpm file and .dpm.framegroups file (also .iqm, .iqm.framegroups, ...) in 
-<br/> (`darkplaces_game` can be `xonotic`, `quake`, `wrath` or any DarkPlaces game)
-- Windows: `%USERPROFILE%\Saved Games\darkplaces_game\data\` <br/> 
-- Linux: `~/.darkplaces_game` <br/>
-- Mac: `~/Library/Application Support/darkplaces_game`
-- Or in `darkplaces_game-data.pk3dir` directory.
+Usage example: `modeldecompile models/weapons/v_crylink.md3`
 
-the tool decompiles the mesh and the animations of a model in one action (the animations aren't distributed per actions).
-
-No matter if the model is a weapon, a player or any object/entity.
+It decompiles the mesh and the animations of a model in one action (the animations aren't distributed per actions).
 
 An example of a .framegroups file from a player model (`okrobot1.dpm.framegroups`):
 
@@ -61,4 +54,3 @@ After, select the armature of the imported model (orange highlighted) and import
 Result (video): https://streamable.com/1egthv 
 
 The actions can be created with the imported one to separate the keyframes of every animation.
-<br/>
