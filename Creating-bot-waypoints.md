@@ -1,7 +1,5 @@
 Xonotic bots require waypoints to roam about the map and find items such as CTF flags, weapons and health packs. In this guide we are gonna see how to create a good network of waypoints for them.
 
-Note that many of the new features described here can be found **only in recent Xonotic Git builds and autobuilds**.
-
 ## Creating waypoints
 
 #### Selecting the proper game mode
