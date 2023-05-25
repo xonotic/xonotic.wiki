@@ -138,6 +138,9 @@ Other mutators:
 -   [Event logging](Event-logging)
 -   [Score logging](Score-logging)
 
+### Moderation
+-   [Moderation tools](Moderation-tools)
+
 ### Troubleshooting
 -   [Performance](https://forums.xonotic.org/showthread.php?tid=7374&pid=80938#pid80938)
 
