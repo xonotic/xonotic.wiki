@@ -7,15 +7,15 @@ The modpack build works using a submodule from '_xonotic-data.pk3dir_' from the 
 
 Uses **update.sh** and **build.sh** shell script files. 
 
-You can create mods from this modpack like: 
-- **[Quake](https://github.com/MarioSMB/modpack/tree/quake)**
-<img src="uploads/a622ef2d5c0c5ca81d6f044c452293eb/quake_mod_sample.jpg" alt="quake_mod_sample" width=500 />
+### You can create mods from the modpack like: 
+### **[Quake](https://github.com/MarioSMB/modpack/tree/quake)**
+<img src="uploads/a622ef2d5c0c5ca81d6f044c452293eb/quake_mod_sample.jpg" alt="quake_mod_sample" width=550 />
 
-- **[Prydon Gate](https://github.com/MarioSMB/modpack/tree/prydon)**
-<img src="uploads/2dd93a2f8ce7b22400c32535c9fad392/prydon_mod_sample.jpg" alt="prydon_mod_sample" width=500 />
+### **[Prydon Gate](https://github.com/MarioSMB/modpack/tree/prydon)**
+<img src="uploads/2dd93a2f8ce7b22400c32535c9fad392/prydon_mod_sample.jpg" alt="prydon_mod_sample" width=550 />
 
-- **[Suwa Moriya 64](https://github.com/MarioSMB/modpack/tree/moriya)**
-<img src="uploads/33a69c4499702fbf8592766ebae04c34/suwa_moriya_64_mod_sample.jpg" alt="suwa_moriya_64_mod_sample" width=500 />
+### **[Suwa Moriya 64](https://github.com/MarioSMB/modpack/tree/moriya)**
+<img src="uploads/33a69c4499702fbf8592766ebae04c34/suwa_moriya_64_mod_sample.jpg" alt="suwa_moriya_64_mod_sample" width=550 />
 
 # How submodule works, update.sh and build.sh
 
