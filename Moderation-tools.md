@@ -73,13 +73,13 @@ To see the ban list, use `bans`.
   * `votebans`
   * `playbans`
 
-#### From a server
+#### From the whole server
 
-- Kick and/or ban from server
+- Kick and/or ban from the server
   * `kick #player_id`
   * `ban <player_IP_address/key_hash> <bantime in seconds> <reason>`
   * `kickban #player_id`
-- Unban from server
+- Unban from the server
   * `unban <player_IP_address/key_hash>`
-- List bans from server
+- List bans from the server
   * `bans`
