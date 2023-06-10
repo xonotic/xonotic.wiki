@@ -35,6 +35,8 @@ To allow a player to play again instead of being forced to spectate, use `unplay
 To see the list of players forced to spectate, use `playbans`.
 <br/><br/>
 
+- `g_playban_minigames 1` disallows the banned players from playing, trying to play minigames. (This cvar is set 0 by default).
+
 ## How can I ban people?
 
 As **server admin**, doing that can be pretty harsh. Use this last resource if you decided definitely that it is what you want to do. <br/>
