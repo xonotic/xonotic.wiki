@@ -599,6 +599,7 @@ Dustin Geeraert,
 Garth Hendy
 
 **Description**: A very large open map designed after an offshore oil rig
+*Removed in*: 0.8.5
 
 
 Red Planet
