@@ -317,28 +317,6 @@ Nexball Arena
  
 **Description**: Small, simple, enclosed arena for finding out who’s the true nexball champion! No obstacles in the way...
 
-Oilrig
-----------
-
-[![](http://pics.nexuizninjaz.com/images/qijflf28fyeza9ltrrfh_thumb.jpg)](http://pics.nexuizninjaz.com/images/qijflf28fyeza9ltrrfh.jpg)
-
-**Gamemodes**:
-[Clan Arena](Clan Arena);
-[Deathmatch](Deathmatch);
-[Freeze Tag](Freeze Tag);
-[Keepaway](Keepaway);
-[Key Hunt](Key Hunt);
-[Last Man Standing](Last Man Standing);
-[Team Deathmatch](Team Deathmatch)
-
-**Author**:
-Tronyn,
-[Debugger](https://forums.xonotic.org/member.php?action=profile&uid=222),
-[SavageX](http://forums.xonotic.org/member.php?action=profile&uid=91),
-Dustin Geeraert,
-Garth Hendy
-
-**Description**: A very large open map designed after an offshore oil rig
 
 Running Man
 -----------
@@ -598,6 +576,30 @@ Newtonian Nightmare
 **Description**: The modified physics of this orbiting battleground is Sir Isaac's worst nightmare
 
 *Removed in*: 0.8.1
+
+Oilrig
+----------
+
+[![](http://pics.nexuizninjaz.com/images/qijflf28fyeza9ltrrfh_thumb.jpg)](http://pics.nexuizninjaz.com/images/qijflf28fyeza9ltrrfh.jpg)
+
+**Gamemodes**:
+[Clan Arena](Clan Arena);
+[Deathmatch](Deathmatch);
+[Freeze Tag](Freeze Tag);
+[Keepaway](Keepaway);
+[Key Hunt](Key Hunt);
+[Last Man Standing](Last Man Standing);
+[Team Deathmatch](Team Deathmatch)
+
+**Author**:
+Tronyn,
+[Debugger](https://forums.xonotic.org/member.php?action=profile&uid=222),
+[SavageX](http://forums.xonotic.org/member.php?action=profile&uid=91),
+Dustin Geeraert,
+Garth Hendy
+
+**Description**: A very large open map designed after an offshore oil rig
+
 
 Red Planet
 -----------
