@@ -626,4 +626,4 @@ Red Planet
 
 **Description**: A large facility on a red dusty planet
 
-*Removed in*: 0.8
+**Removed in**: 0.8
