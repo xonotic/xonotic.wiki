@@ -1,4 +1,3 @@
-
 ## Overview
 
 While this page will focus on the official monsters that ship with the game, other monsters from popular Xonotic mods will be included. Some monsters described in this section come from Quake I, the descriptions for those are mirrored from this [wiki](https://quakewiki.org/wiki/Category:Monsters).
@@ -27,13 +26,15 @@ Wyvern is a dragon that was said to breathe fire or to possess a poisonous breat
 
 ## Shambler
 
-![xonotic20230616230550-00.jpg](uploads/4846409eef51aa79ba47169c666fd8d1/xonotic20230616230550-00.jpg)
+![xonotic20230616230550-00.jpg](uploads/3472a53956c46725e1190936d916abcd/xonotic20230616230550-00.jpg)
 
 Shamblers are truly a force to be feared. They tend to have an immense amount of health and take only half the damage from explosions. His pride and joy is his lightning energy attack. His attacks are throwing electro balls, if the prey is near to him, he will attack with his claws.
 
+_Note: The internal file is named "golem.qc"_ 
+
 ## Mage
 
-![4eg.jpg](uploads/bc616f2e01318d8e0f5e267ffd3d8b50/4eg.jpg)
+![4eg.jpg](uploads/801998e5644db63a5946c46a29ddec85/4eg.jpg)
 
 Mage is capable of developing magic with his powerful knowledge that he learned and practiced during his spell sciences. Sometimes the mage can give regeneration to the owner and sometimes makes the owner pay the health for his needs to be with him. The mage attacks launching magic balls, this spell attack is called as "Mage spike".
 
