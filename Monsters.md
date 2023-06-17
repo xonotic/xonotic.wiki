@@ -2,7 +2,7 @@
 
 While this page will focus on the official monsters that ship with the game, other monsters from popular Xonotic mods will be included. Some monsters described in this section come from Quake I, the descriptions for those are mirrored from this [wiki](https://quakewiki.org/wiki/Category:Monsters).
 
-_Note: Some features may be disabled and/or missing from this wiki page_.
+_Note: Some features may be missing from this wiki page_.
 
 # Vanilla monsters
 
@@ -30,7 +30,7 @@ Wyvern is a dragon that was said to breathe fire or to possess a poisonous breat
 
 Shamblers are truly a force to be feared. They tend to have an immense amount of health and take only half the damage from explosions. His pride and joy is his lightning energy attack. His attacks are throwing electro balls, if the prey is near to him, he will attack with his claws.
 
-_Note: The internal file is named "golem.qc"_ 
+_Note: The internal file is named "golem.qc"_
 
 ## Mage
 
