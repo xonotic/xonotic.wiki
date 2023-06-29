@@ -53,19 +53,22 @@ The following modes are the more popular ones:
 -   [Freeze Tag](Freeze-Tag)
 -   [Keepaway](Keepaway)
 -   [Key Hunt](Key-Hunt)
+-   [Mayhem](Mayhem)
 -   [Race CTS](Race-CTS)
 -   [Team Deathmatch](Team-Deathmatch)
--   [Mayhem](Mayhem)
+-   [Team Mayhem](Team-Mayhem)
+-   [Team Keepaway](Team-Keepaway)
+
 
 The following modes are available, although slightly less common than the above:
 
--   [Survival](Survival)
 -   [Assault](Assault)
 -   [Domination](Domination)
 -   [Last Man Standing](Last-Man-Standing)
 -   [Nexball](Nexball)
 -   [Onslaught](Onslaught)
 -   [Race](Race)
+-   [Survival](Survival)
 
 Old/experimental modes:
 
