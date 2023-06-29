@@ -55,15 +55,20 @@ The following modes are the more popular ones:
 -   [Key Hunt](Key-Hunt)
 -   [Race CTS](Race-CTS)
 -   [Team Deathmatch](Team-Deathmatch)
+-   [Mayhem](Mayhem)
 
 The following modes are available, although slightly less common than the above:
 
+-   [Survival](Survival)
 -   [Assault](Assault)
 -   [Domination](Domination)
 -   [Last Man Standing](Last-Man-Standing)
 -   [Nexball](Nexball)
 -   [Onslaught](Onslaught)
 -   [Race](Race)
+
+Old/experimental modes:
+
 -   [Invasion](Invasion) (experimental)
 -   [Arena](Arena) (removed)
 
