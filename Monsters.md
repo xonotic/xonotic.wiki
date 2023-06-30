@@ -1,6 +1,6 @@
 ## Overview
 
-While this page will focus on the official monsters that ship with the game, other monsters from popular Xonotic mods will be included. Some monsters described in this section come from Quake I, the descriptions for those are mirrored from this [wiki](https://quakewiki.org/wiki/Category:Monsters).
+While this page will focus on the official monsters that ship with the game, other monsters from popular Xonotic mods will be included. Some monsters described in this section come from Quake and the descriptions for those are mirrored from this [wiki](https://quakewiki.org/wiki/Category:Monsters).
 
 _Note: Some features may be missing from this wiki page_.
 
