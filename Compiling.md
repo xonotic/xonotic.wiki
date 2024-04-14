@@ -13,7 +13,7 @@ Invoking `make` or `make help` in the Xonotic directory will print the supported
 
 ## System package dependencies
 ### Debian
-Build (client): `build-essential automake libgmp-dev libjpeg-dev libsdl2-dev`  
-Build (server): `build-essential automake libgmp-dev libjpeg-dev zlib1g-dev`  
+Build (client): `build-essential automake libtool libgmp-dev libjpeg-dev libsdl2-dev`  
+Build (server): `build-essential automake libtool libgmp-dev libjpeg-dev zlib1g-dev`  
 Runtime (client): `curl rsync libpng16-16 libfreetype6 libvorbisfile3`  
 Runtime (server): `curl rsync libpng16-16`  
