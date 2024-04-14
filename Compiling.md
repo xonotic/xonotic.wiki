@@ -15,5 +15,5 @@ Invoking `make` or `make help` in the Xonotic directory will print the supported
 ### Debian
 Build (client): `build-essential automake libgmp-dev libjpeg-dev libsdl2-dev`  
 Build (server): `build-essential automake libgmp-dev libjpeg-dev zlib1g-dev`  
-Runtime (client): `libcurl rsync libpng libfreetype6 libvorbisfile`  
-Runtime (server): `libcurl rsync libpng`  
+Runtime (client): `curl rsync libpng16-16 libfreetype6 libvorbisfile3`  
+Runtime (server): `curl rsync libpng16-16`  
