@@ -6,7 +6,7 @@ How to get your system all set up to start mapping
 
 ### Step 1 (optional): Obtain the mapping support
 
-If you didn’t already, download the [mapping support zip](http://dl.xonotic.org/xonotic-0.8.5-mappingsupport.zip).  
+If you didn’t already, download the [mapping support zip](http://dl.xonotic.org/xonotic-0.8.6-mappingsupport.zip).  
 This is only needed if you use an old version of NetRadiant or another map editor (including NetRadiant-custom, which is a fork of NetRadiant).  
 If you download NetRadiant from the [NetRadiant website](https://netradiant.gitlab.io) or compile it from source, you can ignore the following steps and proceed to step 5 directly.
 
