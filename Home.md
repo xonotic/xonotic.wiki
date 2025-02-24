@@ -1,6 +1,7 @@
-# Xonotic Wiki
-
-Welcome to the Xonotic wiki. If you wish to contribute, see [Editing](Editing).
+---
+title: Xonotic official Wiki
+---
+Welcome to the Xonotic Wiki. If you wish to contribute, see [Editing](Editing).
 
 -	You are looking at the [official wiki](https://gitlab.com/xonotic/xonotic/wikis/home) or its [mirror](https://github.com/xonotic/xonotic/wiki).
 	-	[Unofficial wiki](http://xonotic.wikia.com/wiki/Xonotic_Wiki) may contain dated but still helpful information.
