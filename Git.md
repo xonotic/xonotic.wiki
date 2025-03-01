@@ -1,3 +1,11 @@
+---
+title: Xonotic git howto
+---
+
+This page is about how to use `git` and the `all` script for development.  
+To download and compile a git build please see [Repository_Access](Repository_Access).  
+To get push access and contribute please read [CONTRIBUTING](https://gitlab.com/xonotic/xonotic/-/blob/master/CONTRIBUTING.md).  
+
 Cloning the repository
 ----------------------
 

@@ -158,8 +158,8 @@ Other mutators:
 -   [Xonotic Server Management Suite](https://github.com/z/xonotic-server-management-suite)
 
 ## Development
-
--   [Repository Access: Compiling and Requesting Push Access](Repository_Access)
+-   [Repository Access: Compiling and maintaining a Xonotic git build](Repository_Access)
+-   [Requesting Push Access and Contributing](https://gitlab.com/xonotic/xonotic/-/blob/master/CONTRIBUTING.md)
 -   [Git: HowTo and Repository Structure](Git)
 -   [Licensing / Legal](Legal)
 
