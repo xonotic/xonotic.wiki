@@ -18,7 +18,7 @@ Make sure you have at least 2GB memory to compile.  This is enough to run a git 
 
 The git client will perform poorly (compared to regular release or auto builds) on GPUs with limited VRAM, such as integrated GPUs.
 
-[About 12GB of disk space is required for the git repositories.](Git)
+[About 15GB of disk space is required for the git repositories.](Git)
 
 ### Linux
 
@@ -88,9 +88,9 @@ The `run` command can also be followed by standard DarkPlaces commandline argume
 To update your Git clone:
 
     cd xonotic
-    ./all checkout  # switch to main branch on all repos (usually master)
-    ./all update  # pull and prune
-    ./all compile # recompile what changed
+    ./all checkout  # switch to default branch on all repos (may change occasionally!)
+    ./all update    # pull and prune
+    ./all compile   # recompile what changed
 
 **Note:** If you intend to play on public servers, you should probably also enable the nexcompat repo to download additional textures that are used on some older unofficial maps. Use `touch data/xonotic-nexcompat.pk3dir.yes` and `./all update`. For mappers: these textures should NOT be used on new maps.
 

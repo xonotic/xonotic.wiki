@@ -10,7 +10,7 @@ To get push access and contribute please read [CONTRIBUTING](https://gitlab.com/
 Project structure
 -----------------
 
-The game content can be divided into several distinct parts, like the `data/` directory, and some of its subdirectories. This is why there are several repositories, and a helper script to fetch and update them all. This is described in [Repository Access](Repository_Access) under “Working with the helper script ./all”
+The game content can be divided into several distinct parts, like the `data/` directory, and some of its subdirectories. This is why there are several repositories, and a helper script to fetch and update them all. This is described in [Repository Access](Repository_Access).
 
 The current structure looks as follows:
 
@@ -23,8 +23,8 @@ The current structure looks as follows:
 |`/data/xonotic-maps.pk3dir`     | 5.5GiB |[xonotic-maps.pk3dir.git](https://gitlab.com/xonotic/xonotic-maps.pk3dir)|
 |`/data/xonotic-music.pk3dir`    | 367MiB |[xonotic-music.pk3dir.git](https://gitlab.com/xonotic/xonotic-music.pk3dir)|
 |`/data/xonotic-nexcompat.pk3dir`| 956MiB |[xonotic-nexcompat.pk3dir.git](https://gitlab.com/xonotic/xonotic-nexcompat.pk3dir)|
-|`/data/xonotic-xoncompat.pk3dir`| 956MiB |[xonotic-xoncompat.pk3dir.git](https://gitlab.com/xonotic/xonotic-xoncompat.pk3dir)|
-|`/gmqcc`                        | 19MiB  |[gmqcc.git](https://gitlab.com/xonotic/gmqcc)|
+|`/data/xonotic-xoncompat.pk3dir`| 19MiB  |[xonotic-xoncompat.pk3dir.git](https://gitlab.com/xonotic/xonotic-xoncompat.pk3dir)|
+|`/gmqcc`                        | 8MiB   |[gmqcc.git](https://gitlab.com/xonotic/gmqcc)|
 |`/mediasource`                  | 3.6GiB |[mediasource.git](https://gitlab.com/xonotic/mediasource)|
 |`/netradiant`                   | 70MiB  |[netradiant.git](https://gitlab.com/xonotic/netradiant)|
 |`/netradiant-xonoticpack`       | 204KiB |[netradiant-xonoticpack.git](https://gitlab.com/xonotic/netradiant-xonoticpack)|

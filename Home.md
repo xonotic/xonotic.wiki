@@ -168,8 +168,7 @@ Other mutators:
 -   [DarkPlaces Wiki](DarkPlaces-Index)
 -   [Writing your first mutator](writing-your-first-mutator)
 -   [Tips for new developers](Programming-Tips)
--   [Programming QuakeC stuff in Xonotic
-](Programming-QuakeC-stuff-in-Xonotic)
+-   [Programming QuakeC stuff in Xonotic](Programming-QuakeC-stuff-in-Xonotic)
 
 ### [Translating](Translating)
 -   [Translation website](https://www.transifex.com/team-xonotic/xonotic/dashboard/)
