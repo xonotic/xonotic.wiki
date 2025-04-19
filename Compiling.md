@@ -31,6 +31,7 @@ For a working example you may refer to the flatpak manifest at https://github.co
 
 ### Variables
 | Variable    | GNU | Default                       | Suggested definition | Explanation |
+| -           | -   | -                             | -                    | - |
 | CFLAGS      | ?   | `-march=native -mtune=native` | `""`                 | `""` = generic CPU, all other optimisations enabled as in upstream builds |
 | DESTDIR     | yes | `""`                          | default              | [GNU make manual](https://www.gnu.org/software/make/manual/html_node/DESTDIR.html) |
 | prefix      | yes | `/usr/local`                  | `/usr`               | must start with `/`! |
@@ -38,7 +39,7 @@ For a working example you may refer to the flatpak manifest at https://github.co
 | datarootdir | yes | `$(prefix)/share`             | default              | [GNU make manual](https://www.gnu.org/software/make/manual/html_node/Directory-Variables.html) |
 | datadir     | yes | `$(datarootdir)`              | default              | [GNU make manual](https://www.gnu.org/software/make/manual/html_node/Directory-Variables.html) |
 | docdir      | yes | `$(datarootdir)/doc/xonotic`  | default              | `Docs/*` and/or `server` files/dirs will be installed here |
-| BASEDIR     | no  | `$(datadir)/xonotic`          | `/usr/share/xonotic` | `data/*.pk3` files will be installed here. Special: [^nb1] |
+| BASEDIR     | no  | `$(datadir)/xonotic`          | `/usr/share/xonotic` | `data/*.pk3` files will be installed here. **NB: special effect [^nb1]** |
 
 [^nb1]: Defining `BASEDIR` or `DP_FS_BASEDIR` (including to its default value) changes the engine build slightly by compiling this path into engine binaries so they can always find the data files there.  Distribution packages are expected to use this mode.  
 Otherwise (by default) data and engine binaries are installed to `$(datadir)/xonotic` and symlinked to in `$(bindir)` so the symlinks can be used to find the data files.
