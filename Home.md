@@ -171,7 +171,7 @@ Other mutators:
 -   [Programming QuakeC stuff in Xonotic](Programming-QuakeC-stuff-in-Xonotic)
 
 ### [Translating](Translating)
--   [Translation website](https://www.transifex.com/team-xonotic/xonotic/dashboard/)
+-   [Translation website](https://app.transifex.com/team-xonotic/xonotic/dashboard/)
 -   [Translation guidelines](Translation-guidelines)
      -   [List of translation placeholders](List-of-translation-placeholders)
      -   [List of color codes](List-of-color-codes)
