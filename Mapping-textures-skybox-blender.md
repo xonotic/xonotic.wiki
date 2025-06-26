@@ -1,4 +1,4 @@
-Skyboxes (with blender)
+Skyboxes (with Blender)
 =======================
 
 In this tutorial we will make a very simple skybox for Xonotic
@@ -19,10 +19,10 @@ This is what we will make…
 
 Its actually not that hard to do, so lets get started
 
-### Step 1 - open blender
+### Step 1 - open Blender
 
 Lets get started.
-The first thing you will need is blender, so open it up and delete the default cube, camera, and light.
+The first thing you will need is Blender, so open it up and delete the default cube, camera, and light.
 ![](blender-open.jpg)
 
 ### Step 2 - Make the ground

@@ -127,11 +127,11 @@ List of orientation types:
 </dl>
 
 <dl>
-<dd>beam : facing viewer on 2 axises, stretched from origin to origin + velocity</dd>
+<dd>beam : facing viewer on 2 axes, stretched from origin to origin + velocity</dd>
 </dl>
 
 <dl>
-<dd>spark : facing viewer on 2 axises, stretched (based on velocity)</dd>
+<dd>spark : facing viewer on 2 axes, stretched (based on velocity)</dd>
 </dl>
 
 **color <min_color> <max_color>**

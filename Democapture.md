@@ -26,19 +26,19 @@ To switch between Ogg Theora and avi, use one of the following commands:
 Other useful cvars:
 -------------------
 
-    // increase the framerate of the captured clip (eg. to 60)
+    // increase the framerate of the captured clip (e.g., to 60)
     cl_capturevideo_fps 60
 
-    // quality setting for ogg theora (video if recording to ogg, eg. 32 (default))
+    // quality setting for ogg theora (video if recording to ogg, e.g., 32 (default))
     cl_capturevideo_ogg_theora_quality 32
 
-    // quality setting for ogg vorbis (audio if recording to ogg, eg. 3 (default))
+    // quality setting for ogg vorbis (audio if recording to ogg, e.g., 3 (default))
     cl_capturevideo_ogg_vorbis_quality 3
 
 Fast forwarding
 ---------------
 
-To fast forward, play a demo and type eg. “slowmo 50” into the console to fast forward 50 times faster. Set slowmo back to 1 when you want to start recording to return to normal speed. As of yet there’s unfortunately no way to rewind other than restarting the demo, which kind of sucks (!). Hope that’ll be fixed in the future…
+To fast forward, play a demo and type e.g. “slowmo 50” into the console to fast forward 50 times faster. Set slowmo back to 1 when you want to start recording to return to normal speed. As of yet there’s unfortunately no way to rewind other than restarting the demo, which kind of sucks (!). Hope that’ll be fixed in the future…
 
 Using the demo camera
 =====================
@@ -88,7 +88,7 @@ You can get a list of all camera cvars and their descriptions by typing `camera_
 Advanced capturing
 ==================
 
-There are a couple of tricks which you can do to eg. change shooting angle of the camera and hide HUD elements.
+There are a couple of tricks which you can do to e.g. change shooting angle of the camera and hide HUD elements.
 
 Changing shooting angles
 ------------------------

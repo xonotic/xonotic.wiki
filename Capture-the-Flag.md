@@ -8,7 +8,7 @@ Capture the Flag (CTF)
 Object of the Game
 ------------------
 
-In **Capture the Flag** (CTF) there are  usually\* 2 teams (red and blue), while each team got a base with their flag. The goal is to steal the other teams’ flag and bring it to your own to capture it. That’s only possible if your own flag is in your base and not taken by the other team. Usually a team needs 10 captures (caps) to win a match.
+In **Capture the Flag** (CTF) there are usually\* 2 teams (red and blue), while each team got a base with their flag. The goal is to steal the other teams’ flag and bring it to your own to capture it. That’s only possible if your own flag is in your base and not taken by the other team. Usually a team needs 10 captures (caps) to win a match.
 
 \* = It can be maxed out to 4 teams (yellow and pink added)
 

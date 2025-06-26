@@ -19,7 +19,7 @@ Advanced Mapping Tutorials
 Advanced Texturing Tutorials
 ---------------------------
 
-[skyboxes (with blender)](Mapping-textures-skybox-blender)  
+[Skyboxes (with Blender)](Mapping-textures-skybox-blender)
 
 Entity Tutorials
 ----------------

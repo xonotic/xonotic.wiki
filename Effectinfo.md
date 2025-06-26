@@ -100,8 +100,8 @@ List of orientation types:
 
 -   billboard : always turned to viewer
 -   oriented : ignores viewwer, turned to velocity
--   beam : facing viewer on 2 axises, stretched from origin to origin + velocity
--   spark : facing viewer on 2 axises, stretched (based on velocity)
+-   beam : facing viewer on 2 axes, stretched from origin to origin + velocity
+-   spark : facing viewer on 2 axes, stretched (based on velocity)
 
 </end list hack>
 

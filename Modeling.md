@@ -6,7 +6,7 @@ Modeling for DP
 
 Quick notes from LordHavoc on model support (please improve this page!).
 
-**EDIT 2020-03-19** - exporting from blender might need specific (old) versions - [see the forums](https://forums.xonotic.org/showthread.php?tid=8269&pid=85677#pid85677)
+**EDIT 2020-03-19** - exporting from Blender might need specific (old) versions - [see the forums](https://forums.xonotic.org/showthread.php?tid=8269&pid=85677#pid85677)
 
 Supported model formats
 -----------------------
@@ -40,7 +40,7 @@ These lines contain: `firstframe numframes framerate loopflag`
 Typically each line begins with a firstframe that is the previous firstframe + numframes, but this is not necessarily so, for example animations can be duplicated or played at different rates, the main use of this is to accommodate weapon firing anims where you can alternate between two firing animations (which may use the same frames) so that the network interpolation sees this as a new animation event.
 The loopflag indicates if this animation should repeat, if it is 0 then it will stop on the last frame and stay there (death animations, jump animations, etc).
 
-Formats which do not need a .framegroups file to get automated playback of animations (I.E. an animation sequence being set by quakec as a single .frame assignment): **mdl** (requires special configuration of frames in modeling program), **zym**, **iqm**.
+Formats which do not need a .framegroups file to get automated playback of animations (i.e., an animation sequence being set by quakec as a single .frame assignment): **mdl** (requires special configuration of frames in modeling program), **zym**, **iqm**.
 
 Advanced animation topics
 -------------------------

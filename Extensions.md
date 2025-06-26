@@ -7,7 +7,7 @@ QuakeC Extensions
 QuakeC Extensions are a method for mod developers to detect the presence of particular engine features, as their mods may be run on a wide range of Quake engines.
 Below is a list of all the extensions supported by Darkplaces.
 
-**!!TODO!!** Organize into groups (ie. GFX, QuakeC, Server, Network) and start filling in description pages. use the checkextension page as a base.
+**!!TODO!!** Organize into groups (i.e., GFX, QuakeC, Server, Network) and start filling in description pages. use the checkextension page as a base.
 
 -   [No extension yet](#lost-link)
 -   [Left out Quake definitions](#lost-link)
@@ -30,7 +30,7 @@ Entity emits blue light (used for quad)
 
     DP_EF_DOUBLESIDED
 
-Render entity as double sided (backfaces are visible, I.E. you see the 'interior' of the model, rather than just the front), can be occasionally useful on transparent stuff.
+Render entity as double sided (backfaces are visible, i.e., you see the 'interior' of the model, rather than just the front), can be occasionally useful on transparent stuff.
 
     DP_EF_FLAME
 

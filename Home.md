@@ -9,7 +9,7 @@ Welcome to the Xonotic Wiki. If you wish to contribute, see [Editing](Editing).
 	-	[Forums](http://forums.xonotic.org) are a lively place for Xonotic players to discuss anything.
 	-	[Xonotic game stats](http://stats.xonotic.org/) show useful statistics information about servers, players, scores, maps, etc.
 -	[Matrix and IRC channels](Chat-Rooms) are where most players ask/answer questions, exchange ideas, organize game events, etc. in **real time**. You can even chat with players in the game.
--	[Discord](Chat-Rooms#discord): there is also an unofficial Discord server that serves more or less the same purpose as the IRC channels.
+-	[Discord](Chat-Rooms#discord-unofficial): there is also an unofficial Discord server that serves more or less the same purpose as the IRC channels.
 -	[Facebook](https://www.facebook.com/xonotic/)
 -	[Twitter](https://twitter.com/xonotic)
 
@@ -31,8 +31,8 @@ Welcome to the Xonotic Wiki. If you wish to contribute, see [Editing](Editing).
     - one of the 2 active master servers, shows servers from only one master at a time (itself by default)
     - web interface not open source
     - see page source for list of URL parameters - e.g. [`master=dpmaster.tchr.no`](http://dpmaster.deathmask.net/?game=xonotic&master=dpmaster.tchr.no) to view the other master (which has no web interface)
--   [arena.sh/xo](https://arena.sh/xo/) - run by *nmc* on discord
--   [xonotic.lifeisabug.com](https://xonotic.lifeisabug.com/) - run by *incognico* on discord
+-   [arena.sh/xo](https://arena.sh/xo/) - run by *nmc* on Discord
+-   [xonotic.lifeisabug.com](https://xonotic.lifeisabug.com/) - run by *incognico* on Discord
 
 ### Game Mechanics
 - [Maps](Maps)
@@ -59,7 +59,6 @@ The following modes are the more popular ones:
 -   [Team Deathmatch](Team-Deathmatch)
 -   [Team Mayhem](Team-Mayhem)
 -   [Team Keepaway](Team-Keepaway)
-
 
 The following modes are available, although slightly less common than the above:
 
@@ -223,4 +222,4 @@ Other mutators:
 ## Misc
 
 -   [Archive](Archive)
--   [Gitlab Markdown Reference](https://gitlab.com/help/user/markdown.md) (for editing this wiki)
+-   [GitLab Markdown Reference](https://gitlab.com/help/user/markdown.md) (for editing this wiki)

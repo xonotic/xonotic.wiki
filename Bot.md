@@ -1,7 +1,7 @@
 Bot
 ===
 
-General behaviour
+General behavior
 -----------------
 
 ### Goals
@@ -26,7 +26,7 @@ Navigation
 
 ### Goals
 
--   Steering behaviour
+-   Steering behavior
 
 -   Swimming
     -   Support getting out of water

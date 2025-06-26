@@ -8,7 +8,7 @@ You can also join individual rooms directly:
 | ------ | ------ |
 | [![#main:xonotic.org](https://xonotic.org/badgen/matrix/members/main/xonotic.org?color=blue)](https://matrix.to/#/#main:xonotic.org) | General chat and help |
 | [![#offtopic:xonotic.org](https://xonotic.org/badgen/matrix/members/offtopic/xonotic.org?color=blue)](https://matrix.to/#/#offtopic:xonotic.org) | Let's not go to Wicktown, 'tis a silly place |
-| [![#mapping:xonotic.org](https://xonotic.org/badgen/matrix/members/mapping/xonotic.org?color=blue)](https://matrix.to/#/#mapping:xonotic.org) | Mapping, modelling, texturing & shaders |
+| [![#mapping:xonotic.org](https://xonotic.org/badgen/matrix/members/mapping/xonotic.org?color=blue)](https://matrix.to/#/#mapping:xonotic.org) | Mapping, modeling, texturing & shaders |
 | [![#dev:xonotic.org](https://xonotic.org/badgen/matrix/members/dev/xonotic.org?color=blue)](https://matrix.to/#/#dev:xonotic.org) | Strictly development of the official game |
 
 IRC
@@ -18,7 +18,7 @@ For a short introduction to IRC, [skip to the bottom of this page](Channels#gene
 
 ### QuakeNet (irc.quakenet.org:6667) - https://webchat.quakenet.org/
 
-    #xonotic           - General purpose channel, bridged  to discord: https://discordapp.com/invite/0uxcsw1XMkaOB936
+    #xonotic           - General purpose channel, bridged to Discord: https://discord.com/invite/0uxcsw1XMkaOB936
     #xonotic.cup       - Cup channel
     #xonotic.duel      - Former channel for duel servers (PsyX, PAC)
     #xonotic.editing   - Channel for mapmakers, modelers, texturers, etc.
@@ -100,7 +100,7 @@ Jabber XMPP MUCs
 Discord (unofficial)
 -------
 
-[invite link](https://discordapp.com/invite/0uxcsw1XMkaOB936)
+[Invite link](https://discord.com/invite/0uxcsw1XMkaOB936)
 
 Some channels are bridged to QuakeNet IRC:
 
