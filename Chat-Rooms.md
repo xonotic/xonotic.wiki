@@ -97,7 +97,7 @@ Jabber XMPP MUCs
     xonotic at conference.jabber.ru - Russian channel
     xonotic at conference.jabber.org - English channel
 
-Discord (unofficial)
+Discord
 -------
 
 [Invite link](https://discord.com/invite/0uxcsw1XMkaOB936)
