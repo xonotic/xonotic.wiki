@@ -1,76 +1,62 @@
 # Nades
 
-Come in a variety of types. The offhand hook bind or drop weapon bind throws the grenade. Hold the throw key E to throw the nade. (*NOTE: If you have a Grappling Hook weapon with you, you will have to press the G key once to throw it and then press it again when you want to throw the nade. Due to development reasons, the Grappling Hook only can be used with the E key as the main key, so it was developed to avoid errors in the game.*) Press F8 to switch nade types.
+Come in a variety of types. The offhand hook bind or drop weapon bind throws the grenade. Hold the throw key E to throw the nade. (_NOTE: If you have a Grappling Hook weapon with you, you will have to press the G key once to throw it and then press it again when you want to throw the nade. Due to development reasons, the Grappling Hook only can be used with the E key as the main key, so it was developed to avoid errors in the game._) Press F8 to switch nade types.
 
 # Nade types
 
 ## Normal
 
-<img src="uploads/7e75ed16f04358a1297c0cd1363a5e03/normal.jpg" alt="normalnade" width="450"/>
-
-<img src="uploads/f087361a52e91df6459df22e3926f412/normalboom.jpg" alt="normalboom" width="450"/>
+![normalnade](uploads/7e75ed16f04358a1297c0cd1363a5e03/normal.jpg){width="450"} ![normalboom](uploads/f087361a52e91df6459df22e3926f412/normalboom.jpg){width="450"}
 
 Frag grenade. Explodes.
 
 ## Napalm
 
-<img src="uploads/eab7d20707a37db964faeca5b624648a/napalm.jpg" alt="napalm" width="450"/>
-
-<img src="uploads/07e424e85718e7f40cf524183384b0e6/napalmboom.jpg" alt="napalmboom" width="450"/>
+![napalm](uploads/eab7d20707a37db964faeca5b624648a/napalm.jpg){width="450"} ![napalmboom](uploads/07e424e85718e7f40cf524183384b0e6/napalmboom.jpg){width="450"}
 
 Shoots several napalm globs in a circle around the nade. Touching these will ignite players and likely kill them.
 
 ## Nitro
 
-<img src="uploads/d5c18cbaed37fc98b28a3fc2d8b3f8ed/nitro.jpg" alt="nitro" width="450"/>
+![nitroFixed.jpg](uploads/9cf0f3851a9479d7fcadbf44d326f0cd/nitroFixed.jpg){width=456 height=338}
 
-<img src="uploads/4790da4757c57d879be55493c95b6857/nitroboom.jpg" alt="nitroboom" width="450"/>
+ ![nitroboom](uploads/4790da4757c57d879be55493c95b6857/nitroboom.jpg){width="450"}
 
 Freezes enemies in a large radius. Lethal.
 
-## Translocate 
+## Translocate
 
-<img src="uploads/ee94f06409a122191a74d70e1e2250bd/translocate.jpg" alt="translocate" width="450"/>
-
-<img src="uploads/1487c855c09637affb13c6cfeaaae994/translocateboom.jpg" alt="translocateboom" width="450"/>
+![translocate](uploads/ee94f06409a122191a74d70e1e2250bd/translocate.jpg){width="450"} ![translocateboom](uploads/1487c855c09637affb13c6cfeaaae994/translocateboom.jpg){width="450"}
 
 Teleports the player to where the nade "explodes".
 
 ## Spawn
 
-<img src="uploads/77f2c9768bec14f7b5c5cfd68452886f/spawnnade.jpg" alt="spawnnade" width="450"/>
+![spawnnade](uploads/77f2c9768bec14f7b5c5cfd68452886f/spawnnade.jpg){width="450"}
 
 Creates a spawn point that can be respawned on three times. It's useful when you need to go back in the point where you want to start after died, instead starting in the main points.
 
 ## Healing
 
-<img src="uploads/22b3273ceedc7cbf526f7b7e8a719828/healing.jpg" alt="healing" width="450"/>
-
-<img src="uploads/606e3175f20a9274b9c651f5b8fea151/healingboom.jpg" alt="healingboom" width="450"/>
+![healing](uploads/22b3273ceedc7cbf526f7b7e8a719828/healing.jpg){width="450"} ![healingboom](uploads/606e3175f20a9274b9c651f5b8fea151/healingboom.jpg){width="450"}
 
 Regenerates health in a large radius around the nade.
 
 ## Entrap
 
-<img src="uploads/15add5938094995589a7d569e9195f24/entrap.jpg" alt="entrap" width="450"/>
-
-<img src="uploads/e846c4dac00937a4bcef89c5fe961291/entrapboom.jpg" alt="entrapboom" width="450"/>
+![entrap](uploads/15add5938094995589a7d569e9195f24/entrap.jpg){width="450"} ![entrapboom](uploads/e846c4dac00937a4bcef89c5fe961291/entrapboom.jpg){width="450"}
 
 Slows movement within a large radius for 12 seconds. Makes the balls' gravity fall faster when they are inside the orb. In the orb, you will see that the electro balls fall quicker inside and rockets / bullets are slowing down.
 
 ## Veil
 
-<img src="uploads/9ad5f03fe196de135e03f281cdd4cc62/veil.jpg" alt="veil" width="450"/>
-
-<img src="uploads/88071dccb47d650aacd31c719eadb6b6/veilboom.jpg" alt="veilboom" width="450"/>
+![veil](uploads/9ad5f03fe196de135e03f281cdd4cc62/veil.jpg){width="450"} ![veilboom](uploads/88071dccb47d650aacd31c719eadb6b6/veilboom.jpg){width="450"}
 
 It creates an orb which makes invisible to the players whose are on the side of the one who has thrown(in TDM, CTF, team gamemodes) during a time.
 
-# Pokenade 
+# Pokenade
 
-<img src="uploads/3a0322703abb471d604d3b65b778bd53/monsternade.jpg" alt="monsternade" width="450"/>
-
-<img src="uploads/f453f36f7b04dd48c0747fc9075f4895/monsternadeboom.jpg" alt="monsternadeboom" width="450"/>
+![monsternade](uploads/3a0322703abb471d604d3b65b778bd53/monsternade.jpg){width="450"} ![monsternadeboom](uploads/f453f36f7b04dd48c0747fc9075f4895/monsternadeboom.jpg){width="450"}
 
 Spawns a monster. Four monsters can be alive at one time. Options include:
 
@@ -94,11 +80,11 @@ Large, slow melee attacker. Drops 100 health on death.
 
 Spawns all of the above and a marine at random.
 
-**More info about monsters are in [this link](Monsters).**
+**More info about monsters are in **[**this link**](Monsters)**.**
 
 ## Notes for developers
 
-**Nades source codes are in this [directory](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/master/qcsrc/common/mutators/mutator/nades).**
+**Nades source codes are in this **[**directory**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/master/qcsrc/common/mutators/mutator/nades)**.**
 
 If you are creating a server for yourself, to play with the nades, you need to activate the nades and it is recommended to set those variables (you can toggle in the console while writing `g_nades` and pressing TAB to display info of these cvars):
 
@@ -152,5 +138,4 @@ If you are creating a server for yourself, to play with the nades, you need to a
 
 `set g_nades_spread 0.04 // random spread offset of throw direction`
 
-
-After setting all this, it can be necessary to restart the server, use `restart` command to apply the changes. Instead doing this manually, you can put those variables in a *.cfg* file. Save the variables inside *nades.cfg* empty file and save it in *xonotic/data* folder. In the game, when you are playing in your own server, execute in the console: `exec nades.cfg` and restart if necessary.
+After setting all this, it can be necessary to restart the server, use `restart` command to apply the changes. Instead doing this manually, you can put those variables in a _.cfg_ file. Save the variables inside _nades.cfg_ empty file and save it in _xonotic/data_ folder. In the game, when you are playing in your own server, execute in the console: `exec nades.cfg` and restart if necessary.
