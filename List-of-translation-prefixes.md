@@ -43,6 +43,7 @@ Please remove them from the translated strings (they may be removed automaticall
 | `WRN^` | Warning audio setting | |
 | `FADESPEED^` | Fade speed | |
 | `TIMLIM^` | Time limit text | |
+| `LIFETIME^` | Text lifetime | |
 | `GHOITEMS^` | Color of simple item when unavailable | For the "simple items" graphics setting |
 | `GIBS^` | Gibs setting | |
 | `ZOOM^` | Zoom-related settings | |
@@ -50,6 +51,7 @@ Please remove them from the translated strings (they may be removed automaticall
 | `JPJUMP^` | Jetpack jump modes setting | |
 | `TLTIP^` | Menu tooltip setting | For their complexity |
 | `SZ^` | GUI/Font size setting | |
+| `STYL^` | HUD style | For the StrafeHUD |
 | `DOCK^` | HUD dock settings | |
 | `SPREES^` | Kill spree setting | |
 | `MAXFPS^` | Max FPS setting | |
