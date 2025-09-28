@@ -31,7 +31,7 @@ A comma-separated list (see above). Each level is exactly one line. The meaning 
 * Skill: Bot skill level. Minimum 2, maximum 11.
 * Fraglimit: Frag/score limit (meaning depends on gametype) or empty if none
 * Time limit: Time limit in minutes or empty if infinite time
-* Mutator sets: A list of mutators/[CVars](CVars) to activate in this level, separated by semicolons. Can be empty.
+* Mutator sets: A list of [mutators](Mutators)/[CVars](CVars) to activate in this level, separated by semicolons. Can be empty.
 * Level title. Can be empty.
 * Level description. Can be empty.
 

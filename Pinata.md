@@ -1,10 +1,6 @@
 Piñata
 ======
-
-Overview
---------
-**Piñata** is a mutator that will make players drop *all* their weapons when they die.
-
+Piñata is a [mutator](Mutators) that will make players drop all their [weapons](Weapons) when they die.
 Without this mutator, players normally only drop their equipped weapon.
 
 CVars

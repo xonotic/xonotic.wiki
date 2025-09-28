@@ -1,17 +1,21 @@
-# New Toys
+New Toys
+========
+New Toys is a [mutator](Mutators) that will spawn new, more gimmicky [weapons](Weapons) on the map.
+They will spawn sometimes in the place where a core weapon would normally spawn with a chance of 50%.
 
-**New Toys** is a mutator that will spawn new, more gimmicky weapons in the arena. They will spawn sometimes in the place of where a core weapon would normally spawn with a chance of 50%.
+These are the new weapons that will spawn: <!-- this is out of date -->
 
-These are the new weapons that will spawn:
+-	[Arc](Weapons#arc)
+	-	Sometimes replaces [MachineGun](Weapons#machinegun).
+-	[Heavy Laser Assault Cannon](Weapons#heavy-laser-assault-cannon-hlac)
+	-	Often replaces [Hagar](Weapons#hagar).
+-	[Rifle](Weapons#rifle)
+	-	Sometimes replaces [Vortex](Weapons#vortex).
+-	[T.A.G. Seeker](Weapons#tag-seeker)
+	-	Occasionally replaces [Hagar](Weapons#hagar).
+-	[Mine Layer](Weapons#mine-layer)
+	-	Occasoinally replaces [Devastator](Weapons#devastator).
 
-* [Heavy Laser Assault Cannon](Weapons#heavy-laser-assault-cannon-hlac)
-    * **Might spawn instead of:** [Arc](Weapons#arc) and [MachineGun](Weapons#machinegun)
-* [Rifle](Weapons#rifle)
-    * **Might spawn instead of:** [Vortex](Weapons#vortex)
-* [T.A.G. Seeker](Weapons#tag-seeker)
-    * **Might spawn instead of:** [Hagar](Weapons#hagar)
-* [Mine Layer](Weapons#mine-layer)
-    * **Might spawn instead of:** [Devastator](Weapons#devastator)
-
-## CVar
+CVar
+----
 Enabled with the [CVar](CVars) `g_new_toys`.

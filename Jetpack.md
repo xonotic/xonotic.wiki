@@ -4,8 +4,8 @@ Overview
 --------
 ![](assets/images/powerups/luma/jetpack.png) ![](assets/images/powerups/default/jetpack.png)
 
-The Jetpack allows you to fly across the map.
-Jetpack can be enabled for everyone with a mutator (`g_jetpack 1`).
+The Jetpack allows you to fly across the map, providing increased mobility, maneuverability, and the ability to reach higher ground.
+Jetpack can be enabled for everyone with a [mutator](Mutators) (`g_jetpack 1`).
 
 Usage
 -----

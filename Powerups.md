@@ -1,10 +1,12 @@
 Powerups
 ========
-Powerups spawn from time to time in the arena and grant to whoever collects them a temporary super power.
+Powerups spawn from time to time on the map and grant to whoever collects them a temporary super power.
 They usually appear at about every 2 minutes or so.
 
 A powerup lasts for 30 seconds.
 Powerups will also be shown in the radar and the HUD 10 seconds before they appear.
+
+Powerups are enabled via a [mutator](Mutators): `g_powerups` [CVar](CVars) and the `g_powerups_*` CVar family.
 
 Strength
 --------
@@ -48,7 +50,7 @@ Jetpack
 
 Extra life
 ----------
-Extra life is a powerup in [InstaGib](InstaGib).
+Extra life is a powerup in [InstaGib](InstaGib#collectibles-and-powerups).
 
 See also
 --------

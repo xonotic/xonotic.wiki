@@ -1,6 +1,6 @@
 # Part 1: Hello world
 
-In this tutorial we are going to create a Xonotic mutator that will print text when the player spawns.
+In this tutorial we are going to create a Xonotic [mutator](Mutator) that will print text when the player spawns.
 
 ## Step 1: Getting source code
 

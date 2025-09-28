@@ -54,7 +54,7 @@ If a string has 2 newlines at the end of it, or one in the middle and another at
 This may require reordering the placeholders.
 
 - Normally do not translate proper nouns, like most weapon names (excluding Machinegun, Shotgun, etc.) or gametype names, unless they make sense in your language to be translated.
-Mutators can be translated, but not mutators which have proper names, like "InstaGib", or "NIX" which is an acronym.
+[Mutators](Mutators) can be translated, but not mutators which have proper names, like "InstaGib", or "NIX" which is an acronym.
 
 - Pay attention to capitalization - scoreboard columns for example are intended to be lowercase.
 In general, it's always a good idea to follow the context of the English writing, and make sure the capitalization matches in English (unless your language has some other grammatical rule that makes more sense here).

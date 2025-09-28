@@ -191,7 +191,7 @@ Due to the ability to remotely detonate rockets, a common usage is "rocket flyin
 
 New Toys
 ========
-These are weapons that the [New Toys](New Toys) mutator introduces.
+These are weapons that the [New Toys](New Toys) [mutator](Mutators) introduces.
 You might also be able to find them in some maps.
 
 Arc

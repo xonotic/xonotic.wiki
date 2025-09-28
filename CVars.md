@@ -3,7 +3,8 @@ Console Variables (CVars)
 
 Introduction
 ------------
-Console Variables (CVars) are internal variables that control almost all aspects of the game. You can enable mutators, change damage of weapons, enable special game rules, tweak your HUD, and do many other things.
+Console Variables (CVars) are internal variables that control almost all aspects of the game.
+You can enable [mutators](Mutators), change [weapon](Weapons) damage, enable special game rules, tweak your HUD, and do many other things.
 
 How to use
 ----------

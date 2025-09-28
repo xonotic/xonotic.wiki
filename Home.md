@@ -87,10 +87,11 @@ Gameplay mutators:
 -	[Blood Loss](Blood-Loss)
 -	[Midair](Midair)
 -	[Low Gravity](Gravity)
+-	[Wall jumping](Wall-jumping)
 
 Weapon/Item mutators:
 -	[Weapons Stay](Weapons-Stay)
--	[New Toys](new-toys)
+-	[New Toys](New-Toys)
 -	[Grappling Hook](Grappling-Hook)
 -	[Jetpack](Jetpack)
 -	[Rocket Flying](Rocket-Flying)
@@ -105,7 +106,7 @@ Arena mutators:
 Other mutators:
 -	[Nades](Nades)
 -	[Offhand blaster](Offhand-blaster)
--	[Dynamic handicap](dynamic-handicap)
+-	[Dynamic handicap](Dynamic-handicap)
 -	[Relics](Relics) (experimental)
 
 ### [Mods](Mods)
@@ -118,7 +119,7 @@ Other mutators:
 -	[Autobuilds](Autobuilds)
 -	[Compiling](Compiling)
 -	[Privacy and Security](privacy-and-security)
--	[Handicap](handicap)
+-	[Handicap](Handicap)
 -	[Camera for demos explained](Demo-Camera)
 -	[Capturing video clips and using the demo camera](Democapture)
 -	[Xonotic Bot Orchestra](Xonotic-Bot-Orchestra)

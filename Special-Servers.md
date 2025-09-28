@@ -1,6 +1,9 @@
 # Special Servers
 
-In the Multiplayer menu of the game, you can see many different types of servers. Many of them use special mutators/configurations to provide certain game experience. The following gives some examples. Note that servers come and go so you may not find some of them at certain time.
+In the Multiplayer menu of the game, you can see many different types of servers.
+Many of them use special [mutators](Mutators)/configurations to provide certain game experience.
+The following gives some examples.
+Note that servers come and go so you may not find some of them at certain time.
 
 -	[Overkill](Overkill-Tutorial) is a special mutator that [requires special settings](Overkill-Setting).
 -	Some servers specialize in large maps for [vehicles](Vehicles) fight. Some servers specialize in a certain types of map, e.g. maps with city landscapes, space maps, famous Quake maps, etc.

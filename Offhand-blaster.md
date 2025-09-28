@@ -1,7 +1,10 @@
-**Note:** This mutator does not exist in Xonotic 0.8.2.
+Offhand blaster
+===============
+Offhand blaster is a [mutator](Mutator) that gives all players a [Blaster](Weapons#blaster) as their offhand weapon.
+The weapon is fired with `hook` (default: `E`).
 
-You can now fire an offhand blaster using the "hook" key. No need to switch to blaster manually.
+Since it's given as an offhand, you can fire it at the same time as the ordinary [Blaster](Weapons#blaster) while laser jumping to achieve even more height.
 
-## Server settings
-
-	g_offhand_blaster 0 "Whether to enable offhand blaster"
+CVar
+----
+Enabled with the [CVar](CVars) `g_offhand_blaster`.

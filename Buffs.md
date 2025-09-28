@@ -1,6 +1,6 @@
 Buffs
 =====
-Buffs is a mutator that adds various [powerup](Powerups)-like collectibles, the "Buffs."
+Buffs is a [mutator](Mutators) that adds various [powerup](Powerups)-like collectibles, the "Buffs."
 Buffs are little bonuses that improve your status effects or give you a special power.
 A few buffs have a downside as well.
 

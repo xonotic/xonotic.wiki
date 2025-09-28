@@ -1,9 +1,11 @@
 Dodging
 =======
+Dodging is a [mutator](Mutators) that enabled dodging maneuvers, making evading attacks in close combat easier.
 
-Dodging is a mutator that enabled dodging maneuvers.
+Simlply double-tap a directional key (`forward`, `backward`, `moveleft`, or `moveright`) to leap in that direction.
+This works while standing on ground, but also while in contact with a wall, allowing quick speed gain if done repeatedly against a long wall.
 
-Simlply double-tap a directional key (forwards, backwards, left or right) to hop towards that direction.
+This is enabled in [Overkill](Overkill-Setting).
 
 CVar
 ----
