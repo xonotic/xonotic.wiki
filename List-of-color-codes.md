@@ -1,4 +1,4 @@
-Color codes are used in event messages to change text color.
+Color codes are used in [translatable](Translating) event messages to change text color.
 The color code itself is invisible, so `^1red text` would display only `red text`, colored red.
 
 - Base colors:
@@ -19,7 +19,7 @@ The color code itself is invisible, so `^1red text` would display only `red text
 
 - Notification colors:
 
-| Code | Note | Corresponding cvar|
+| Code | Note | Corresponding cvar |
 | ------ | ------ | ------ |
 | `^TC` | Team color | - |
 | `^BG` | Default color | hud_colorset_background |

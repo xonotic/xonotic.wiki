@@ -1,4 +1,4 @@
-This is a list of prefixes used as translation hints in the source strings.
+This is a list of prefixes used as [translation](Translating) hints in the source strings.
 Please remove them from the translated strings (they may be removed automatically otherwise, but at the cost of a few extra CPU cycles).
 
 | Prefix | Context | Note |
@@ -13,9 +13,9 @@ Please remove them from the translated strings (they may be removed automaticall
 | `DATE^` | Date format | |
 | `TEAM^` | Team color word | Used in event messages |
 | `GENERATOR^` | Generator color word (Onslaught) | Used in event messages |
-| `FLAG^` | Flag color word (CTF) | Used in event messages |
-| `KEY^` | Key color word (KeyHunt) | Used in event messages |
-| `GAMETYPE^` | Gametype name | |
+| `FLAG^` | Flag color word ([CTF](Capture-the-Flag)) | Used in event messages |
+| `KEY^` | Key color word ([Key Hunt](Key-Hunt)) | Used in event messages |
+| `GAMETYPE^` | [Gametype](Gametypes) name | |
 | `MAP^` | Map-related text | |
 | `DEMO^` | Recorded demo-related text | |
 | `SCO^` | Scoreboard header/target | Used for both the header of the scoreboard and for displaying limits (like score/time limit). Use lowercase unless the grammar of your language dictates otherwise |
@@ -36,7 +36,7 @@ Please remove them from the translated strings (they may be removed automaticall
 | `AA^` | Anti-aliasing setting | |
 | `DF^` | Depth first rendering setting | |
 | `MOUSEACCEL^` | Mouse acceleration types | |
-| `WEAPON^` | Weapon binds | |
+| `WEAPON^` | [Weapon](Weapons) binds | |
 | `MUSICPL^` | Music playlist | |
 | `VOL^` | Audio volume | |
 | `SND^` | Sound settings | |
@@ -48,7 +48,7 @@ Please remove them from the translated strings (they may be removed automaticall
 | `GIBS^` | Gibs setting | |
 | `ZOOM^` | Zoom-related settings | |
 | `VZOOM^` | Zoom velocity setting | |
-| `JPJUMP^` | Jetpack jump modes setting | |
+| `JPJUMP^` | [Jetpack](Jetpack) jump modes setting | |
 | `TLTIP^` | Menu tooltip setting | For their complexity |
 | `SZ^` | GUI/Font size setting | |
 | `STYL^` | HUD style | For the StrafeHUD |
