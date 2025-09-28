@@ -76,11 +76,7 @@ Old/experimental modes:
 -	[Invasion](Invasion) (experimental)
 -	[Arena](Arena) (removed)
 
-### Standard Mutators
-Mutators change the configuration of the gameplay, e.g., how weapons appear, which special weapons are available, or the physics in the game.
-This is usually set by the game admins who set up games for other players.
-Standard mutators are available in the menu (Multiplayer > Create > Mutators).
-
+### [Mutators](Mutators)
 Gameplay mutators:
 -	[Powerups](Powerups)
 -	[Buffs](Buffs)
