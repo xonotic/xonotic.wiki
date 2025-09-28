@@ -28,7 +28,7 @@ If the vehicle supports multi-passengers, then after the driver/pilot enter the 
 
 ## Cockpit view
 
-![Spiderbot cockpit legend](img/Vehicle-cockpit-legend.jpg)
+![Spiderbot cockpit legend](assets/images/vehicles/cockpit-legend.jpg)
 
 Different vehicles have different cockpit view; however, the general principles are the same. Shown above is Spiderbot's cockpit.
 
@@ -50,17 +50,17 @@ The crosshair (or reticle) shows the direction the weapons are pointing to. In s
 
 ## Bumblebee
 
-![Bumblebee outside](img/Vehicle-bumblebee.jpg)
+![Bumblebee outside](assets/images/vehicles/bumblebee.jpg)
 
-![Bumblebee cockpit](img/Vehicle-bumblebee-cockpit.jpg)
+![Bumblebee cockpit](assets/images/vehicles/bumblebee-cockpit.jpg)
 
 Up to three players can ride the Bumblebee, a flying vehicle, at the same time.
 
-![Bumblebee pilot view](img/Vehicle-bumblebee-pilot-view.jpg)
+![Bumblebee pilot view](assets/images/vehicles/bumblebee-pilot-view.jpg)
 
 The first player will be the pilot, who can also use the green healing wave to heal other teammates.
 
-![Bumblebee right gunner view](img/Vehicle-bumblebee-gunner-view.jpg)
+![Bumblebee right gunner view](assets/images/vehicles/bumblebee-gunner-view.jpg)
 
 The second player will be the right gunner. The third player will be the left gunner.
 
@@ -70,9 +70,9 @@ There are no secondary weapons for any of the three riders in Bumblebee.
 
 ## Racer
 
-![Racer outside](img/Vehicle-racer.jpg)
+![Racer outside](assets/images/vehicles/racer.jpg)
 
-![Racer cockpit](img/Vehicle-racer-cockpit.jpg)
+![Racer cockpit](assets/images/vehicles/racer-cockpit.jpg)
 
 The Racer looks like a jet, but does not fly high into the sky, similar to [the racers in Starwar](https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Racer). Use +jump (default: spacebar) to accelerate it. The acceration consumes power from the same source as the primary weapon.
 
@@ -80,21 +80,21 @@ The Racer takes one player at a time. There are two types of weapon. The primary
 
 ## Raptor
 
-![Raptor outside](img/Vehicle-raptor.jpg)
+![Raptor outside](assets/images/vehicles/raptor.jpg)
 
-![Raptor cockpit](img/Vehicle-raptor-cockpit.jpg)
+![Raptor cockpit](assets/images/vehicles/raptor-cockpit.jpg)
 
 The flying Raptor takes one pilot who can also opearate two weapons. There are two different reticles for them. The primary weapon is laser based, and is shot toward the white reticle. The secondary weapon is air-to-groud bombs, is dropped onto the ground the green reticle is pointing at. The white reticle always points at the head of the vehicle. The green reticle is projected by the movement momentum of the vehicle.
 
 ## Spiderbot
 
-![Spiderbot outside](img/Vehicle-spiderbot.jpg)
+![Spiderbot outside](assets/images/vehicles/spiderbot.jpg)
 
-![Spiderbot cockpit](img/Vehicle-spiderbot-cockpit.jpg)
+![Spiderbot cockpit](assets/images/vehicles/spiderbot-cockpit.jpg)
 
 Spiderbot takes one rider. It walks on the ground and can jump from very high altitude while protecting the rider.
 
-![Spiderbot cockpit legend](img/Vehicle-cockpit-legend.jpg)
+![Spiderbot cockpit legend](assets/images/vehicles/cockpit-legend.jpg)
 
 Its primary weapon is machine gun; the aiming direction is shown by the green reticle, which follows the front of the vehicle, given enough time. The secondary weapon is rockets that are aimed with the white reticle, which always points to the front of the vehicle.
 
