@@ -5,7 +5,7 @@ They are used either as starter weapons or can be collected in most official map
 
 Blaster
 -------
-![](http://pics.nexuizninjaz.com/images/50zb4clbm5omqz6y9iy6.jpg) ![](http://pics.nexuizninjaz.com/images/et52lu44j7okoihhndn.jpg)
+![](assets/images/weapons/luma/weaponlaser.png) ![](assets/images/weapons/default/weaponlaser.png)
 
 The Blaster is one of the two main default weapons, firing a relatively weak but high speed laser, dealing some splash damage but importantly a lot of knockback.
 It doesn't require ammo, meaning it is a great choice if you are running low on ammo and need to preserve some.
@@ -24,7 +24,7 @@ Because it does a lot of knockback, another common usage is alternating between 
 
 Shotgun
 -------
-![](http://pics.nexuizninjaz.com/images/enzsrkxcf9mmbtp15437.jpg) ![](http://pics.nexuizninjaz.com/images/n4mzdky7ifcfzcgydpg.png)
+![](assets/images/weapons/luma/weaponshotgun.png) ![](assets/images/weapons/default/weaponshotgun.png)
 
 The Shotgun is the other main default weapon, firing a single shotgun round which spreads into multiple pellets upon exiting the barrel.
 
@@ -42,7 +42,7 @@ Damage drops off quickly as the range increases, so it is only useful for close 
 
 MachineGun
 ----------
-![](http://pics.nexuizninjaz.com/images/5hadyah7vcqloo2d3bm.jpg) ![](http://pics.nexuizninjaz.com/images/8uepge2a3xqc30fs3562.png)
+![](assets/images/weapons/luma/weaponuzi.png) ![](assets/images/weapons/default/weaponuzi.png)
 
 The MachineGun rapidly fires bullets.
 The secondary fire fires a quick burst of bullets faster than the primary fire and with no spread, but there's a short delay until it can be used again.
@@ -63,7 +63,7 @@ Since the secondary fire has no spread, it's the better option when firing over 
 
 Mortar
 ------
-![](http://pics.nexuizninjaz.com/images/d87cqnfvw08fv904y7bx.jpg) ![](http://pics.nexuizninjaz.com/images/2fnx84s2fa06clf2dc3.jpg)
+![](assets/images/weapons/luma/weapongrenadelauncher.png) ![](assets/images/weapons/default/weapongrenadelauncher.png)
 
 The Mortar launches a grenade that explodes immediately on impact, dealing a medium amount of splash damage.
 The secondary fire shoots a similar grenade that explodes shortly after bouncing.
@@ -83,7 +83,7 @@ Since the secondary fire grenade bounces before exploding, it can be bounced aga
 
 Electro
 -------
-![](http://pics.nexuizninjaz.com/images/rxki5yxvm5yspt13not.jpg) ![](http://pics.nexuizninjaz.com/images/2g0kkt5xla0rjqfwxjnu.jpg)
+![](assets/images/weapons/luma/weaponelectro.png) ![](assets/images/weapons/default/weaponelectro.png)
 
 The Electro shoots electric balls forwards, dealing some splash damage when they burst on impact.
 The secondary fire launches orbs (that are influenced by gravity), so they can be laid around the map at high traffic locations (like at [Capture the Flag](Capture-the-Flag) flag bases) to damage enemies that walk by.
@@ -106,7 +106,7 @@ Since the primary fire doesn't travel particularly fast, the Electro is not usef
 
 Crylink
 -------
-![](http://pics.nexuizninjaz.com/images/t39spy9kk5hvlxvudaqo.jpg) ![](http://pics.nexuizninjaz.com/images/uy9p5w8bwlhm8b8k2mr.jpg)
+![](assets/images/weapons/luma/weaponcrylink.png) ![](assets/images/weapons/default/weaponcrylink.png)
 
 The Crylink fires bursts of purple laser-like projectiles, spreading out as they travel away and deflecting off walls.
 If the primary fire is held, when it's released the projectiles will converge before spreading out again, which can be utilized to deal more damage to an enemy by making the projectiles converge on them.
@@ -130,7 +130,7 @@ Another common use of the Crylink is "crylink running," where you partially angl
 
 Vortex
 ------
-![](http://pics.nexuizninjaz.com/images/5g812xez14wu6s117yhp.jpg) ![](http://pics.nexuizninjaz.com/images/511ltxnzq7usrt6ml939.png)
+![](assets/images/weapons/luma/weaponnex.png) ![](assets/images/weapons/default/weaponnex.png)
 
 The Vortex is a sniping rifle that fires harmful beams of energy that traverse the map instantaneously and deal a significant chunk of damage on impact.
 Between shots the Vortex has to charge up again, and uniquely it can be fired slightly before it finishes completely reloading, albeit with the tradeoff of dealing slightly less damage.
@@ -147,7 +147,7 @@ It can be used at any range, but it stands out at long ranges.
 
 Hagar
 -----
-![](http://pics.nexuizninjaz.com/images/16wj5v7e8p5stid5hp3w.jpg) ![](http://pics.nexuizninjaz.com/images/r8y92y1j27t7igp9hbje.jpg)
+![](assets/images/weapons/luma/weaponhagar.png) ![](assets/images/weapons/default/weaponhagar.png)
 
 The Hagar rapidly fires small propelled rockets, dealing some splash damage on impact.
 When the secondary fire is held, multiple rockets are loaded up, and they're all shot together when released.
@@ -168,7 +168,7 @@ A common usage is fully loading the secondary fire before turning a corner, so y
 
 Devastator
 ----------
-![](http://pics.nexuizninjaz.com/images/8pjbd0b1tc3uzhacafih.jpg) ![](http://pics.nexuizninjaz.com/images/d67rl1y76179orl3t9s.jpg)
+![](assets/images/weapons/luma/weaponrocketlauncher.png) ![](assets/images/weapons/default/weaponrocketlauncher.png)
 
 The Devastator launches a remote controlled rocket, dealing significant damage when it explodes on impact.
 If the primary fire is held, the rocket can be guided by the user's aim, allowing steering it towards enemies.
@@ -196,7 +196,7 @@ You might also be able to find them in some maps.
 
 Arc
 ---
-![](http://pics.nexuizninjaz.com/images/wnzvov3b9ifmkj3v3p5v.jpg) ![](http://pics.nexuizninjaz.com/images/lkyzjkd5f6gx6wx33ahr.jpg)
+![](assets/images/weapons/luma/weaponarc.png) ![](assets/images/weapons/default/weaponarc.png)
 
 The Arc fires a continuous beam of electricity, steadily dealing damage to any enemies that cross its path.
 The secondary fire rapidly shoots electric bolts forward, exploding on impact and dealing some splash damage.
@@ -214,7 +214,7 @@ It's quite a versatile weapon, however it is more effective at close to medium r
 
 Mine Layer
 ----------
-![](http://pics.nexuizninjaz.com/images/uwt4dre6rvjxuxbfcdis.jpg) ![](http://pics.nexuizninjaz.com/images/pl2srlpok02x8zu8kfe.jpg)
+![](assets/images/weapons/luma/weaponminelayer.png) ![](assets/images/weapons/default/weaponminelayer.png)
 
 The Mine Layer places mines on surfaces when fired, which detonate and damage enemies if they come too close.
 Only a couple mines can be placed at a time, and after several seconds they will self-detonate.
@@ -234,7 +234,7 @@ It can also be used to protect weapons or [powerups](Powerups).
 
 Heavy Laser Assault Cannon (HLAC)
 ---------------------------------
-![](http://pics.nexuizninjaz.com/images/oqcqslhrebsuwamcbsr2.jpg) ![](http://pics.nexuizninjaz.com/images/d1ndvcydn97atrdjkrcg.jpg)
+![](assets/images/weapons/luma/weaponhlac.png) ![](assets/images/weapons/default/weaponhlac.png)
 
 The Heavy Laser Assault Cannon fires lasers in quick succession, similar to those of the [Blaster](#blaster).
 The secondary fire shoots a burst of multiple randomly-scattered lasers at once.
@@ -258,7 +258,7 @@ It works best in close ranges, but the primary fire is also useful in medium ran
 
 Rifle
 -----
-![](http://pics.nexuizninjaz.com/images/9kulqb3339ido0x9eqxx.jpg) ![](http://pics.nexuizninjaz.com/images/ssg6hdtu38jn9yetz2.jpg)
+![](assets/images/weapons/luma/weaponrifle.png) ![](assets/images/weapons/default/weaponrifle.png)
 
 The Rifle fires bullets that traverse the map instantaneously and deal a significant chunk of damage on impact.
 The secondary fire shoots a few less powerful bullets at once with a bit of scatter.
@@ -281,7 +281,7 @@ It can also be used at any range, but stands out at long ranges.
 
 T.A.G. Seeker
 -------------
-![](http://pics.nexuizninjaz.com/images/uo9n5c224ws1e91c49d4.jpg) ![](http://pics.nexuizninjaz.com/images/ckh0mg30by9deb9th46v.jpg)
+![](assets/images/weapons/luma/weaponseeker.png) ![](assets/images/weapons/default/weaponseeker.png)
 
 The T.A.G. Seeker is a unique weapon, firing a "tag" which then launches a few homing missiles if it collides with a player.
 The homing isn't perfect, so sometimes the missiles can hit an object or a corner.
@@ -312,7 +312,7 @@ After this, it will disappear.
 
 Vaporizer
 ---------
-![](http://pics.nexuizninjaz.com/images/8praunzsu37vutllk55.jpg) ![](http://pics.nexuizninjaz.com/images/vld5zxiwuys46zpygvo.jpg)
+![](assets/images/weapons/luma/weaponminstanex.png) ![](assets/images/weapons/default/weaponminstanex.png)
 
 The Vaporizer is a superweapon and the strongest sniper weapon in the game, firing a deadly beam of energy dealing a huge amount of damage.
 In [InstaGib](InstaGib), the beam has the ability to instantly kill enemies with a single shot, unless they have an Extra life).
@@ -329,7 +329,7 @@ The secondary fire shoots a laser identical to that fired by the [Blaster](#blas
 
 Fireball
 --------
-![](http://pics.nexuizninjaz.com/images/v1mtkb5tqkg78y5x5zak.png) ![](http://pics.nexuizninjaz.com/images/b9rz84cu63ph0vdr5x67.jpg)
+![](assets/images/weapons/luma/weaponfireball.png) ![](assets/images/weapons/default/weaponfireball.png)
 
 The Fireball supercharges then fires a massive fireball in a straight line, dealing heaps of splash damage over a large radius on impact in a huge explosion.
 The secondary fire launches flaming balls that set nearby players alight.
@@ -352,7 +352,7 @@ Tools
 
 Grappling Hook
 --------------
-![](http://pics.nexuizninjaz.com/images/ndc9ijmd4hntegvy3hk.jpg) ![](http://pics.nexuizninjaz.com/images/by8v66xilbih4mj7l9k.jpg)
+![](assets/images/weapons/luma/weaponhook.png) ![](assets/images/weapons/default/weaponhook.png)
 
 NOTE: The Grappling Hook is usually added via the [Grappling Hook mutator](Grappling Hook), which gives it to players off-hand, but the Grappling Hook can also be used as selectable weapon.
 This section describes how the Grappling Hook works by default (i.e. without the mutator).
@@ -377,7 +377,7 @@ Hints and notes:
 
 Port-O-Launch
 -------------
-![](http://pics.nexuizninjaz.com/images/ut32h62fxw63gw1pqcn.jpg) ![](http://pics.nexuizninjaz.com/images/6920poan8rfljg4k8t0w.jpg)
+![](assets/images/weapons/luma/weaponporto.png) ![](assets/images/weapons/default/weaponporto.png)
 
 Port-O-Launch creates one-way portals between flat surfaces on the map, that immediately teleport players and projectiles.
 Primary and secondary fire launch "portal balls" that will create portals when they hit a surface.
@@ -396,7 +396,7 @@ Portals stay open only for a limited amount of time, or until the player who sho
 
 Ball Stealer
 ------------
-![](http://pics.nexuizninjaz.com/images/ut32h62fxw63gw1pqcn.jpg) ![](http://pics.nexuizninjaz.com/images/6920poan8rfljg4k8t0w.jpg)
+![](assets/images/weapons/luma/weaponporto.png) ![](assets/images/weapons/default/weaponporto.png)
 
 The Ball Stealer is a special tool used in [Nexball](Nexball) games, used to carry the ball and steal it from others.
 When you collect the ball, you will automatically equip the Ball Stealer and be unable to equip anything else.
@@ -415,6 +415,7 @@ Overkill Weapons
 
 Overkill MachineGun
 -------------------
+![](assets/images/weapons/luma/ok_weapon_smg.png) ![](assets/images/weapons/default/ok_weapon_smg.png)
 
 The Overkill MachineGun quickly fires bullets with a small degree of spread.
 
@@ -431,6 +432,7 @@ It can be used in a lot of situations, and it works particularly well at long ra
 
 Overkill Nex
 ------------
+![](assets/images/weapons/luma/ok_weapon_rail.png) ![](assets/images/weapons/default/ok_weapon_rail.png)
 
 The Overkill Nex fires harmful beams of energy that traverse the map instantaneously and deal a significant chunk of damage on impact.
 
@@ -447,6 +449,7 @@ Since it is the only [Overkill](Overkill-Setting) weapon with no spread, it stan
 
 Overkill Shotgun
 ----------------
+![](assets/images/weapons/luma/ok_weapon_shotgun.png) ![](assets/images/weapons/default/ok_weapon_shotgun.png)
 
 The Overkill Shotgun fires a single shotgun round which spreads into multiple pellets upon exiting the barrel, dealing a deadly blow if up close.
 
@@ -464,7 +467,7 @@ Its damage drops off quickly as the range increases, so it is only useful for cl
 
 Overkill Heavy MachineGun (HMG)
 -------------------------------
-![](http://pics.nexuizninjaz.com/images/52z87krpcqf0hp5r7we8.jpg)
+![](assets/images/weapons/luma/weaponhmg.png) ![](assets/images/weapons/default/weaponhmg.png)
 
 The Overkill Heavy MachineGun is a superweapon that rapidly fires harmful bullets with a small degree of spread.
 It is way more powerful than the regular [Overkill MachineGun](#overkill-machinegun).
@@ -485,7 +488,7 @@ Since its bullets deal a lot more damage than the [Overkill MachineGun](#overkil
 
 Overkill Rocket Propelled Chainsaw (RPC)
 ----------------------------------------
-![](http://pics.nexuizninjaz.com/images/32pv09r0pddyvzioog3g.jpg)
+![](assets/images/weapons/luma/weaponrpc.png) ![](assets/images/weapons/default/weaponrpc.png)
 
 As the name suggests, the Overkill Rocket Proelled Chainsaw is a superweapon that fires a rocket propelled chainsaw which explodes on impact, dealing a lot of splash damage to any players close by.
 
@@ -509,7 +512,7 @@ Silly and experimental weapons
 
 @\#!%'n Tuba
 ------------
-![](http://pics.nexuizninjaz.com/images/lhd46626ynelcxxe0ydt.jpg) ![](http://pics.nexuizninjaz.com/images/sxsmwgh7plcv7ivuacx.jpg)
+![](assets/images/weapons/luma/weapontuba.png) ![](assets/images/weapons/default/weapontuba.png)
 
 The @\#!%'n Tuba is a very silly and @\#!%'n annoying weapon that makes the ears of your enemies bleed by playing awful sounds, also slightly knocking them back.
 
