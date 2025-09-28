@@ -19,7 +19,7 @@ Scoring
 |:-------|------:|
 | Survive the round | +1 for each opponent you killed in that round |
 | Survive the round by letting the round timer run out (Survivors only) | +1 |
-| Kill a team mate | -1 |
+| Kill a teammate | -1 |
 | Kill yourself | -1 |
 
 Note: These are only defaults: Servers can modify the score if they want.
@@ -31,6 +31,6 @@ Each round begins with a brief warmup period where players can't shoot and they 
 
 By default, the hunter team is smaller than the surviver team (ca. 25% of all players).
 
-Think before you shoot! If you accidentally kill a team mate, you will be punished with death as well and are eliminated from the round.
+Think before you shoot! If you accidentally kill a teammate, you will be punished with death as well and are eliminated from the round.
 
 Once a round is over, the role of each player is revealed: Survivors will be in green while hunters are red. You can also look it up in the scoreboard.

@@ -8,7 +8,7 @@ Object of the Game
 
 Freeze Tag is a round-based game with teams. The objective is to freeze all the opposing teams, until only one team remains. Freeze Tag can be played with 2-4 teams.
 
-When a player is fragged, they are frozen. Frozen team mates can be unfrozen by standing close to them.
+When a player is fragged, they are frozen. Frozen teammates can be unfrozen by standing close to them.
 
 The surviving team wins the round and collects 1 point. By the default rules, the first team to reach 10 points in total, or the first team to be 6 points in the lead, wins the match. (The score requirement can of course be changed.)
 

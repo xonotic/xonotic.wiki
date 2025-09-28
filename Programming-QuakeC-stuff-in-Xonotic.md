@@ -9,7 +9,7 @@ _This article is written as developer notes to ease developer tasks and save Qua
 > > 3.1. [A bit of introduction](#a-bit-of-introduction) <br/>
 > > 3.2. [List of weapon functions](#list-of-weapon-functions)
 > ### 4. [HUD, Menu and Draw functions](#hud-menu-and-draw-functions)
-> ### 5. [Gamemodes](#gamemodes)
+> ### 5. [Gametypes](#gametypes)
 > > 5.1. [Samples](#samples)
 > ### 6. [Effects](#effects)
 
@@ -217,75 +217,75 @@ Important changes about menus we could learn of:
 - [**A button to properly quit the campaign, a "Game menu" (on ESC) and remove the Disconnect dialogue**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/commit/2b2f743fc929bbbe0fc765edf8c433c946764607)
 <br />
 
-# Gamemodes
+# Gametypes
 
-Keep in mind that to develop a gamemode, you need a map having enabled inside its *name_of_map.mapinfo* file this: `gametype shortcut_of_gamemode`. (example: `gametype tdm` (tdm is Team Deathmatch). After modifying the map file, compress the map contents, save as `.zip` and rename the extension to `.pk3`
+Keep in mind that to develop a gametype, you need a map having enabled inside its *name_of_map.mapinfo* file this: `gametype shortcut_of_gametype`. (example: `gametype tdm` (tdm is Team Deathmatch). After modifying the map file, compress the map contents, save as `.zip` and rename the extension to `.pk3`
 
-Making gamemodes doesn't seem easy. There's a little explanation of what does each element. 
+Making gametypes doesn't seem easy. There's a little explanation of what does each element. 
 
-### Generated files for gamemodes:
+### Generated files for gametypes:
 
-[`qcsrc/common/gamemodes/gamemode/_mod.inc`](https://timepath.github.io/scratchspace/d9/d67/common_2gamemodes_2__mod_8inc_source.html) generated file where the includes of each gamemode are stored.
+[`qcsrc/common/gamemodes/gamemode/_mod.inc`](https://timepath.github.io/scratchspace/d9/d67/common_2gamemodes_2__mod_8inc_source.html) generated file where the includes of each gametype are stored.
 
-[`qcsrc/common/gamemodes/gamemode/_mod.qh`](https://timepath.github.io/scratchspace/d7/d0b/common_2gamemodes_2__mod_8qh_source.html) generated file where the includes of each gamemode are stored.
+[`qcsrc/common/gamemodes/gamemode/_mod.qh`](https://timepath.github.io/scratchspace/d7/d0b/common_2gamemodes_2__mod_8qh_source.html) generated file where the includes of each gametype are stored.
 
 <br />
 
-### Gamemode files:
+### Gametype files:
 
 - Server type:
 
-`qcsrc/common/gamemodes/gamemode/name_of_gamemode/sv_name_of_gamemode.qc`
+`qcsrc/common/gamemodes/gamemode/name_of_gametype/sv_name_of_gametype.qc`
 
-`qcsrc/common/gamemodes/gamemode/name_of_gamemode/sv_name_of_gamemode.qh`
+`qcsrc/common/gamemodes/gamemode/name_of_gametype/sv_name_of_gametype.qh`
 
 <br />
 
 - Client type:
 
-`qcsrc/common/gamemodes/gamemode/name_of_gamemode/cl_name_of_gamemode.qc`
+`qcsrc/common/gamemodes/gamemode/name_of_gametype/cl_name_of_gametype.qc`
 
-`qcsrc/common/gamemodes/gamemode/name_of_gamemode/cl_name_of_gamemode.qh`
+`qcsrc/common/gamemodes/gamemode/name_of_gametype/cl_name_of_gametype.qh`
 
 <br />
 
 - Base:
 
-`qcsrc/common/gamemodes/gamemode/name_of_gamemode/name_of_gamemode.qc`
+`qcsrc/common/gamemodes/gamemode/name_of_gametype/name_of_gametype.qc`
 
-`qcsrc/common/gamemodes/gamemode/name_of_gamemode/name_of_gamemode.qh`
+`qcsrc/common/gamemodes/gamemode/name_of_gametype/name_of_gametype.qh`
 
-`qcsrc/common/gamemodes/gamemode/name_of_gamemode/_mod.inc` generated file where the includes of a gamemode is generated.
+`qcsrc/common/gamemodes/gamemode/name_of_gametype/_mod.inc` generated file where the includes of a gametype is generated.
 
-`qcsrc/common/gamemodes/gamemode/name_of_gamemode/_mod.qh` generated file where the includes of a gamemode is generated.
+`qcsrc/common/gamemodes/gamemode/name_of_gametype/_mod.qh` generated file where the includes of a gametype is generated.
 
 <br />
 
 ### Optional things (if necessary):
 
-[`qcsrc/common/ent_cs.qc`](https://timepath.github.io/scratchspace/d5/dff/ent__cs_8qc_source.html) (if an `ENTCS_PROP()` is needed for a gamemode)
+[`qcsrc/common/ent_cs.qc`](https://timepath.github.io/scratchspace/d5/dff/ent__cs_8qc_source.html) (if an `ENTCS_PROP()` is needed for a gametype)
 
 [`qcsrc/common/mutators/mutator/waypoints/all.inc`](https://timepath.github.io/scratchspace/d2/d2b/mutators_2mutator_2waypoints_2all_8inc_source.html) where `REGISTER_WAYPOINT` can interact the situation of waypoints.
 
 <br />
 
-### Notifications, applying BADCVAR and displaying gamemode in the menu: 
+### Notifications, applying BADCVAR and displaying gametype in the menu: 
 
 [`qcsrc/common/notifications/all.inc`](https://timepath.github.io/scratchspace/d9/d09/notifications_2all_8inc_source.html) where notifications output appears in the scenario.
 
-[`qcsrc/common/notifications/all.qh`](https://timepath.github.io/scratchspace/dc/d8f/notifications_2all_8qh_source.html) where `CASE(CPID, NAME_OF_ELEMENT)` is needed for a gamemode.
+[`qcsrc/common/notifications/all.qh`](https://timepath.github.io/scratchspace/dc/d8f/notifications_2all_8qh_source.html) where `CASE(CPID, NAME_OF_ELEMENT)` is needed for a gametype.
 
-[`qcsrc/menu/xonotic/util.qc`](https://timepath.github.io/scratchspace/df/d9b/menu_2xonotic_2util_8qc_source.html) where gamemodes can appear in the main menu (Multiplayer > Create). `GAMETYPE(MAPINFO_TYPE_NAME_OF_GAMEMODE) \`
+[`qcsrc/menu/xonotic/util.qc`](https://timepath.github.io/scratchspace/df/d9b/menu_2xonotic_2util_8qc_source.html) where gametypes can appear in the main menu (Multiplayer > Create). `GAMETYPE(MAPINFO_TYPE_NAME_OF_GAMETYPE) \`
  
-[`qcsrc/server/world.qc`](https://timepath.github.io/scratchspace/dd/dbe/world_8qc_source.html)  where `BADCVAR(g_*)` for each gamemode are stored.
+[`qcsrc/server/world.qc`](https://timepath.github.io/scratchspace/dd/dbe/world_8qc_source.html)  where `BADCVAR(g_*)` for each gametype are stored.
 
 <br />
 
-### Configuration files where gamemodes interact:
+### Configuration files where gametypes interact:
 
-`xonotic-data.pk3dir/gamemodes-server.cfg` where server gamestart hooks, gametype vote hooks, respawn delay/waves/weapon_stay cvars and gamemode game/server cvars connect.
+`xonotic-data.pk3dir/gametypes-server.cfg` where server gamestart hooks, gametype vote hooks, respawn delay/waves/weapon_stay cvars and gametype game/server cvars connect.
 
-`xonotic-data.pk3dir/gamemodes-client.cfg` where client gamestart hooks cvars connect.
+`xonotic-data.pk3dir/gametypes-client.cfg` where client gamestart hooks cvars connect.
 
 `xonotic-data.pk3dir/notifications.cfg` where notifications need to be activated in the scenario.
 
@@ -307,7 +307,7 @@ Making gamemodes doesn't seem easy. There's a little explanation of what does ea
 
 ## Samples
 
-There are good examples of the commits and repositories of people who developed gamemodes:
+There are good examples of the commits and repositories of people who developed gametypes:
 
 - [**Lyberta's GunGame gametype commits**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/merge_requests/482/diffs)
 
@@ -315,11 +315,11 @@ Taken from: https://forums.xonotic.org/showthread.php?tid=7314
 
 You can look and test the [**Lyberta's GunGame gametype repository**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/Lyberta/GunGame)
 
-- [**How Survival gamemode was developed (first commit)**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/commit/8f61a40877542ac94baa74c5ed653c77b77bd855)
+- [**How Survival gametype was developed (first commit)**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/commit/8f61a40877542ac94baa74c5ed653c77b77bd855)
 
 It's recommended use the final product in this [**repository**](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/Mario/survival). Many changes have been influenced.
 
-[**SMB modpack repository**](https://github.com/MarioSMB/modpack/tree/master/mod/common/gamemodes/survival) has added Survival gamemode and others.
+[**SMB modpack repository**](https://github.com/MarioSMB/modpack/tree/master/mod/common/gamemodes/survival) has added Survival gametype and others.
 
 # Effects
 

@@ -19,8 +19,8 @@ and to differentiate them from developer resources in the wiki index.
 2.  [GuideInterface](User Interface) -- Getting comfortable
     *   Menu Skins
     *   HUD customization
-3.  [GuideGameModes](Game modes and Mutators)
-    *   Game modes _(explained from a user perspective. Not the dev pages)_
+3.  [GuideGameTypes](Gametypes and Mutators)
+    *   Gametypes _(explained from a user perspective. Not the dev pages)_
         *   Arena
         *   Assault
         *   ...

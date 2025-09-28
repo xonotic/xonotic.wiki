@@ -8,7 +8,7 @@ Afterslime
 
 [![](http://pics.nexuizninjaz.com/images/uj1j5pq7xez4t8fntjh_thumb.jpg)](http://pics.nexuizninjaz.com/images/uj1j5pq7xez4t8fntjh.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Domination](Domination);
@@ -29,7 +29,7 @@ Atelier
 
 [![](http://pics.nexuizninjaz.com/images/in5nbavw6wvt0ef88ro_thumb.jpg)](http://pics.nexuizninjaz.com/images/in5nbavw6wvt0ef88ro.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Domination](Domination);
@@ -51,7 +51,7 @@ Boil
 
 [![](http://pics.nexuizninjaz.com/images/8le3zz7jtmed3nn0t2p_thumb.jpg)](http://pics.nexuizninjaz.com/images/8le3zz7jtmed3nn0t2p.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Freeze Tag](Freeze Tag);
@@ -71,7 +71,7 @@ Catharsis
 
 [![](http://pics.nexuizninjaz.com/images/8af1bx8lnmkcuievapb_thumb.jpg)](http://pics.nexuizninjaz.com/images/8af1bx8lnmkcuievapb.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag) 
  
 **Author**:
@@ -85,7 +85,7 @@ Courtfun
 
 [![](http://pics.nexuizninjaz.com/images/8rqlg35u81ibckklsz0_thumb.jpg)](http://pics.nexuizninjaz.com/images/8rqlg35u81ibckklsz0.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag);
 [Nexball](Nexball);
 [Onslaught](Onslaught);
@@ -97,14 +97,14 @@ Courtfun
 [Calinou](http://forums.xonotic.org/member.php?action=profile&uid=524),
 [Debugger](https://forums.xonotic.org/member.php?action=profile&uid=222)
 
-**Description**: A classic large scale CTF map supporting other gamemodes as well
+**Description**: A classic large scale CTF map supporting other gametypes as well
 
 Dance
 ----------
 
 [![](http://pics.nexuizninjaz.com/images/ssr7cuvlos140iofor_thumb.jpg)](http://pics.nexuizninjaz.com/images/ssr7cuvlos140iofor.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Capture the Flag](Capture The Flag);
 [Freeze Tag](Freeze Tag);
@@ -123,7 +123,7 @@ Darkzone
 
 [![](http://pics.nexuizninjaz.com/images/3pfduj2iexono8ogke9h_thumb.jpg)](http://pics.nexuizninjaz.com/images/3pfduj2iexono8ogke9h.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Freeze Tag](Freeze Tag);
@@ -145,7 +145,7 @@ Drain
 
 [![](http://pics.nexuizninjaz.com/images/otmbjl7p5lyinb3tt4_thumb.jpg)](http://pics.nexuizninjaz.com/images/otmbjl7p5lyinb3tt4.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Freeze Tag](Freeze Tag);
@@ -165,7 +165,7 @@ Erbium
 
 [![](http://pics.nexuizninjaz.com/images/7ar22y7gaq49yggfol2_thumb.jpg)](http://pics.nexuizninjaz.com/images/7ar22y7gaq49yggfol2.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Domination](Domination);
@@ -186,7 +186,7 @@ Final Rage
 
 [![](http://pics.nexuizninjaz.com/images/gjpf8iff6fgmbekxgvcw_thumb.jpg)](http://pics.nexuizninjaz.com/images/gjpf8iff6fgmbekxgvcw.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Domination](Domination);
@@ -209,7 +209,7 @@ Fuse
 
 [![](http://pics.nexuizninjaz.com/images/rrou28xv3i8lkcz4usj2_thumb.jpg)](http://pics.nexuizninjaz.com/images/rrou28xv3i8lkcz4usj2.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Freeze Tag](Freeze Tag);
@@ -228,7 +228,7 @@ Geoplanetary
 
 [![](http://pics.nexuizninjaz.com/images/4nm9lkgnyd7tejyxc7i_thumb.jpg)](http://pics.nexuizninjaz.com/images/4nm9lkgnyd7tejyxc7i.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag);
 [Domination](Domination)
 
@@ -244,7 +244,7 @@ Glow Plant
 
 [![](http://pics.nexuizninjaz.com/images/eobh5h68my9ezz30rp2_thumb.jpg)](http://pics.nexuizninjaz.com/images/eobh5h68my9ezz30rp2.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Domination](Domination);
@@ -267,7 +267,7 @@ Implosion
 
 [![](http://pics.nexuizninjaz.com/images/psron1m8q4szifz8rs8v_thumb.jpg)](http://pics.nexuizninjaz.com/images/psron1m8q4szifz8rs8v.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag);
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
@@ -291,7 +291,7 @@ Leave'em Behind
 
 [![](http://pics.nexuizninjaz.com/images/4egio9epk9asy2xym21r_thumb.jpg)](http://pics.nexuizninjaz.com/images/4egio9epk9asy2xym21r.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Race CTS](Race-CTS) 
  
 **Author**:
@@ -305,7 +305,7 @@ Nexball Arena
 
 [![](http://pics.nexuizninjaz.com/images/7qcxzpqoc2c16a7gmrwo_thumb.jpg)](http://pics.nexuizninjaz.com/images/7qcxzpqoc2c16a7gmrwo.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Nexball](Nexball) 
  
 **Author**:
@@ -323,7 +323,7 @@ Running Man
 
 [![](http://pics.nexuizninjaz.com/images/p2v2x2pfkrz8im5xq4zg_thumb.jpg)](http://pics.nexuizninjaz.com/images/p2v2x2pfkrz8im5xq4zg.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Deathmatch](Deathmatch);
 [Keepaway](Keepaway);
 [Last Man Standing](Last Man Standing)
@@ -341,7 +341,7 @@ Running Man CTF
 
 [![](http://pics.nexuizninjaz.com/images/ip2m9gb6evz31ibwxnrn_thumb.jpg)](http://pics.nexuizninjaz.com/images/ip2m9gb6evz31ibwxnrn.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag);
 [Clan Arena](Clan Arena);
 [Domination](Domination);
@@ -356,14 +356,14 @@ Running Man CTF
 [Strahlemann](http://forums.xonotic.org/member.php?action=profile&uid=259),
 [Debugger](https://forums.xonotic.org/member.php?action=profile&uid=222)
 
-**Description**: Medium-sized, fast enclosed map supporting multiple gamemodes
+**Description**: Medium-sized, fast enclosed map supporting multiple gametypes
 
 Silent Siege
 -----------
 
 [![](http://pics.nexuizninjaz.com/images/c28xxf78t8lfyx0ib7d8_thumb.jpg)](http://pics.nexuizninjaz.com/images/c28xxf78t8lfyx0ib7d8.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Domination](Domination);
@@ -384,7 +384,7 @@ Solarium
 
 [![](http://pics.nexuizninjaz.com/images/yy1mseawi9afkz5r9hhf_thumb.jpg)](http://pics.nexuizninjaz.com/images/yy1mseawi9afkz5r9hhf.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Freeze Tag](Freeze Tag);
@@ -403,7 +403,7 @@ Space Elevator
 
 [![](http://pics.nexuizninjaz.com/images/hw25lhne5rcb234amord_thumb.jpg)](http://pics.nexuizninjaz.com/images/hw25lhne5rcb234amord.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag)  
 
 **Author**:
@@ -418,7 +418,7 @@ Stormkeep
 
 [![](http://pics.nexuizninjaz.com/images/9gf8lc975plzdk99iuj_thumb.jpg)](http://pics.nexuizninjaz.com/images/9gf8lc975plzdk99iuj.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Domination](Domination);
@@ -445,7 +445,7 @@ Techassault
 
 [![](http://pics.nexuizninjaz.com/images/124wmh59aosh6n02kvi_thumb.jpg)](http://pics.nexuizninjaz.com/images/124wmh59aosh6n02kvi.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Assault](Assault)  
 
 **Author**:
@@ -459,7 +459,7 @@ Vorix
 
 [![](http://pics.nexuizninjaz.com/images/oq02ri4xk6zi8kgh1q8e_thumb.jpg)](http://pics.nexuizninjaz.com/images/oq02ri4xk6zi8kgh1q8e.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag)  
 
 **Author**:
@@ -472,7 +472,7 @@ Warfare
 
 [![](http://pics.nexuizninjaz.com/images/2yjlcy23r3oqh05vyrdm_thumb.jpg)](http://pics.nexuizninjaz.com/images/2yjlcy23r3oqh05vyrdm.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Freeze Tag](Freeze Tag);
@@ -492,7 +492,7 @@ Xoylent
 
 [![](http://pics.nexuizninjaz.com/images/lxm96p7cl9pw8ess74l_thumb.jpg)](http://pics.nexuizninjaz.com/images/lxm96p7cl9pw8ess74l.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Freeze Tag](Freeze Tag);
@@ -515,7 +515,7 @@ Abyss
 
 [![](http://pics.nexuizninjaz.com/images/0oj5mis8ofwoexm1kvtn_thumb.jpg)](http://pics.nexuizninjaz.com/images/0oj5mis8ofwoexm1kvtn.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag) 
  
 **Author**:
@@ -530,7 +530,7 @@ G-23
 
 [![](http://pics.nexuizninjaz.com/images/bw69d4j8dfryj9nxekh_thumb.jpg)](http://pics.nexuizninjaz.com/images/bw69d4j8dfryj9nxekh.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Freeze Tag](Freeze Tag);
@@ -551,7 +551,7 @@ Lightspeed
 
 [![](http://pics.nexuizninjaz.com/images/k28cqaydqgna66eu8l5g_thumb.jpg)](http://pics.nexuizninjaz.com/images/k28cqaydqgna66eu8l5g.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag)  
 
 **Author**:
@@ -566,7 +566,7 @@ Newtonian Nightmare
 
 [![](http://pics.nexuizninjaz.com/images/28h7x0y6vuf8k222387p_thumb.jpg)](http://pics.nexuizninjaz.com/images/28h7x0y6vuf8k222387p.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag)
   
 **Author**:
@@ -582,7 +582,7 @@ Oilrig
 
 [![](http://pics.nexuizninjaz.com/images/qijflf28fyeza9ltrrfh_thumb.jpg)](http://pics.nexuizninjaz.com/images/qijflf28fyeza9ltrrfh.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);
 [Freeze Tag](Freeze Tag);
@@ -607,7 +607,7 @@ Red Planet
 
 [![](http://pics.nexuizninjaz.com/images/4bzdv43qjbsia7iqpe_thumb.jpg)](http://pics.nexuizninjaz.com/images/4bzdv43qjbsia7iqpe.jpg)
 
-**Gamemodes**:
+**Gametypes**:
 [Capture the Flag](Capture The Flag);
 [Clan Arena](Clan Arena);
 [Deathmatch](Deathmatch);

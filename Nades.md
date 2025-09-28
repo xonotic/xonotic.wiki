@@ -52,7 +52,7 @@ Slows movement within a large radius for 12 seconds. Makes the balls' gravity fa
 
 ![veil](uploads/9ad5f03fe196de135e03f281cdd4cc62/veil.jpg){width="450"} ![veilboom](uploads/88071dccb47d650aacd31c719eadb6b6/veilboom.jpg){width="450"}
 
-It creates an orb which makes invisible to the players whose are on the side of the one who has thrown(in TDM, CTF, team gamemodes) during a time.
+It creates an orb which makes invisible to the players whose are on the side of the one who has thrown(in TDM, CTF, team gametypes) during a time.
 
 # Pokenade
 

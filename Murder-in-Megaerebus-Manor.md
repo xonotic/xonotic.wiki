@@ -10,7 +10,7 @@
 
 # Objective of the Game
 
-The game mode is based on the fact that there is a small group of Murderers and another of Detectives, there is an explanation of the functions of each one.
+The gametype is based on the fact that there is a small group of Murderers and another of Detectives, there is an explanation of the functions of each one.
 
 
 ## Civilians
@@ -43,7 +43,7 @@ If the Karma is lower, the player can be banned temporarily to avoid teamkills o
 
 # Screenshots
 
-- Gamemode selection menu:
+- Gametype selection menu:
 
 <img src="uploads/a1525b91e1519d2786431a2e5b43e69b/MenuMMM.jpg" alt="MenuMMM" width="400"/>
 
@@ -192,7 +192,7 @@ A kill on site must come under valid for you to act on it. Any kill on site mark
 
 Inside the map (.pk3 file), in .mapinfo file, you write: `gametype mmm`
 
-Moreover, you can enable this gamemode in the console using this command: 
+Moreover, you can enable this gametype in the console using this command: 
 `sv_cmd gametype mmm`
 
 - Cvars:

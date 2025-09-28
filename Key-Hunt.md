@@ -7,13 +7,13 @@ Key Hunt (KH)
 Object of the Game
 ------------------
 
-Key Hunt is a round-based game mode normally played with 3 teams, but 2 or 4 teams are also possible.
+Key Hunt is a round-based gametype normally played with 3 teams, but 2 or 4 teams are also possible.
 
 In each round, one player of each team gets a key. The goal of each round is to collect all the keys and gather up to score a lot of points. The first team to reach the score goal (default: 1000) wins the match.
 
 Gameplay
 --------
-The game is played in seamless rounds. At the beginning of a round, one player per team gets a key in the color of the own team. The player who got the key (called “key carrier”) will see a message and the team mates will instantly see the position of the allied key carrier.
+The game is played in seamless rounds. At the beginning of a round, one player per team gets a key in the color of the own team. The player who got the key (called “key carrier”) will see a message and the teammates will instantly see the position of the allied key carrier.
 
 A few seconds after the beginning of a round, the positions of all keys will be revealed to everyone in the HUD and radar.
 
@@ -51,5 +51,5 @@ Helpful Hints and Tips
 ----------------------
 
 - Some maps can contain powerups like “[Strength](Powerups#strength)” or “[Shield](Powerups#shield)”. They can be useful tools to win a match!
-- When you got a key but you're low on health, it can be useful to give the key to your team mates by dropping it
+- When you got a key but you're low on health, it can be useful to give the key to your teammates by dropping it
 - [Binds](Binds) are very useful to coordinate the team.

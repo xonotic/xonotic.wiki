@@ -25,11 +25,11 @@ The following lines are possible
 
 A comma-separated list (see above). Each level is exactly one line. The meaning of the values in a line must follow this order:
 
-* Game mode: The short codename for the game mode (e.g. `dm` for deathmatch, `kh` for Key Hunt, etc.)
+* Gametype: The short codename for the gametype (e.g. `dm` for deathmatch, `kh` for Key Hunt, etc.)
 * Technical map name (e.g. `boil`)
 * Bots: Number of bots
 * Skill: Bot skill level. Minimum 2, maximum 11.
-* Fraglimit: Frag/score limit (meaning depends on game mode) or empty if none
+* Fraglimit: Frag/score limit (meaning depends on gametype) or empty if none
 * Time limit: Time limit in minutes or empty if infinite time
 * Mutator sets: A list of mutators/[CVars](CVars) to activate in this level, separated by semicolons. Can be empty.
 * Level title. Can be empty.

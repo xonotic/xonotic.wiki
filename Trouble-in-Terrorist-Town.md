@@ -1,10 +1,10 @@
 # Trouble in Terrorist Town (TTT)
 
-## WARNING! This gamemode has been lost.
+## WARNING! This gametype has been lost.
 
-### This gamemode appeared once in a server called "FSMP Teamplay", the server was shutdown in late 2019.
+### This gametype appeared once in a server called "FSMP Teamplay", the server was shutdown in late 2019.
 
-### Update: (20-02-2021) LegendGuard retrieved the gamemode developing from scratch: [LegendGuard's MMM repository](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/LegendaryGuard/ttt)
+### Update: (20-02-2021) LegendGuard retrieved the gametype developing from scratch: [LegendGuard's MMM repository](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/LegendaryGuard/ttt)
 
 <img src="uploads/440eb38e781b4bb26f3679102b69b185/iconTTTgamemode.png" alt="logoTTTxonotic"/>
 
@@ -48,7 +48,7 @@ If the Karma is lower, the player can be banned temporarily to avoid teamkills o
 
 The screenshots are from 23/08/2019.
 
-<img src="uploads/7ba1f8aed1b8dc2f41cec2679b8928d0/iconTroubleinTerroristTown.jpg" alt="selectgamemodeTroubleinTerroristTownFSMPServer" width="400"/>
+<img src="uploads/7ba1f8aed1b8dc2f41cec2679b8928d0/iconTroubleinTerroristTown.jpg" alt="selectgametypeTroubleinTerroristTownFSMPServer" width="400"/>
 
 <img src="uploads/bb848a10f699a55df73e70d9ab6e1102/spectating.jpg" alt="TTTspectatingInterface" width="400"/>
 
@@ -213,5 +213,5 @@ Sorry, developers, the source code is lost.
 
 Inside the map (.pk3 file), in .mapinfo file, you write: `gametype ttt`
 
-Moreover, you can enable this gamemode in the console using this command: 
+Moreover, you can enable this gametype in the console using this command: 
 `sv_cmd gametype ttt`

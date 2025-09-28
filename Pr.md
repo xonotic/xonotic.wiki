@@ -80,7 +80,7 @@ What will change in the game?
 2.  New player animations
 3.  New set of sounds
 4.  Default maps will get a makeover and new ones will be introduced
-5.  New names for some weapons and game modes
+5.  New names for some weapons and gametypes
 6.  Improved bot AI system
 7.  Increased quality and detail of textures
 

@@ -6,7 +6,7 @@ Overview
 
 InstaGib is a mutator that replaces all weaponry with the [Vaporizer](Weapons#vaporizer). It is a powerful hitscan weapon that will immediately kill the target player in one shot (unless they got an extra life).
 
-InstaGib is a popular mutator that mixes well with almost all game modes and may be included in many Xonotic servers. When participating in an InstaGib match, one must have particularly good aim and conserve shots whenever possible. Because if you run out of ammo for 10 seconds, you will suicide.
+InstaGib is a popular mutator that mixes well with almost all gametypes and may be included in many Xonotic servers. When participating in an InstaGib match, one must have particularly good aim and conserve shots whenever possible. Because if you run out of ammo for 10 seconds, you will suicide.
 
 Rules
 -----
@@ -14,7 +14,7 @@ Rules
 * Vaporizer:
     * Everyone spawns with the Vaporizer with 10 cells
     * The Vaporizer consumes 1 cell per shot
-    * If you don't have ammo for 10 seconds, you suicide and might lose a point (depends on game mode)
+    * If you don't have ammo for 10 seconds, you suicide and might lose a point (depends on the gametype)
     * The secondary fire of the Vaporizer doesn't deal damage
 * Extra Lives
     * Extra lives act like armor: If a player is shot while having one or more extra lives, they will survive the shot but suffer a strong pushback
