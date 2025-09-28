@@ -46,10 +46,8 @@ If you wish to contribute, see [Editing](Editing).
 -	[Monsters](Monsters)
 -	[Vehicles](Vehicles)
 
-### Gametypes (or Gamemodes)
-In Xonotic, gametype and gamemodes mean the same thing - different modes/types have different goals to achieve in a game.
-
-The following modes are the more popular ones:
+### [Gametypes](Gametypes)
+Main gametypes:
 -	[Deathmatch](Deathmatch)
 -	[Duel](Duel)
 -	[Capture the Flag](Capture-the-Flag)
@@ -62,8 +60,6 @@ The following modes are the more popular ones:
 -	[Team Keepaway](Team-Keepaway)
 -	[Team Mayhem](Team-Mayhem)
 -	[Race CTS](Race-CTS)
-
-The following modes are available, although are slightly less common than the above:
 -	[Last Man Standing](Last-Man-Standing)
 -	[Survival](Survival)
 -	[Domination](Domination)
@@ -72,7 +68,7 @@ The following modes are available, although are slightly less common than the ab
 -	[Race](Race)
 -	[Nexball](Nexball)
 
-Old/experimental modes:
+Old/Experimental modes:
 -	[Invasion](Invasion) (experimental)
 -	[Arena](Arena) (removed)
 
