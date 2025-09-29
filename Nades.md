@@ -129,7 +129,7 @@ This is sort of the opposite of the [Veil nade](#veil).
 Nades source codes are in [this directory](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/master/qcsrc/common/mutators/mutator/nades).
 
 If you are creating a server for yourself to play with the nades, you need to enable nades first.
-These [CVars](CVars) are recommended (you can toggle in the console while writing `g_nades` and pressing TAB to display info of these cvars):
+These [CVars](CVars) are recommended (you can toggle in the console while writing `g_nades` and pressing TAB to display info of these CVars):
 -	`g_nades 1 // activate nades in the game`
 -	`set g_nades_nade_damage 150 // normal nade explosion damage`
 -	`set g_nades_bonus 1 // adding number of extra nades when it's obtained after time bonus`

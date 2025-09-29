@@ -3,7 +3,7 @@ The color code itself is invisible, so `^1red text` would display only `red text
 
 - Base colors:
 
-| Code | Note |
+| Code | Color |
 | ------ | ------ |
 | `^1` | `#F00` Red |
 | `^2` | `#0F0` Green |
@@ -19,15 +19,15 @@ The color code itself is invisible, so `^1red text` would display only `red text
 
 - Notification colors:
 
-| Code | Note | Corresponding cvar |
+| Code | Color | Corresponding [CVar](CVars) |
 | ------ | ------ | ------ |
 | `^TC` | Team color | - |
-| `^BG` | Default color | hud_colorset_background |
+| `^BG` | Default color | `hud_colorset_background` |
 | `^N`  | "none", resets to white | - |
-| `^F1` | foreground/normal color 1 | hud_colorset_foreground_1 |
-| `^F2` | foreground/normal color 2 | hud_colorset_foreground_2 |
-| `^F3` | foreground/normal color 3 | hud_colorset_foreground_3 |
-| `^F4` | foreground/normal color 4 | hud_colorset_foreground_4 |
-| `^K1` | "kill" color 1 | hud_colorset_kill_1 |
-| `^K2` | "kill" color 2 | hud_colorset_kill_2 |
-| `^K3` | "kill" color 3 | hud_colorset_kill_3 |
+| `^F1` | foreground/normal color 1 | `hud_colorset_foreground_1` |
+| `^F2` | foreground/normal color 2 | `hud_colorset_foreground_2` |
+| `^F3` | foreground/normal color 3 | `hud_colorset_foreground_3` |
+| `^F4` | foreground/normal color 4 | `hud_colorset_foreground_4` |
+| `^K1` | "kill" color 1 | `hud_colorset_kill_1` |
+| `^K2` | "kill" color 2 | `hud_colorset_kill_2` |
+| `^K3` | "kill" color 3 | `hud_colorset_kill_3` |

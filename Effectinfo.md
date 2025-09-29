@@ -31,6 +31,7 @@ General syntax
 
 Console variables
 -----------------
+Some [CVars](CVars) impact effects as well as the `effectinfo.txt`.
 
 `r_drawparticles`: toggle drawing of all particles 
 
@@ -55,12 +56,12 @@ Defines a new emitter with effectname is belongs to, all parms after that will b
 
     count <count>
 
-How many particles to spawn at this emitter, this setting is affected by cl_particles_quality cvar
+How many particles to spawn at this emitter, this setting is affected by `cl_particles_quality`
 
     countabsolute <count>
 
-Defines a count of particles spawned regardless of cl_particles_quality setting  
-Total particles count = countabsolute + count * cl_particles_quality
+Defines a count of particles spawned regardless of `cl_particles_quality`  
+`Total particles count = countabsolute + count * cl_particles_quality`
 
     type <type>
 

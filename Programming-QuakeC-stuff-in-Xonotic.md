@@ -29,23 +29,24 @@ Server program is ***progs.dat***
 
 - Also, code inside a **`#ifdef GAMEQC`** block is part of both client (not menu) and server code.
 
-### A bit of explanation about the use of each type of cvars
+### A bit of explanation about the use of each CVar type
+There are many types of [CVars](CVars)
 
-- **g_*** cvars:
+- **g_\*** CVars:
 
-Example: `g_balance_grapplehook_speed_fly` is clearly a server or game cvar (**g_*** cvars are server and game cvars), so you CAN'T declare it within a `#ifdef CSQC` block. This type of cvar only can be declared inside a **`#ifdef SVQC`** or **`#ifdef GAMEQC`** block (if possible).
+Example: `g_balance_grapplehook_speed_fly` is clearly a server or game CVar (**g_*** CVars are server and game CVars), so you CAN'T declare it within a `#ifdef CSQC` block. This type of CVar only can be declared inside a **`#ifdef SVQC`** or **`#ifdef GAMEQC`** block (if possible).
 
-- **sv_*** cvars:
+- **sv_\*** CVars:
 
-Example: `sv_campcheck` is clearly a server cvar (**sv_*** cvars are server cvars), only can be declared inside a **`#ifdef SVQC`** block.
+Example: `sv_campcheck` is clearly a server CVar (**sv_*** CVars are server CVars), only can be declared inside a **`#ifdef SVQC`** block.
 
-- **cl_*** cvars:
+- **cl_\*** CVars:
 
-Example: `cl_chatsound` is clearly a client cvar (**cl_*** cvars are client cvars), only can be declared inside a **`#ifdef CSQC`** block.
+Example: `cl_chatsound` is clearly a client CVar (**cl_*** CVars are client CVars), only can be declared inside a **`#ifdef CSQC`** block.
 
-- **hud_*** cvars:
+- **hud_\*** CVars:
 
-Example: `hud_progressbar_alpha` is a client cvar (**hud_*** cvars belong to client cvars), only can be declared inside a **`#ifdef CSQC`** block.
+Example: `hud_progressbar_alpha` is a client CVar (**hud_*** CVars belong to client CVars), only can be declared inside a **`#ifdef CSQC`** block.
 
 
 <br />
@@ -131,16 +132,18 @@ You can look the MUTATOR functions in:
 
 ## A bit of introduction
 
-You'll need understand that weapons can be interacted with **autocvars** variables (example: `float autocvar_g_balance_someweapon_speed;`) and each weapon with .qh file where cvars are declared without the need to declare using `autocvar_blabla...`. *Think*, *touch*, *explode* and those types of functions can be declared within an *attack* function and *whatever* it is called. Note that there are also METHODs that are necessary for the weapon to work.
+You'll need understand that [weapons](Weapons) can be interacted with **autocvars** variables (example: `float autocvar_g_balance_someweapon_speed;`) and each weapon with .qh file where CVars are declared without the need to declare using `autocvar_blabla...`.
+*Think*, *touch*, *explode* and those types of functions can be declared within an *attack* function and *whatever* it is called.
+Note that there are also METHODs that are necessary for the weapon to work.
 
-- **Think** function makes the weapon shot react on what to do.
-- **Touch** function makes the weapon shot react against some element where touch (like player, monster, vehicle, ...).
-- **Explode** function makes the weapon explosion react.
-- **Attack/Whatever** function is where the weapon attack executes, keep in mind that it has the other functions attached to be executed.
+-	**Think** function makes the weapon shot react on what to do.
+-	**Touch** function makes the weapon shot react against some element where touch (like player, monster, vehicle, ...).
+-	**Explode** function makes the weapon explosion react.
+-	**Attack/Whatever** function is where the weapon attack executes, keep in mind that it has the other functions attached to be executed.
 
 You can look the example of this weapon code:
-- [**devastator.qh**](https://timepath.github.io/scratchspace/d9/dfa/devastator_8qh_source.html)
-- [**devastator.qc**](https://timepath.github.io/scratchspace/d9/d5d/devastator_8qc_source.html)
+-	[**devastator.qh**](https://timepath.github.io/scratchspace/d9/dfa/devastator_8qh_source.html)
+-	[**devastator.qc**](https://timepath.github.io/scratchspace/d9/d5d/devastator_8qc_source.html)
 
 <br />
 
@@ -148,7 +151,7 @@ You can look the example of this weapon code:
 
 This is a created list of functions to modify/create weapons. There may be incomplete explanations for each function.
 
-There are contents taken from [`qcsrc/common/weapons/all.qh`](https://timepath.github.io/scratchspace/d0/ddd/weapons_2all_8qh_source.html)
+There are contents taken from [qcsrc/common/weapons/all.qh](https://timepath.github.io/scratchspace/d0/ddd/weapons_2all_8qh_source.html)
 
 **WARNING:** The contents may content wonky code, and the interactions can change and not do the same what happens here.
 
@@ -283,9 +286,9 @@ Making gametypes doesn't seem easy. There's a little explanation of what does ea
 
 ### Configuration files where gametypes interact:
 
-`xonotic-data.pk3dir/gametypes-server.cfg` where server gamestart hooks, gametype vote hooks, respawn delay/waves/weapon_stay cvars and gametype game/server cvars connect.
+`xonotic-data.pk3dir/gametypes-server.cfg` where server gamestart hooks, gametype vote hooks, respawn delay/waves/weapon_stay CVars and gametype game/server CVars connect.
 
-`xonotic-data.pk3dir/gametypes-client.cfg` where client gamestart hooks cvars connect.
+`xonotic-data.pk3dir/gametypes-client.cfg` where client gamestart hooks CVars connect.
 
 `xonotic-data.pk3dir/notifications.cfg` where notifications need to be activated in the scenario.
 

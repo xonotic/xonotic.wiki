@@ -86,7 +86,7 @@ Attacker text:
 
 # HUD configuration
 
-Cvars: 
+[CVars](CVars): 
 
 `hud_panel_spect_scores 1 //sets team spectator display HUD scores`
 
@@ -116,12 +116,12 @@ sound/chat/sound1.ogg
 sound/chat/sound2.ogg
 sound/chat/sound3.ogg
 ```
-Then you should set the following cvars in your server config:
+Then you should set the following CVars in your server config:
 ```
 set sv_chat_sounds 1
 set sv_chat_sounds_list "sound1 sound2 sound3"
 ```
-The cvar `cl_chat_sounds` is only on the client side in case you're on a server with sounds and these bother you, you can disable them from your side only.
+The CVar `cl_chat_sounds` is only on the client side in case you're on a server with sounds and these bother you, you can disable them from your side only.
 
 BaI server uses the following chat sounds configuration (chat sounds pk3 resource is needed to use these sounds):
 ```

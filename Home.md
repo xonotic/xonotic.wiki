@@ -120,7 +120,7 @@ Other mutators:
 -	[Capturing video clips and using the demo camera](Democapture)
 -	[Xonotic Bot Orchestra](Xonotic-Bot-Orchestra)
 -	[Impulse map](impulse-map)
--	[Console Tips & Tricks](https://forums.xonotic.org/showthread.php?tid=2987) - introduction to console scripting (cvars, aliases, hooks, conditions, RPN)
+-	[Console Tips & Tricks](https://forums.xonotic.org/showthread.php?tid=2987) - introduction to console scripting ([CVars](CVars), aliases, hooks, conditions, RPN)
 -	[Hardware Requirements](Hardware-Requirements)
 
 

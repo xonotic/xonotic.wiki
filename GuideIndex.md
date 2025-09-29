@@ -33,7 +33,7 @@ and to differentiate them from developer resources in the wiki index.
     *   Gun Techniques / Weapon Balance _(prioritizing your weapon switching and stuff)_
     *   Pickup Matches
 5.  [GuideTweaks](Tweaking the game)
-    *   Advanced cvars menu
+    *   Advanced [CVars](CVars) menu
     *   Configuration Files (autoexec.cfg and co.)
 6.  [GuideCommunity](Community)
     *   where to meet people. Forums, IRC, Clansites ...

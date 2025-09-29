@@ -1,18 +1,21 @@
-## CVars (see xonotic.org/tools/cacs for more up-to-date information)
+CVars
+=====
+See [CACS](https://xonotic.org/tools/cacs) for more up-to-date information.
 
-* `sv_eventlog`: master switch
-* `sv_eventlog_files`: print frags, scores and captures for separate files each match
-* `sv_eventlog_console`: print frags, scores and captures to serverconsole during the match
-* `sv_logscores_bots`: choose whether bot are included in stats or not
-* `sv_eventlog_files_counter`: number of matches logged until now
-* `sv_eventlog_files_nameprefix`: file name prefix to be used 
-* `sv_eventlog_files_namesuffix`: file name extension to be used
-* `sv_eventlog_files_timestamps`: prefix log lines in the files with time events
-* `sv_eventlog_ipv6_delimiter`: change `:` in IPv6 addresses to `_` for easy parsing of :join lines with IPv6 IPs
+-	`sv_eventlog`: master switch
+-	`sv_eventlog_files`: print frags, scores and captures for separate files each match
+-	`sv_eventlog_console`: print frags, scores and captures to serverconsole during the match
+-	`sv_logscores_bots`: choose whether bot are included in stats or not
+-	`sv_eventlog_files_counter`: number of matches logged until now
+-	`sv_eventlog_files_nameprefix`: file name prefix to be used 
+-	`sv_eventlog_files_namesuffix`: file name extension to be used
+-	`sv_eventlog_files_timestamps`: prefix log lines in the files with time events
+-	`sv_eventlog_ipv6_delimiter`: change `:` in IPv6 addresses to `_` for easy parsing of :join lines with IPv6 IPs
 
-Also see: [Score logging](./Score-logging)
+Also see: [Score logging](Score-logging)
 
-## Log format
+Log format
+==========
 ```
 :logversion:3
 :gamestart:<gametype>_<mapname>:<matchid>
@@ -74,67 +77,77 @@ Note that [mutators](Mutators) are listed by their [CVar](CVars) name with `g_` 
 :time:<YYYY-MM-DD HH:MM:SS>
 :recordset:<ID of player>:<time in seconds>
 ```
-Note that only the :join, :name and :player lines ever contain player names. When splitting on ':', keep in mind that those 2 and (and all :chat* message texts) can contain ':'. The :time event only appears in the log files if sv_eventlog_files_timestamps is 1; there is no way to log these time stamps to the console (for console timestamps, set timestamps to 1).
+Note that only the `:join`, `:name`, and `:player` lines ever contain player names.
+When splitting on `:`, keep in mind that those 2 and (and all `:chat*` message texts) can contain `:`.
+The `:time` event only appears in the log files if `sv_eventlog_files_timestamps` is 1; there is no way to log these time stamps to the console (for console timestamps, set `timestamps` to 1).
 
-### Team colors
-* 1 = No Team (Domination)
-* 5 = Red Team
-* 14 = Blue Team
-* 13 = Yellow Team
-* 10 = Pink Team
+Team colors
+-----------
 
-### Join types
-* 1 = connect
-* 2 = auto
-* 3 = manual
-* 4 = spectating
-* 6 = adminmove
+-	1 = No Team (Domination)
+-	5 = Red Team
+-	14 = Blue Team
+-	13 = Yellow Team
+-	10 = Pink Team
 
-### Label flags
-* !! = primary sorting key
-* <!! = primary sorting key, lower is better
-* ! = secondary sorting key
-* <! = secondary sorting key, lower is better
-* < = lower is better
+Join types
+----------
 
-### Item string
+-	1 = connect
+-	2 = auto
+-	3 = manual
+-	4 = spectating
+-	6 = adminmove
+
+Label flags
+-----------
+
+-	`!!` = primary sorting key
+-	`<!!` = primary sorting key, lower is better
+-	`!` = secondary sorting key
+-	`<!` = secondary sorting key, lower is better
+-	`<` = lower is better
+
+Item string
+-----------
 `<weaponid><flags>` or `<weaponid><flags>|<buffs>`
 
 Where flags can contain:
-* F = player carries the flag
-* S = player has strength
-* I = player has the shield
-* T = player is typing (console, menu or chat)
+-	F = player carries the flag
+-	S = player has strength
+-	I = player has the shield
+-	T = player is typing (console, menu, or chat)
    
-and weapon IDs are:
-* 1 = Blaster
-* 2 = Shotgun
-* 3 = Machine Gun
-* 4 = Mortar
-* 5 = Electro
-* 6 = Crylink
-* 7 = Vortex
-* 8 = Hagar
-* 9 = Rocket Launcher
-* 10 = Port-O-Launch
-* 11 = Vaporizer
-* 12 = Grappling Hook
-* 13 = Heavy Laser Assault Cannon
-* 14 = T.A.G. Seeker
+and [weapon](Weapons) IDs are: <!-- out of date -->
+-	1 = Blaster
+-	2 = Shotgun
+-	3 = MachineGun
+-	4 = Mortar
+-	5 = Electro
+-	6 = Crylink
+-	7 = Vortex
+-	8 = Hagar
+-	9 = Devastator
+-	10 = Port-O-Launch
+-	11 = Vaporizer
+-	12 = Grappling Hook
+-	13 = Heavy Laser Assault Cannon
+-	14 = T.A.G. Seeker
 
 Weapon IDs are below 10000.
 
-### Death type
-Either a weapon ID ORed with weapon death flags, or one of the notifications in `common/deathtypes.qh` in the form of a string.
+Death type
+----------
+Either a weapon ID ORed with weapon death flags, or one of the notifications in [common/deathtypes/all.inc](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/blob/master/qcsrc/common/deathtypes/all.inc) in the form of a string.
 
 Weapon death flags are:
-* 256 = secondary fire
-* 512 = splash damage
-* 1024 = bounced projectile
-* 2048 = head shot (Vaporizer only)
-* 4096 = unused flag
+-	256 = secondary fire
+-	512 = splash damage
+-	1024 = bounced projectile
+-	2048 = head shot ([Vaporizer](Weapons#vaporizer) only)
+-	4096 = unused flag
 
 #### Example programs making use of event logs:
 
-* [incognico/erebus.pl](https://gitlab.com/incognico/erebus/-/blob/master/erebus.pl) - Links Discord<->Xonotic
-* [rcon2irc.pl](https://gitlab.com/xonotic/xonotic/-/blob/master/server/rcon2irc/rcon2irc.pl) Links IRC<->Xonotic (a bit outdated)
+-	[incognico/erebus.pl](https://gitlab.com/incognico/erebus/-/blob/master/erebus.pl): links Discord <-> Xonotic
+-	[rcon2irc.pl](https://gitlab.com/xonotic/xonotic/-/blob/master/server/rcon2irc/rcon2irc.pl): links IRC <-> Xonotic (a bit outdated)

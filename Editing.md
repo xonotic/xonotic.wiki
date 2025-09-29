@@ -12,7 +12,7 @@ Guidelines
 
 - Try to keep things short and to the point
 - Don't duplicate information - everything should have a single up-to-date source of truth, other places should link to it
-- Avoid creating lists of stuff (e.g. cvars, command line flags, maps, ...) that people will need to keep up to date manually, it doesn't work. Instead link to where you got the information (e.g. [CACS](https://www.xonotic.org/tools/cacs/)) or teach people how to get it themselves (e.g. `apropos`).
+- Avoid creating lists of stuff (e.g. [CVars](CVars), command line flags, maps, ...) that people will need to keep up to date manually, it doesn't work. Instead link to where you got the information (e.g. [CACS](https://www.xonotic.org/tools/cacs/)) or teach people how to get it themselves (e.g. `apropos`).
 - Improve things instead of starting from scratch, if the previous author didn't finish, you're not likely to do better if you start from nothing
 
 

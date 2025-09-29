@@ -20,4 +20,4 @@ Other rules
 Special modifiers
 -----------------
 
-Extra lives can optionally be enabled in this mode with the cvar `g_lms_extra_lives`. The extra life looks like the [Mega Health](items) Collect the extra life and you get 1 or more extra lives (depending on the value of the setting).
+Extra lives can optionally be enabled in this mode with the [CVar](CVars) `g_lms_extra_lives`. The extra life looks like the [Mega Health](items) Collect the extra life and you get 1 or more extra lives (depending on the value of the setting).

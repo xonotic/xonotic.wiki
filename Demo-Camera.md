@@ -12,7 +12,7 @@ Basic usage
 
 ### Enable camera
 
-This camera is available only during demo playback, to enable it you have to set the following variable (cvar)
+This camera is available only during demo playback, to enable it you have to set the following [CVar](CVars)
 
     camera_enable 1
 

@@ -84,7 +84,7 @@ Using WordPress MU as the main site, We can use MyBB as a forum system and bridg
 -   Pic hosting like pics.nexuizninja.com — can be integrated into WordPress with nextgen gallery + nextgen public upload, I think we can fork this plugin to do more, i.e. video gallery, and more as well. Will need to dedicate resources to this
 -   Realtime server list (should be easy to make a plugin for)
 -   Mumble interface (will need to talk to dokujisan about details on this but should be easy enough to make a plugin for)
--   cvar/cmd list search
+-   CVar/cmd list search
 -   keyboard binds
 
 Chat

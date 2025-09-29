@@ -37,7 +37,7 @@ It is worth clarifying that everyone can kill each other, but there is something
 
 The Karma is used for the damage that weapons generate, the more Karma, the more damage your weapon will do. When Karma is lower, lesser damage your weapon will do.
 
-If the Karma is lower, the player can be banned temporarily to avoid teamkills or any abuse with the end to keep the game in balance. In that case, the ban tool cvar is set to be forced to spectate by default.
+If the Karma is lower, the player can be banned temporarily to avoid teamkills or any abuse with the end to keep the game in balance. In that case, the ban tool [CVar](CVars) is set to be forced to spectate by default.
 
 
 
@@ -195,7 +195,7 @@ Inside the map (.pk3 file), in .mapinfo file, you write: `gametype mmm`
 Moreover, you can enable this gametype in the console using this command: 
 `sv_cmd gametype mmm`
 
-- Cvars:
+- CVars:
 
 `g_mmm_not_lms_maps 0` // "when this is set, LMS maps will NOT be listed in mmm"
 

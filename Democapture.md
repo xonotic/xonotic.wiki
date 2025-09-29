@@ -6,7 +6,7 @@ Capturing video clips in Xonotic is easy, and does not need any external tools s
 cl\_capturevideo
 ----------------
 
-To capture a demo to a video clip you first start playing the demo and toggle the `cl_capturevideo` cvar. When it’s on (1), the engine will start capturing screen frames and save them as either ogg or avi. The engine will slow down the demo enough to be able to capture all frames, which it can’t do if you are recording while playing. Toggling the cvar to 0 will stop recording.
+To capture a demo to a video clip you first start playing the demo and toggle the `cl_capturevideo` [CVar](CVars). When it’s on (1), the engine will start capturing screen frames and save them as either ogg or avi. The engine will slow down the demo enough to be able to capture all frames, which it can’t do if you are recording while playing. Toggling the CVar to 0 will stop recording.
 
 To work around the problem of a visible console in the beginning and end of a recording, you will have to bind `cl_capturevideo` to a key as follows:
 
@@ -23,8 +23,8 @@ To switch between Ogg Theora and avi, use one of the following commands:
     // use uncompressed avi instead (beware of huge files!)
     cl_capturevideo_ogg 0
 
-Other useful cvars:
--------------------
+Other useful CVars
+------------------
 
     // increase the framerate of the captured clip (e.g., to 60)
     cl_capturevideo_fps 60
@@ -69,7 +69,7 @@ Changing speeds
 ---------------
 
 * Change the treshold for ignoring small mouse movements: `camera_mouse_treshold`
-* Change the camera rotation AND camera movement attenuation (why are these both in one cvar?): `camera_speed_attenuation`
+* Change the camera rotation AND camera movement attenuation (why are these both in one CVar?): `camera_speed_attenuation`
 * Change the camera movement speed in chase mode: `camera_speed_chase`, and free mode: `camera_speed_free`
 * Change camera roll speed: `camera_speed_roll`
 
@@ -81,9 +81,9 @@ To reset the camera, use:
 
     toggle camera_reset
 
-(to mand1nga: why is this a cvar, not a command?)
+(to mand1nga: why is this a CVar, not a command?)
 
-You can get a list of all camera cvars and their descriptions by typing `camera_` into the console and then hitting tab. You’ll also see the current value as well as the default value inside brackets, so don’t be shy to fiddle around with them :)
+You can get a list of all camera CVars and their descriptions by typing `camera_` into the console and then hitting tab. You’ll also see the current value as well as the default value inside brackets, so don’t be shy to fiddle around with them :)
 
 Advanced capturing
 ==================
@@ -100,7 +100,7 @@ The console commands to accomplish this look something like this:
     bind y "cl_capturevideo 1;slowmo 1"
 
 This’ll make the x key stop recording as well as pause the demo, giving you time to set up the next shooting angle and settings for the camera. The y key will start recording and immediately unpause.
-Don’t forget you can put all commands and cvars into an autoexec.cfg file (which you might have to create!) in your data/ directory. Then they will be set at each startup of Xonotic, you can simply copy & paste them from here and don’t need to type them in manually each time.
+Don’t forget you can put all commands and CVars into an autoexec.cfg file (which you might have to create!) in your data/ directory. Then they will be set at each startup of Xonotic, you can simply copy & paste them from here and don’t need to type them in manually each time.
 
 Hiding HUD elements
 -------------------
