@@ -1,4 +1,4 @@
-You can specify weapons which will be randomly given to player during spawn. The code will try to make sure that these weapons are not duplicates. If a player receives a weapon but has no ammo for it, they will be given some ammo.
+You can specify [weapons](Weapons) which will be randomly given to player during spawn. The code will try to make sure that these weapons are not duplicates. If a player receives a weapon but has no [ammo](Items#ammo) for it, they will be given some ammo.
 
 ## Server settings
 ```

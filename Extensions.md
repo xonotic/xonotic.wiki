@@ -62,7 +62,7 @@ Entity emits red light (used for invulnerability)
 
     DP_EF_RESTARTANIM_BIT
 
-When toggled, the current animation is restarted. Useful for weapon animation.
+When toggled, the current animation is restarted. Useful for [weapon](Weapons) animation.
 
     DP_EF_STARDUST
 

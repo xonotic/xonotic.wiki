@@ -28,7 +28,7 @@ The Murderers must murder everyone undetected, they know who they are because on
 ## Detectives
 
 The Detectives are the smallest group in MMM (12.5% of the population or one Detective for every eight players.) They are special Civilians given equipment. Their group color is blue.
-Detectives have special methods to detect the Murderer, for example, when they see a body, they must analyze the body, when seeing it, shoot with Shockwave weapon to the body, if the body was recently killed, it will tell if he was Civilian, Detective or a Murderer.
+Detectives have special methods to detect the Murderer, for example, when they see a body, they must analyze the body, when seeing it, shoot with Shockwave [weapon](Weapons) to the body, if the body was recently killed, it will tell if he was Civilian, Detective or a Murderer.
 
 
 ## About Karma points

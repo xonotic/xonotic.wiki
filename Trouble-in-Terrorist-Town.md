@@ -39,7 +39,7 @@ They always appear as CT and everyone sees them as CTs, plus they flash a blue c
 
 It is worth clarifying that everyone can kill each other, but there is something called "**Karma**", which starts with an initial, and increases if they do things right (if traitors kill, or if traitors kill people), otherwise, the Karma will be discounted.
 
-The Karma is used for the damage that weapons generate, the more Karma, the more damage your weapon will do.
+The Karma is used for the damage that [weapons](Weapons) generate, the more Karma, the more damage your weapon will do.
 
 If the Karma is lower, the player can be banned temporarily to avoid teamkills or any abuse with the end to keep the game in balance.
 

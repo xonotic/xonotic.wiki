@@ -30,7 +30,7 @@ and to differentiate them from developer resources in the wiki index.
         *   ...
 4.  [GuideTutorials](Guides)
     *   Movement Tutorial _(trick jumps, speeding, hook etc.)_
-    *   Gun Techniques / Weapon Balance _(prioritizing your weapon switching and stuff)_
+    *   Gun Techniques / [Weapon](Weapons) Balance _(prioritizing your weapon switching and stuff)_
     *   Pickup Matches
 5.  [GuideTweaks](Tweaking the game)
     *   Advanced [CVars](CVars) menu

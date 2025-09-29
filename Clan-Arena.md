@@ -4,7 +4,7 @@ Clan Arena (CA)
 Object of the Game
 ------------------
 
-Clan Arena is a round-based gametype which is played with teams. Each team spawns with almost all weapons. In each round, every player only has one life, once they die, they can only spectate. If one surviving team remains, they win the round and gain a point.
+Clan Arena is a round-based gametype which is played with teams. Each team spawns with almost all [weapons](Weapons). In each round, every player only has one life, once they die, they can only spectate. If one surviving team remains, they win the round and gain a point.
 
 By the default rules, the first team to reach 10 points in total, or the first team to be 6 points in the lead, wins the match. (The score requirement can of course be changed.)
 

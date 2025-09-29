@@ -37,7 +37,7 @@ All of these formats can use a .framegroups file (for example models/something/b
 
 These lines contain: `firstframe numframes framerate loopflag`
 
-Typically each line begins with a firstframe that is the previous firstframe + numframes, but this is not necessarily so, for example animations can be duplicated or played at different rates, the main use of this is to accommodate weapon firing anims where you can alternate between two firing animations (which may use the same frames) so that the network interpolation sees this as a new animation event.
+Typically each line begins with a firstframe that is the previous firstframe + numframes, but this is not necessarily so, for example animations can be duplicated or played at different rates, the main use of this is to accommodate [weapon](Weapons) firing anims where you can alternate between two firing animations (which may use the same frames) so that the network interpolation sees this as a new animation event.
 The loopflag indicates if this animation should repeat, if it is 0 then it will stop on the last frame and stay there (death animations, jump animations, etc).
 
 Formats which do not need a .framegroups file to get automated playback of animations (i.e., an animation sequence being set by quakec as a single .frame assignment): **mdl** (requires special configuration of frames in modeling program), **zym**, **iqm**.

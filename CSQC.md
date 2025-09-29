@@ -38,7 +38,7 @@ However these implementation were limited to very strict builtins. For example:
 With CSQC you're harnessing the concept of the client/server architecture.
 Depending on your personal choices you can either rely heavily still on server side stuff for entities (like vanilla QuakeC mods did entirely),
 or decided to share some entities so you can update their visuals locally such as for player models, projectiles, and other things to have faster updates on entities and more rendering options such as rendering players names above their heads or seeing multiple animations played on a model.
-Or you can rely heavily on the power of CSQC and have it simulate entire concepts of entities such as firing a weapon and having it know what weapon you're holding and choose a brass ejection to spawn without even having to touch the vanilla QuakeC!
+Or you can rely heavily on the power of CSQC and have it simulate entire concepts of entities such as firing a [weapon](Weapons) and having it know what weapon you're holding and choose a brass ejection to spawn without even having to touch the vanilla QuakeC!
 Don't fret though, this may all be over your head right now, but just be aware you have a breadth of knowledge to grasp to use CSQC to it's greatest potential and it's extremely powerful and convenient once you get the hang of it which hopefully this can help you with!
 
 So lets recap, what does CSQC offer me in less words?

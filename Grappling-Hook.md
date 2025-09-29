@@ -11,7 +11,7 @@ Details
 A detailed description of the Grappling Hook is given [here](Weapons#grappling-hook), but in this mutator, the grappling hook behaves differently:
 
 -	You have infinite shots (no [Fuel](Items#ammo) required),
--	The hook is offhand - you can't and needn't select it as a weapon,
+-	The hook is offhand - you can't and needn't select it as a [weapon](Weapons),
 -	The secondary fire is not available.
 
 CVars

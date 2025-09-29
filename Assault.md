@@ -13,7 +13,7 @@ A team wins the map if it’s able to ‘win’ the attacking and defending part
 How to …:
 
 - Find an object? Objects have waypoints (which show their “health” also) to show their position.
-- Destroy an object? Just shoot it with any weapon until it is destroyed.
+- Destroy an object? Just shoot it with any [weapon](Weapons) until it is destroyed.
 - Destroy the main object? The same way like a normal object, only difference is that the main object got more “health”.
 
 Helpful Hints and Tips

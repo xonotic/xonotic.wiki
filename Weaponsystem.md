@@ -1,6 +1,6 @@
-There are 3 weapons systems coded in Xonotic
+There are 3 [weapon](Weapons) systems coded in Xonotic
 
-1. simple animated model, muzzl flash handling on `h_` model:
+1. simple animated model, muzzle flash handling on `h_` model:
 
   * `h_tuba.dpm`, `h_tuba.dpm.animinfo` - invisible model controlling the animation  
     tags:  

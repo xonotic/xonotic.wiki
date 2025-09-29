@@ -4,7 +4,7 @@ Nades is a [mutator](Mutators), giving all players offhand nades that can be pri
 
 Nades come in a variety of types.
 They can be thrown by holding then releasing the `hook` bind (default: `E`), or tapping `drop weapon` (default: `G`) to load then tapping it again to throw.
-NOTE: if you have a [Grappling Hook](Weapons#grappling-hook) weapon with you, you will have to use `drop weapon`, since `hook` conflicts with the hook.
+NOTE: if you have a [Grappling Hook](Weapons#grappling-hook) [weapon](Weapons) with you, you will have to use `drop weapon`, since `hook` conflicts with the hook.
 Press `F8` to switch nade types.
 
 ---

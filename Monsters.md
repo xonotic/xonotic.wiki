@@ -80,7 +80,7 @@ Scrags possess some cunning unlike other monsters. They are constantly moving si
 
 ![soldier](uploads/167212cbdeca5b838efdcbc0757259d8/soldier.jpg){width="260"}
 
-Soldier is an abandoned military warrior with grudges and a desire to kill others. His weapons aren't strong, but he can aim well at the target and control their base where he is prowling.
+Soldier is an abandoned military warrior with grudges and a desire to kill others. His [weapons](Weapons) aren't strong, but he can aim well at the target and control their base where he is prowling.
 
 # Notes for players
 

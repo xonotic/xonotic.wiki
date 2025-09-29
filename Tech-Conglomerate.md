@@ -9,10 +9,10 @@ Region: Andromeda Galaxy
 Story outline
 -------------
 
--   Massive business conglomerate(s) that manufactures arms, vehicles, ammo
+-   Massive business conglomerate(s) that manufactures arms, [vehicles](Vehicles), [ammo](Items#ammo)
     -   Could be several or could be one
         -   Specialize and each deals to all factions
-            -   Factions buy arms from all companies, believing that they are tricking/deceiving the companies, but companies know this and continue to sell weapons
+            -   Factions buy arms from all companies, believing that they are tricking/deceiving the companies, but companies know this and continue to sell [weapons](Weapons)
             -   Split could be based on type of wares (guns, vehicles) or types of guns (ammo types, and a separate company for vehicles)
         -   Or they all make the same things and deal to specific factions
         -   Companies allied in secret

@@ -21,12 +21,12 @@ Race can use any phyics, but [XDF](XDF) is the default physics set, based on the
 
 ### Weapons
 
-In some maps/servers you can use weapons to speed yourselves up.
+In some maps/servers you can use [weapons](Weapons) to speed yourselves up.
 
-- **Blaster** and **Devastator**: Aim at the ground or walls, gain speed
-- **Hagar**: Aim in front, towards your feet at a low angle, wall climb
-- **Mortar**: Aim in front, towards your feet at a low angle, gain height
-- **Crylink**: Aim behind, towards ground or wall, speed, distance
+- [Blaster](Weapons#blaster) and [Devastator](Weapons#devastator): Aim at the ground or walls, gain speed
+- [Hagar](Weapons#hagar): Aim in front, towards your feet at a low angle, wall climb
+- [Mortar](Weapons#mortar): Aim in front, towards your feet at a low angle, gain height
+- [Crylink](Weapons#crylink): Aim behind, towards ground or wall, speed, distance
 
 ### Maneuvers
 *NOTE: This section is incomplete.*

@@ -27,7 +27,7 @@ Note: These are only defaults: Servers can modify the score if they want.
 Details
 -------
 
-Each round begins with a brief warmup period where players can't shoot and they don't know their role (Hunter/Surviver) yet but they can already walk around and collect goodies. Once the warmup period is over, the weapons unlock, your role is revealed and the action begins.
+Each round begins with a brief warmup period where players can't shoot and they don't know their role (Hunter/Surviver) yet but they can already walk around and collect goodies. Once the warmup period is over, the [weapons](Weapons) unlock, your role is revealed and the action begins.
 
 By default, the hunter team is smaller than the surviver team (ca. 25% of all players).
 

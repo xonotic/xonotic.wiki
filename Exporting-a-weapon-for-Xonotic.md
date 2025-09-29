@@ -1,4 +1,4 @@
-_This article looks complete, [old methodology](#old-methodology) isn't a very complete section due to  the obsolescence._
+_This article looks complete, [old methodology](#old-methodology) isn't a very complete section due to the obsolescence._
 
 # _Table of Contents_
 > ### 1. [Modeling requirements](#modeling-requirements)

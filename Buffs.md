@@ -43,7 +43,7 @@ Ammo
 ![](assets/images/buffs/luma/buff_ammo.png) ![](assets/images/buffs/default/buff_ammo.png)
 
 Gives you infinite ammo until the buff expires, so you don't need to worry about running out of ammo.
-It also removes the need to reload any weapons that require reloading, like the [Rifle](Weapons#rifle) and [Overkill MachineGun](#overkill-machinegun).
+It also removes the need to reload any [weapons](Weapons) that require reloading, like the [Rifle](Weapons#rifle) and [Overkill MachineGun](#overkill-machinegun).
 
 Bash
 ----

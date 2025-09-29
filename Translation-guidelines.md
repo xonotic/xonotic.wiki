@@ -59,7 +59,7 @@ If a string has 2 newlines at the end of it, or one in the middle and another at
 -	Always match variables in the strings properly.
 This may require reordering the placeholders.
 
--	Normally do not translate proper nouns, like most weapon names (excluding [MachineGun](Weapons#machinegun), [Shotgun](Weapons#shotgun), etc.) or [gametype](Gametypes) names, unless they make sense in your language to be translated.
+-	Normally do not translate proper nouns, like most [weapon](Weapons) names (excluding [MachineGun](Weapons#machinegun), [Shotgun](Weapons#shotgun), etc.) or [gametype](Gametypes) names, unless they make sense in your language to be translated.
 [Mutators](Mutators) can be translated, but not mutators which have proper names, like [InstaGib](InstaGib), or [NIX](NIX) which is an acronym.
 
 -	Pay attention to capitalization - scoreboard columns for example are intended to be lowercase.

@@ -105,9 +105,9 @@ Don’t forget you can put all commands and CVars into an autoexec.cfg file (whi
 Hiding HUD elements
 -------------------
 
-* `r_letterbox –1` hides most HUD elements, including the kill messages.
+* `r_letterbox -1` hides most HUD elements, including the kill messages.
 * If you instead only want to hide the HUD, use `viewsize 120` (100 is default)
-* To hide the weapon, use `r_drawviewmodel 0`
+* To hide the [weapon](Weapons), use `r_drawviewmodel 0`
 * To hide the crosshair, use `crosshair 0`
 * To hide waypointsprites, use `cl_hidewaypoints 1`
 

@@ -150,5 +150,5 @@ Confederate Base Infiltration Mission
 
 #### Game action
 
-*The player’s health starts very low, at 10-20%, at the programmers discretion. He must get across an expanse of desert. There may be traps, hidden paths, etc. at the discretion of the map designer. Because the player is so weak, he must avoid wild animals, who will easily kill him. He has a weapon but the powerful monsters on the map are mostly too powerful to be killed by it before they kill him.*
+*The player’s health starts very low, at 10-20%, at the programmers discretion. He must get across an expanse of desert. There may be traps, hidden paths, etc. at the discretion of the map designer. Because the player is so weak, he must avoid wild animals, who will easily kill him. He has a [weapon](Weapons) but the powerful monsters on the map are mostly too powerful to be killed by it before they kill him.*
 
