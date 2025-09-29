@@ -117,7 +117,7 @@ Other mutators:
 -	[Privacy and Security](privacy-and-security)
 -	[Handicap](Handicap)
 -	[Camera for demos explained](Demo-Camera)
--	[Capturing video clips and using the demo camera](Democapture)
+-	[Capturing video clips and using the demo camera](Demo-Capture)
 -	[Xonotic Bot Orchestra](Xonotic-Bot-Orchestra)
 -	[Impulse map](impulse-map)
 -	[Console Tips & Tricks](https://forums.xonotic.org/showthread.php?tid=2987) - introduction to console scripting ([CVars](CVars), aliases, hooks, conditions, RPN)
