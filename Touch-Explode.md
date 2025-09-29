@@ -2,7 +2,7 @@ Touch Explode
 =============
 Touch Explode is a [mutator](Mutators) that will cause explosions whenever two players collide.
 
-This is a nice way to add some silly fun to a server, but it also does allow for the use of new tactics in some gametypes.
+This is a nice way to add some silly fun to a server, but it also does allow for the use of new tactics in some [gametypes](Gametypes).
 
 CVar
 ----

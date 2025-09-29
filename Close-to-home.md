@@ -10,7 +10,7 @@ Region: Local Interstellar Cloud, distance inhibited by space travel technology.
 Gameplay
 --------
 
-Xonotic single player will become a strategic FPS. Eventfully carrying gametypes to multiplayer. Focus will stay on fast-paced action, although story and other control will be available between levels. At the beginning of the game you select between a faction and presented a brief background story.
+Xonotic single player will become a strategic FPS. Eventfully carrying [gametypes](Gametypes) to multiplayer. Focus will stay on fast-paced action, although story and other control will be available between levels. At the beginning of the game you select between a faction and presented a brief background story.
 The menu between first person matches will be of a solar system, which then zooms out to the local interstellar group, much like the game star control 2 http://sc2.sourceforge.net/. Battles take place on potentially inhabitable planets, moons, space stations and asteroids. Much of the story can revolve around a main event. An example being the synchrotron particle accelerator being constructed around a gas giants asteroid belt in the effort to create civilizations first interstellar warpzone.
 
 Background

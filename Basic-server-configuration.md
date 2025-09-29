@@ -48,7 +48,7 @@ Specifies a RCON (remote console) password that can be used to control your serv
 ```
 gametype dm
 ```
-Specifies default gametype that will be played.
+Specifies the default [gametype](Gametypes) that will be played.
 
 ```
 sv_vote_gametype 0

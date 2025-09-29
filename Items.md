@@ -6,7 +6,7 @@ Health
 ------
 Health items increase your health by a certain amount.
 With health items you can reach a maximum health of 200.
-The Mega Health tends to be one of the most hihgly contested items on a map, particularly in gametypes like [Duel](Duel).
+The Mega Health tends to be one of the most hihgly contested items on a map, particularly in [gametypes](Gametypes) like [Duel](Duel).
 
 | **Name** | Mega Health | Big Health | Medium Health | Small Health |
 |:-|:-:|:-:|:-:|:-:|
@@ -29,7 +29,7 @@ Armor
 Armor items increase your armor by a certain amount.
 By default, armor blocks incoming damage by 70%.
 With armor items you can reach a maximum armor of 200.
-The Mega Armor tends to be one of the most hihgly contested items on a map, particularly in gametypes like [Duel](Duel).
+The Mega Armor tends to be one of the most hihgly contested items on a map, particularly in gametypes like Duel.
 
 | **Name** | Mega Armor | Big Armor | Medium Armor | Small Armor |
 |:-|:-:|:-:|:-:|:-:|

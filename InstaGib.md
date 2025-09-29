@@ -6,7 +6,7 @@ Overview
 InstaGib is a [mutator](Mutators) that replaces all [weaponry](Weapons) with the [Vaporizer](Weapons#vaporizer).
 It is a powerful hitscan weapon that will immediately kill the target player in one shot (unless they have an Extra life).
 
-InstaGib is a popular mutator that mixes well with almost all gametypes and may be included in many Xonotic servers.
+InstaGib is a popular mutator that mixes well with almost all [gametypes](Gametypes) and may be included in many Xonotic servers.
 When participating in an InstaGib match, one must have particularly good aim and conserve shots whenever possible, because if you run out of ammo for 10 seconds, you will suicide.
 
 Rules

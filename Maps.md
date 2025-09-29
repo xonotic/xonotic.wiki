@@ -97,7 +97,7 @@ Courtfun
 [Calinou](http://forums.xonotic.org/member.php?action=profile&uid=524),
 [Debugger](https://forums.xonotic.org/member.php?action=profile&uid=222)
 
-**Description**: A classic large scale CTF map supporting other gametypes as well
+**Description**: A classic large scale [CTF](Capture-the-Flag) map supporting other [gametypes](Gametypes) as well
 
 Dance
 ----------

@@ -65,12 +65,12 @@ Items/Pickups
 Maps
 ----
 
-|Name|Gametype|Style|Thread(s)/Link(s)|Concept|TODO|Artist(s)|Status|Git Branch|Priority|
+|Name|[Gametype](Gametypes)|Style|Thread(s)/Link(s)|Concept|TODO|Artist(s)|Status|Git Branch|Priority|
 |----|--------|-----|-----------------|-------|----|---------|------|----------|--------|
-|Space Elevator|CTF|Space|[1](http://dev.xonotic.org/issues/10)|GasolinePowered||FruitieX, Cuinnton|IN PROGRESS|NA|HIGH|
+|Space Elevator|[CTF](Capture-the-Flag)|Space|[1](http://dev.xonotic.org/issues/10)|GasolinePowered||FruitieX, Cuinnton|IN PROGRESS|NA|HIGH|
 |Dance(rename possibly)|CTF|Space|[1](http://dev.xonotic.org/issues/11)|Dance||FruitieX|IN PROGRESS|fruitiex/dance|HIGH|
 |Condenser|CTF|Closed|[1](http://dev.xonotic.org/issues/57)|Castles||FruitieX, Cuinnton|IN PROGRESS|NA|HIGH|
-|Stormkeep2|DM|Closed|[1](http://dev.xonotic.org/issues/12)|Stormkeep||FruitieX|IN PROGRESS|fruitiex/stormkeep2|HIGH|
+|Stormkeep2|[DM](Deathmatch)|Closed|[1](http://dev.xonotic.org/issues/12)|Stormkeep||FruitieX|IN PROGRESS|fruitiex/stormkeep2|HIGH|
 |Evilspace2|DM|Space|[1](http://dev.xonotic.org/issues/43)|Evilspace||Cortez666|IN PROGRESS|NA|HIGH|
 |Downer2|DM|Closed|[1](http://forums.xonotic.org/showthread.php?tid=334&highlight=downer)|Downer||Cortez666|DONE|NA|---|
 |Toxic2|DM|Closed|NA|Toxic||Cuinnton|IN PROGRESS|NA|HIGH|

@@ -25,7 +25,7 @@ The following lines are possible
 
 A comma-separated list (see above). Each level is exactly one line. The meaning of the values in a line must follow this order:
 
-* Gametype: The short codename for the gametype (e.g. `dm` for deathmatch, `kh` for Key Hunt, etc.)
+* Gametype: The short codename for the [gametype](Gametypes) (e.g. `dm` for [Deathmatch](Deathmatch), `kh` for [Key Hunt](Key-Hunt), etc.)
 * Technical map name (e.g. `boil`)
 * Bots: Number of bots
 * Skill: Bot skill level. Minimum 2, maximum 11.

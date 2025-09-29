@@ -5,7 +5,7 @@ In this guide we are gonna see how to create a good network of waypoints for the
 
 #### Selecting the proper gametype
 
-First of all you need to know what gametypes are supported by the map you are going to waypoint and start the appropriated mode.
+First of all you need to know what [gametypes](Gametypes) are supported by the map you are going to waypoint and start the appropriated mode.
 To know this information you can right click on a map in the map list (Multiplayer > Create).
 For a map to appear in that list you need to put its .pk3 file in your ${xon_settings}/data/ directory.
 

@@ -39,7 +39,7 @@ Maps are packaged as a .zip file with a .pk3 extension. They can be opened with 
 
 `maps/<mapname>.bsp` - This is your compiled map file  
 `maps/<mapname>.map` - This is an open-source game, help others learn. This file is required to be in the game.  
-`maps/<mapname>.mapinfo` - This file has the meta information, global music track, gametype(s) and game settings  
+`maps/<mapname>.mapinfo` - This file has the meta information, global music track, [gametype(s)](Gametypes), and game settings  
 `maps/<mapname>.tga|png|jpg` - This file is a screenshot of your map. If you don’t include this, you map doesn’t have a picture in the menu or the voting screen for servers and angels cry.  
 `maps/<mapname>.waypoints` - This is required to be added to the game, it’s for bot [waypoints](adding-waypoints)  
 `maps/gfx/<mapname>_mini.tga|png|jpg` - This is required to be added to the game, it’s a radar of the map. These can be generated with the command `<`.  

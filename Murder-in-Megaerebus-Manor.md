@@ -10,7 +10,7 @@
 
 # Objective of the Game
 
-The gametype is based on the fact that there is a small group of Murderers and another of Detectives, there is an explanation of the functions of each one.
+The [gametype](Gametypes) is based on the fact that there is a small group of Murderers and another of Detectives, there is an explanation of the functions of each one.
 
 
 ## Civilians

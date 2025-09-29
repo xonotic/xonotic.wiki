@@ -1,6 +1,6 @@
 This mod is in use on the Freesh Meat servers, maintained by h0tc0d3, and contains the following modifications:
 
-- Added voting for gametype modifiers.
+- Added voting for [gametype](Gametypes) modifiers.
     ![Freesh Meat Club Game Mods](https://freshmeat.fun/gamemod/gamemods.jpg)
   - [https://gitlab.com/h0tc0d3/xonotic-data.pk3dir/-/commit/63bbaec218093e16509de0ad799151a337bc2acf](https://gitlab.com/h0tc0d3/xonotic-data.pk3dir/-/commit/63bbaec218093e16509de0ad799151a337bc2acf)
 

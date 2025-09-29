@@ -4,7 +4,7 @@ Deathmatch (DM)
 Object of the Game
 ------------------
 
-Deathmatch is one of the most popular classic gametypes in Xonotic (and also the easiest). It is a simple free-for-all fight to the death where everyone plays versus everyone. There are no teams or alliances, each player is on his/her own and one must fight for their own survival.
+Deathmatch is one of the most popular classic [gametypes](Gametypes) in Xonotic (and also the easiest). It is a simple free-for-all fight to the death where everyone plays versus everyone. There are no teams or alliances, each player is on his/her own and one must fight for their own survival.
 
 Scoring
 -------

@@ -1,7 +1,7 @@
 Invasion
 ========
 
-*Note: As this gametype is still experimental, the information in this page might become outdated as new Xonotic versions get released. This page is written for version 0.8.2.*
+*Note: As this [gametype](Gametypes) is still experimental, the information in this page might become outdated as new Xonotic versions get released. This page is written for version 0.8.2.*
 
 **Invasion** is a highly **experimental** gametype in which the players fight together against hordes of monsters.
 

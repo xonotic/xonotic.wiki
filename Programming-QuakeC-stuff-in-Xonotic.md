@@ -222,7 +222,7 @@ Important changes about menus we could learn of:
 
 # Gametypes
 
-Keep in mind that to develop a gametype, you need a map having enabled inside its *name_of_map.mapinfo* file this: `gametype shortcut_of_gametype`. (example: `gametype tdm` (tdm is Team Deathmatch). After modifying the map file, compress the map contents, save as `.zip` and rename the extension to `.pk3`
+Keep in mind that to develop a [gametype](Gametypes), you need a map having enabled inside its *name_of_map.mapinfo* file this: `gametype shortcut_of_gametype`. (example: `gametype tdm` (tdm is Team Deathmatch). After modifying the map file, compress the map contents, save as `.zip` and rename the extension to `.pk3`
 
 Making gametypes doesn't seem easy. There's a little explanation of what does each element. 
 

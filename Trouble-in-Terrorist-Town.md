@@ -2,7 +2,7 @@
 
 ## WARNING! This gametype has been lost.
 
-### This gametype appeared once in a server called "FSMP Teamplay", the server was shutdown in late 2019.
+This [gametype](Gametypes) appeared once in a server called "FSMP Teamplay", the server was shutdown in late 2019.
 
 ### Update: (20-02-2021) LegendGuard retrieved the gametype developing from scratch: [LegendGuard's MMM repository](https://gitlab.com/xonotic/xonotic-data.pk3dir/-/tree/LegendaryGuard/ttt)
 

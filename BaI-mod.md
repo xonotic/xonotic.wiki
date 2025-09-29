@@ -32,7 +32,7 @@ The resources should be saved in `PATH/data`.
 
 [zzz-bai-gfx-v8.pk3](uploads/c9dd058351dd79b05014293df321836d/zzz-bai-gfx-v8.pk3)
 
-- Soundtrack of when a match is over and the players are in pause voting to select gametypes/maps:
+- Soundtrack of when a match is over and the players are in pause voting to select [gametypes](Gametypes)/maps:
 
 [zzz-bai-jingle-v1.pk3](uploads/8a541fbdf6d2ab0447567eb1e18d3e13/zzz-bai-jingle-v1.pk3)
 

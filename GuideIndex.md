@@ -20,11 +20,11 @@ and to differentiate them from developer resources in the wiki index.
     *   Menu Skins
     *   HUD customization
 3.  [GuideGameTypes](Gametypes and Mutators)
-    *   Gametypes _(explained from a user perspective. Not the dev pages)_
+    *   [Gametypes](Gametypes) _(explained from a user perspective. Not the dev pages)_
         *   Arena
         *   Assault
         *   ...
-    *   Mutators
+    *   [Mutators](Mutators)
         *   Dodging
         *   Midair
         *   ...
