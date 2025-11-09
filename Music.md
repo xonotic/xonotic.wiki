@@ -4,8 +4,9 @@ Music
 Requirements
 ------------
 
--   Vorbis OGG -q4 or above (-q7 or above preferred), or a format good enough for being able to be converted to that (e.g. FLAC, WAV)
--   GPL v2 compatible _(for more information see our [legal](legal) page)_
+-   ~~Vorbis OGG -q4 or above (-q7 or above preferred), or a format good enough for being able to be converted to that (e.g. FLAC, WAV)~~
+-   Please use lossless formats when contributing assets, the autobuild system converts them to lossy formats which can be upgraded later.
+-   GPL compatible licensing _(for more information please see [CONTRIBUTING](https://gitlab.com/xonotic/xonotic/-/blob/master/CONTRIBUTING.md#licensing))_
 -   About 3 to 10 minutes
 -   Preferably with matching ending and beginning _(so the track loops smoothly)_
 
@@ -60,6 +61,7 @@ Links
 -----
 
 -   Licensing
+    -   [CONTRIBUTING.md](https://gitlab.com/xonotic/xonotic/-/blob/master/CONTRIBUTING.md#licensing)
     -   Our [Legal](Legal) wiki page
     -   http://wiki.creativecommons.org/GarageBand
 -   Tools
