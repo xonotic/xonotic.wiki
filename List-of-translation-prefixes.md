@@ -29,6 +29,7 @@ Please remove them from the translated strings (they may be removed automaticall
 | `DET^` | Graphics detail setting | |
 | `PDET^` | Player detail setting | |
 | `DMGFX^` | Damage effects setting | |
+| `TCOMP^` | Texture compression setting | |
 | `RES^` | Resolution setting | |
 | `REFL^` | Reflections setting | For water |
 | `LIT^` | Lighting settings | |
