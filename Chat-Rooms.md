@@ -1,11 +1,9 @@
 Matrix
 ---
-[Matrix](https://matrix.org/docs/guides/introduction) rooms are organised into groups called Spaces to make it easier to find all the rooms for a community.  
-It's recommended to join the Xonotic official Space: [![#space:xonotic.org](https://badgen.net/matrix/members/space/xonotic.org?color=orange)](https://matrix.to/#/#space:xonotic.org)  
-
-You can also join individual rooms directly:  
-| Link | Topic |
+[Matrix](https://matrix.org/docs/guides/introduction) rooms are organised into groups called Spaces to make it easier to find all the rooms for a community, you can also join individual rooms directly.  
+| Link | Description |
 | ------ | ------ |
+| [![#space:xonotic.org](https://badgen.net/matrix/members/space/xonotic.org?color=orange)](https://matrix.to/#/#space:xonotic.org) | Xonotic official Space |
 | [![#main:xonotic.org](https://badgen.net/matrix/members/main/xonotic.org?color=blue)](https://matrix.to/#/#main:xonotic.org) | General chat and help |
 | [![#offtopic:xonotic.org](https://badgen.net/matrix/members/offtopic/xonotic.org?color=blue)](https://matrix.to/#/#offtopic:xonotic.org) | Let's not go to Wicktown, 'tis a silly place |
 | [![#mapping:xonotic.org](https://badgen.net/matrix/members/mapping/xonotic.org?color=blue)](https://matrix.to/#/#mapping:xonotic.org) | Mapping, modeling, texturing & shaders |
