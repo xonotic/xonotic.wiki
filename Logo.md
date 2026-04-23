@@ -1,9 +1,14 @@
 Official Logo
 =============
 
-[Logo Zip](http://dev.xonotic.org/attachments/121/xonotic_logo.zip)
+[Logo files](https://git.xonotic.org/xonotic/xonotic.git/tree/misc/logos)
+-	[GitLab link](https://gitlab.com/xonotic/xonotic/-/tree/master/misc/logos)
+-	These are shipped along with the game, in `./misc/logos/` in your Xonotic install location.
 
-[Logo in Media Source](http://git.xonotic.org/?p=xonotic/mediasource.git;a=tree;f=gfx/logo;hb=HEAD)
+[Logo media source (SVGs)](https://git.xonotic.org/xonotic/mediasource.git/tree/gfx/logo)
+-	[GitLab link](https://gitlab.com/xonotic/mediasource/-/tree/master/gfx/logo)
+
+[Other media kit](http://samual.nexuizninjaz.com/media-kit-20110907.7z)
 
 Original Concepts
 -----------------
