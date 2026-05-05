@@ -1,3 +1,7 @@
+bones_was_here: this page is outdated/obsoleted now that all libs are maintained by the autobuild system and the bins were removed from the repo.
+
+# LEGACY PAGE
+
 darkplaces/Xonotic on Linux uses system libraries. For Windows and macOS external dlls and dylibs are needed. Those reside in xonotic/misc/buildfiles
 
 Because at the time of writing there is no automatism to build or update the games dependencies for those 2 platforms and the current dlls/dylibs are VERY outdated and thus also contain vulnerabilities, this page should document on where to obtain or how to build them, retaining API compatibility to darkplaces and also older OS platform versions like Windows XP.
