@@ -140,33 +140,41 @@ For this purpose it's possible to use a text-based tool called [Cscope](https://
 
 #### Download / Installation
 
--	Download and install cscope with `pacman -S cscope`  
-Windows users must download the Windows version of cscope from https://code.google.com/archive/p/cscope-win32/downloads and put it into the main xonotic repo directory. The mingw version can't be used as it puts Unix paths into the generated indices, making them unusable.
+[Code::Blocks](https://www.codeblocks.org/) (tested on the Windows version) comes with the Cscope executable and plugin already installed.
 
--	Download and install a cscope GUI or a plugin for your text editor / IDE.
+Linux, Mac: download and install cscope with `pacman -S cscope` from your msys2 shell.
+
+Windows: download the Windows version of cscope (cscope-15.8a-win64rev1-static.zip is the latest one) from https://code.google.com/archive/p/cscope-win32/downloads and put it into the main Xonotic repo directory. The msys2 version doesn't work because it generates indices with file paths in the Unix format.
+
+1.	Download and install a cscope GUI or a plugin for your text editor / IDE.
 	-	For [jEdit](http://www.jedit.org) there is a plugin called [CscopeFinder](http://plugins.jedit.org/plugins/?CscopeFinder).
 	-	For [SublimeText](https://www.sublimetext.com) there is [SublimeCscope](https://github.com/jgust/SublimeCscope)
 	-	For [Atom](https://atom.io/) there is [atom-cscope](https://atom.io/packages/atom-cscope)
 
--	If you don't use Atom, you also need to copy ~~[cscope_createindex.sh](uploads/17c725e19be8f4935c30c2506e168405/cscope_createindex.sh)(old version)~~ [cscope_createindex.sh](uploads/451835f6b1894145af06050915256048/cscope_createindex.sh) into the main xonotic repo directory.
+1.	If you don't use Atom or Code::Blocks, you also need to manually update the cscope indices from time to time. You can do it thanks to [this shell script](uploads/451835f6b1894145af06050915256048/cscope_createindex.sh) that must be put into the main Xonotic repo directory.
 
 
 #### Configuration
 
--	Configure your plugin if needed:  
+-	Configure your plugin if needed:
+
+	-	Code::Blocks's settings:  
+		1. Add qc filename extensions to Thread search: go to Settings - Editor... - Thread Search and change the files mask from `*.cpp;*.c;*.h` to `*.cpp;*.c;*.h;*.qc;*.qh;*.inc`
+		1. you also need to create projects for darkplaces and xonotic/data/xonotic-data.pk3dir/qcsrc folders
+
 	-	jEdit's CscopeFinder settings:  
   set cscope.out as cscope index filename.  
 
 	-	SublimeCscope user settings (with Windows executable as example):
-	```
+		```
 		"executable": "C:\\xonotic\\cscope.exe",
 		"prompt_before_searching": false,
-	```
+		```
 
 	-	atom-cscope settings:
-	1. set the full path of cscope binary, e.g. C:\xonotic\cscope.exe (with Windows executable as example)  
-	1. add .qc and .qh to source file extensions (".c .cc .cpp .h .hpp .qc .qh")
-	1. you also need to create projects for darkplaces and xonotic/data/xonotic-data.pk3dir/qcsrc folders (toggle tree-view with `Ctrl + \`, right-click there and select "Add Project Folder")
+		1. set the full path of cscope binary, e.g. C:\xonotic\cscope.exe (with Windows executable as example)  
+		1. add .qc, .qh and .inc to source file extensions (".c .cc .cpp .h .hpp .qc .qh .inc")
+		1. you also need to create projects for darkplaces and xonotic/data/xonotic-data.pk3dir/qcsrc folders (toggle tree-view with `Ctrl + \`, right-click there and select "Add Project Folder")
 
 -	Run `cscope_createindex.sh` to build cscope indices for both game (QC code) and Darkplaces (C code). This step must be repeated every time you do some code changes.
 
@@ -176,6 +184,7 @@ Windows users must download the Windows version of cscope from https://code.goog
 
 #### Usage
 
+-	Code::Blocks: select a word in the editor, right-click and select "Find occurrences of" or another "Find ..." entry.
 -	jEdit: select a word in the editor, right-click and select "Find this C symbol" or another "Find ..." entry (if you don't see these entries you should add them in the context menu settings).
 -	SublimeText: select a word in the editor, right-click and select "Look up symbol" or another "Look up ..." entry.
 -	Atom: open atom-cscope window (`CTRL+ALT+O`) and type a symbol that you want to search.
