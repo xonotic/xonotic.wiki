@@ -140,9 +140,9 @@ For this purpose it's possible to use a text-based tool called [Cscope](https://
 
 #### Download / Installation
 
-Linux, Mac: download and install cscope with `pacman -S cscope` from your msys2 shell.
+**Linux, Mac**: download and install cscope with `pacman -S cscope`.
 
-Windows: download the Windows version of cscope (cscope-15.8a-win64rev1-static.zip is the latest one) from https://code.google.com/archive/p/cscope-win32/downloads and put it into the main Xonotic repo directory. The msys2 version doesn't work because it generates indices with file paths in the Unix format.
+**Windows**: download the Windows version of cscope (cscope-15.8a-win64rev1-static.zip is the latest one) from https://code.google.com/archive/p/cscope-win32/downloads and put it into the main Xonotic repo directory. The cscope version installable with `pacman -S cscope` from the msys2 shell doesn't work because it generates indices with file paths in the Unix format.
 
 1.	Download and install a cscope GUI or a plugin for your text editor / IDE.
 	-	[Code::Blocks](https://www.codeblocks.org/) comes with the Cscope plugin already installed.
@@ -158,11 +158,12 @@ Windows: download the Windows version of cscope (cscope-15.8a-win64rev1-static.z
 -	Configure your plugin if needed:
 
 	-	Code::Blocks's settings:  
+		1. Set the full path of the cscope executable, e.g. C:\xonotic\cscope.exe (for Windows) in Settings - Environment - Cscope  
 		1. Add qc filename extensions to Thread search: go to Settings - Editor... - Thread Search and change the files mask from `*.cpp;*.c;*.h` to `*.cpp;*.c;*.h;*.qc;*.qh;*.inc`
-		1. you also need to create projects for darkplaces and xonotic/data/xonotic-data.pk3dir/qcsrc folders
+		1. You also need to create projects for darkplaces and xonotic/data/xonotic-data.pk3dir/qcsrc folders
 
 	-	jEdit's CscopeFinder settings:  
-  set cscope.out as cscope index filename.  
+  Set cscope.out as cscope index filename.  
 
 	-	SublimeCscope user settings (with Windows executable as example):
 		```
@@ -171,9 +172,9 @@ Windows: download the Windows version of cscope (cscope-15.8a-win64rev1-static.z
 		```
 
 	-	atom-cscope settings:
-		1. set the full path of cscope binary, e.g. C:\xonotic\cscope.exe (with Windows executable as example)  
-		1. add .qc, .qh and .inc to source file extensions (".c .cc .cpp .h .hpp .qc .qh .inc")
-		1. you also need to create projects for darkplaces and xonotic/data/xonotic-data.pk3dir/qcsrc folders (toggle tree-view with `Ctrl + \`, right-click there and select "Add Project Folder")
+		1. Set the full path of the cscope executable, e.g. C:\xonotic\cscope.exe (for Windows)  
+		1. Add .qc, .qh and .inc to source file extensions (".c .cc .cpp .h .hpp .qc .qh .inc")
+		1. You also need to create projects for darkplaces and xonotic/data/xonotic-data.pk3dir/qcsrc folders (toggle tree-view with `Ctrl + \`, right-click there and select "Add Project Folder")
 
 -	Run `cscope_createindex.sh` to build cscope indices for both game (QC code) and Darkplaces (C code). This step must be repeated every time you do some code changes.
 
