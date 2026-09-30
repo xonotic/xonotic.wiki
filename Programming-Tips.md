@@ -140,16 +140,15 @@ For this purpose it's possible to use a text-based tool called [Cscope](https://
 
 #### Download / Installation
 
-[Code::Blocks](https://www.codeblocks.org/) (tested on the Windows version) comes with the Cscope executable and plugin already installed.
-
 Linux, Mac: download and install cscope with `pacman -S cscope` from your msys2 shell.
 
 Windows: download the Windows version of cscope (cscope-15.8a-win64rev1-static.zip is the latest one) from https://code.google.com/archive/p/cscope-win32/downloads and put it into the main Xonotic repo directory. The msys2 version doesn't work because it generates indices with file paths in the Unix format.
 
 1.	Download and install a cscope GUI or a plugin for your text editor / IDE.
+	-	[Code::Blocks](https://www.codeblocks.org/) comes with the Cscope plugin already installed.
 	-	For [jEdit](http://www.jedit.org) there is a plugin called [CscopeFinder](http://plugins.jedit.org/plugins/?CscopeFinder).
-	-	For [SublimeText](https://www.sublimetext.com) there is [SublimeCscope](https://github.com/jgust/SublimeCscope)
-	-	For [Atom](https://atom.io/) there is [atom-cscope](https://atom.io/packages/atom-cscope)
+	-	For [SublimeText](https://www.sublimetext.com) there is [SublimeCscope](https://github.com/jgust/SublimeCscope).
+	-	For [Atom](https://atom.io/) there is [atom-cscope](https://atom.io/packages/atom-cscope).
 
 1.	If you don't use Atom or Code::Blocks, you also need to manually update the cscope indices from time to time. You can do it thanks to [this shell script](uploads/451835f6b1894145af06050915256048/cscope_createindex.sh) that must be put into the main Xonotic repo directory.
 
