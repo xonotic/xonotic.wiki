@@ -193,5 +193,6 @@ For this purpose it's possible to use a text-based tool called [Cscope](https://
 QC syntax highlighting
 ----------------------
 
--	terencehill's version for jEdit: [qc.xml](https://gitlab.com/terencehill/qc-syntax-highlighting-for-jedit/blob/master/qc.xml)
--	EACFreddy's version for Kate: [qc.xml](https://gist.github.com/DefaultUser/998f030ab41a9e8edf4a9f8e703c6350)
+-	[QuakeC (and Xonotic) syntax highlighting for Kate](https://gist.github.com/DefaultUser/998f030ab41a9e8edf4a9f8e703c6350)
+-	[QC syntax highlighting for jEdit](https://gitlab.com/terencehill/qc-syntax-highlighting-for-jedit)
+-	[Xonotic QuakeC syntax highlighter for Code::Blocks](https://gitlab.com/terencehill/xonotic-quakec-syntax-highlighter-for-codeblocks)
