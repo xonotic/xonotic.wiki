@@ -129,10 +129,11 @@ alias pm_gw "prvm_globalwatchpoint menu ${* ?}"
 
 Doxygen
 -------
-Incomplete [Doxygen documentation](https://timepath.github.io/scratchspace/index.html) is generated as part of CI on [xonotic-data.pk3dir](https://gitlab.com/xonotic/xonotic-data.pk3dir) - you can search functions, "classes", globals, etc.
+Online Doxygen documentation is available [here](https://xonotic.org/doxygen/qcsrc/index.html) - you can search functions, "classes", globals, etc.
 
 Note that it might be incomplete or incorrect because [Doxygen](https://www.doxygen.nl) doesn't understand all of QC's constructs and our code heavily uses macros.
-See the `doxygen` section of the [CI file](https://gitlab.com/xonotic/xonotic-data.pk3dir/blob/master/.gitlab-ci.yml) for details of what's missing.
+
+Also note that the old link to the Doxygen documentation at https://timepath.github.io/scratchspace/index.html is outdated and no longer maintained.
 
 Tool to find C symbols, functions, declarations and definitions inside source code
 ----------------------------------------------------------------------------------
